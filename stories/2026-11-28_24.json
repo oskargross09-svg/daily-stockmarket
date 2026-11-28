@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-28",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["Brent", "95,44 $", -1.2],
+    ["Gold", "3 653,00 $", 2.45],
+    ["Bitcoin", "59 565 $", -3.4],
+    ["SMI", "14 880,0", 0.42],
+    ["DAX", "25 441,2", 0.9],
+    ["Dow Jones", "50 774,9", 1.18],
+    ["EUR/CHF", "0,9144", -0.1],
+    ["USD/CHF", "0,8361", 0.2]
+  ],
+  "say": {
+    "OPEC+": "Opek plus",
+    "OPEC": "Opek",
+    "IEA": "I E A",
+    "Brent": "Brennt",
+    "Bagdad": "Bagdad"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "OPEC+ berät über *Förderziele 2027*",
+      "source": "**Reuters, ICE** · Brent Schluss Fr, 27.11.",
+      "lines": [
+        {"cap": "Am Sonntag beraten die Ölförderländer der OPEC+ in Wien über ihre Förderziele für das Jahr 2027.",
+         "tts": "Am Sonntag beraten die Ölförderländer der OPEC+ in Wien über ihre Förderziele für das Jahr zweitausendsiebenundzwanzig."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 95.44, "dec": 2, "unit": "$", "sign": false, "color": "ink", "label": "**Brent** · Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "OPEC+ erwägt *Verlängerung*",
+      "source": "**Reuters, Bloomberg, IEA** · Stand Do, 26.11.",
+      "lines": [
+        {"cap": "Laut Delegierten erwägt die Gruppe, die geltenden Förderlimits bis Januar 2027 zu verlängern.",
+         "tts": "Laut Delegierten erwägt die Gruppe, die geltenden Förderlimits bis Januar zweitausendsiebenundzwanzig zu verlängern."},
+        {"cap": "Die aktuellen Quoten laufen Ende Dezember aus.",
+         "tts": "Die aktuellen Quoten laufen Ende Dezember aus."},
+        {"cap": "Die IEA erwartet im vierten Quartal ein Überangebot von 1,7 Millionen Fass pro Tag.",
+         "tts": "Die IEA erwartet im vierten Quartal ein Überangebot von eins Komma sieben Millionen Fass pro Tag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 2, "value": 1.7, "dec": 1, "unit": " Mio.", "sign": false, "color": "ink", "label": "**IEA** · Überangebot Q4, Fass/Tag"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Streit um die *Kapazität* des Irak",
+      "source": "**Reuters, Bloomberg** · Stand Do, 26.11.",
+      "lines": [
+        {"cap": "Strittig ist die Förderkapazität des Irak. Eine Überprüfung sieht sie unter fünf Millionen Fass pro Tag.",
+         "tts": "Strittig ist die Förderkapazität des Irak. Eine Überprüfung sieht sie unter fünf Millionen Fass pro Tag."},
+        {"cap": "Bagdad nennt 5,2 Millionen Fass und verlangt eine höhere Quote.",
+         "tts": "Bagdad nennt fünf Komma zwei Millionen Fass und verlangt eine höhere Quote."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 1, "value": 5.2, "dec": 1, "unit": " Mio.", "sign": false, "color": "ink", "label": "**Irak** · laut Bagdad, Fass/Tag"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Dienstag folgt die *Euro-Teuerung*",
+      "source": "**Eurostat** · Teuerung Euroraum, Oktober 2026",
+      "lines": [
+        {"cap": "Fazit: Nach der OPEC+ folgt am Dienstag die Teuerung im Euroraum. Im Oktober lag sie bei 4,0 Prozent, dem höchsten Stand seit drei Jahren.",
+         "tts": "Fazit: Nach der OPEC+ folgt am Dienstag die Teuerung im Euroraum. Im Oktober lag sie bei vier Prozent, dem höchsten Stand seit drei Jahren."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.0, "dec": 1, "unit": "%", "sign": false, "color": "ink", "label": "**Teuerung Euroraum** · Oktober"}
+      ]
+    }
+  ],
+  "title": "OPEC+ berät über Förderziele 2027, Euro-Teuerung im Blick | Börse in der Nacht 28.11.",
+  "description": "Am Sonntag beraten die Ölförderländer der OPEC+ in Wien über ihre Förderziele für 2027; laut Delegierten wird eine Verlängerung der geltenden Limits bis Januar erwogen, strittig ist die Kapazität des Irak. Am Dienstag folgt die Teuerung im Euroraum, die im Oktober bei 4,0 Prozent lag.",
+  "tags": ["Börse", "OPEC", "Ölpreis", "Brent", "Irak", "Inflation", "Euroraum"]
+}
