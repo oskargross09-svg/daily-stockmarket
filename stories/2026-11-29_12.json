@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-29",
+  "edition": "12",
+  "mood": "politik",
+  "ticker": [
+    [
+      "SMI",
+      "14 880,0",
+      0.42
+    ],
+    [
+      "DAX",
+      "25 441,2",
+      0.9
+    ],
+    [
+      "Dow Jones",
+      "50 774,9",
+      1.18
+    ],
+    [
+      "S&P 500",
+      "7 297,5",
+      1.6
+    ],
+    [
+      "Gold",
+      "3 653,00 $",
+      2.45
+    ],
+    [
+      "Brent",
+      "95,44 $",
+      -1.2
+    ],
+    [
+      "Bitcoin",
+      "59 277 $",
+      -1.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9144",
+      -0.1
+    ]
+  ],
+  "say": {
+    "AHV": "A H V",
+    "SMI": "S M I",
+    "SRG": "S R G",
+    "OPEC+": "Opeck plus",
+    "Logitech": "Lodschitek",
+    "gfs.bern": "G F S Bern"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Die Schweiz stimmt über *vier Vorlagen* ab",
+      "source": "**Bundeskanzlei** · Abstimmung So, 29.11.",
+      "lines": [
+        {
+          "cap": "Guten Tag. Um 12 Uhr schliessen die Urnen, die Schweiz entscheidet über vier Vorlagen.",
+          "tts": "Guten Tag. Um zwölf Uhr schliessen die Urnen. Die Schweiz entscheidet über vier Vorlagen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Vorlagen** · Urnenschluss 12 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "13. AHV-Rente: *0,4 Punkte* mehr MWST",
+      "source": "**Bund, SRG/gfs.bern** · Umfrage 4.–11.11.",
+      "lines": [
+        {
+          "cap": "Zur Finanzierung der 13. AHV-Rente soll die Mehrwertsteuer um 0,4 Prozentpunkte steigen.",
+          "tts": "Zur Finanzierung der dreizehnten AHV-Rente soll die Mehrwertsteuer um null Komma vier Prozentpunkte steigen."
+        },
+        {
+          "cap": "In der letzten SRG-Umfrage lehnen 51 Prozent ab, 46 Prozent stimmen zu.",
+          "tts": "In der letzten SRG-Umfrage lehnen einundfünfzig Prozent ab, sechsundvierzig Prozent stimmen zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.4,
+          "dec": 1,
+          "unit": " Pkt.",
+          "sign": true,
+          "color": "ink",
+          "label": "**Mehrwertsteuer** · frühestens 2028"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 51,
+          "dec": 0,
+          "unit": " %",
+          "sign": false,
+          "color": "ink",
+          "label": "**Nein** · SRG-Umfrage, Ja 46 %"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kriegsmaterial: Umfrage *49 zu 46*",
+      "source": "**Bund, SRG/gfs.bern** · Umfrage 4.–11.11.",
+      "lines": [
+        {
+          "cap": "Das neue Kriegsmaterialgesetz erlaubt Lieferungen an Partnerstaaten, die in einen Konflikt verwickelt sind.",
+          "tts": "Das neue Kriegsmaterialgesetz erlaubt Lieferungen an Partnerstaaten, die in einen Konflikt verwickelt sind."
+        },
+        {
+          "cap": "In der letzten SRG-Umfrage liegt das Ja mit 49 zu 46 Prozent knapp vorn.",
+          "tts": "In der letzten SRG-Umfrage liegt das Ja mit neunundvierzig zu sechsundvierzig Prozent knapp vorn."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 49,
+          "dec": 0,
+          "unit": " %",
+          "sign": false,
+          "color": "ink",
+          "label": "**Ja** · SRG-Umfrage, Nein 46 %"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI gewinnt *2,1 %* in einer Woche",
+      "source": "**SIX, AWP** · Schluss Fr, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schliesst am Freitag 0,42 Prozent höher bei 14 880 Punkten.",
+          "tts": "Der S M I schliesst am Freitag null Komma vier zwei Prozent höher, bei vierzehntausendachthundertachtzig Punkten."
+        },
+        {
+          "cap": "Auf Wochensicht legt er 2,1 Prozent zu, Logitech steigt am Freitag 3,9 Prozent.",
+          "tts": "Auf Wochensicht legt er zwei Komma eins Prozent zu. Logitech steigt am Freitag um drei Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14817.68,
+          "to": 14879.97,
+          "dec": 1,
+          "pct": 0.42,
+          "abs": 62.29
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss Fr",
+          "rows": [
+            [
+              "SMI Woche",
+              2.1
+            ],
+            [
+              "Logitech Fr",
+              3.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Resultate am *Nachmittag*",
+      "source": "**gfs.bern, OPEC** · So, 29.11.",
+      "lines": [
+        {
+          "cap": "Fazit: Hochrechnungen folgen am Nachmittag, zudem entscheidet heute die OPEC+ über ihre Förderung.",
+          "tts": "Fazit: Hochrechnungen folgen am Nachmittag. Zudem entscheidet heute die OPEC+ über ihre Förderung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 95.44,
+          "dec": 2,
+          "unit": "$",
+          "sign": false,
+          "color": "ink",
+          "label": "**Brent** · Schluss Fr"
+        }
+      ]
+    }
+  ],
+  "title": "Abstimmung über AHV-Finanzierung und Kriegsmaterial | Börse am Mittag 29.11.",
+  "description": "Die Schweiz stimmt über vier Vorlagen ab, darunter eine Mehrwertsteuer-Erhöhung um 0,4 Prozentpunkte für die 13. AHV-Rente und das Kriegsmaterialgesetz. Die letzte SRG-Umfrage zeigt bei beiden knappe Verhältnisse. Der SMI schloss die Woche mit einem Plus von 2,1 Prozent.",
+  "tags": [
+    "Börse",
+    "Abstimmung",
+    "AHV",
+    "Kriegsmaterialgesetz",
+    "SMI",
+    "Schweiz",
+    "OPEC"
+  ]
+}
