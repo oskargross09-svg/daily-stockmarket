@@ -1,0 +1,223 @@
+{
+  "date": "2026-11-29",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    [
+      "S&P 500",
+      "7 297,5",
+      1.6
+    ],
+    [
+      "Nasdaq",
+      "24 129,5",
+      2.31
+    ],
+    [
+      "Dow Jones",
+      "50 774,9",
+      1.18
+    ],
+    [
+      "SMI",
+      "14 880,0",
+      0.42
+    ],
+    [
+      "Gold",
+      "3 653,00 $",
+      2.45
+    ],
+    [
+      "Brent",
+      "95,44 $",
+      -1.2
+    ],
+    [
+      "Bitcoin",
+      "59 277 $",
+      -1.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9144",
+      -0.1
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "OPEC+": "Opeck plus",
+    "OPEC": "Opeck",
+    "Micron": "Maikron",
+    "AMD": "A M D",
+    "Thanksgiving": "Thänksgiving"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "S&P 500 mit *bester Woche* seit April 2025",
+      "source": "**NYSE, Nasdaq, AP** · Wochenbilanz, Schluss Fr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Der S&P 500 schliesst die beste Woche seit April 2025 ab, der Nasdaq gewinnt 6,7 Prozent.",
+          "tts": "Guten Morgen. Der S und P fünfhundert schliesst die beste Woche seit April zweitausendfünfundzwanzig ab. Der Nasdaq gewinnt sechs Komma sieben Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 6.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq** · Woche bis Schluss Fr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "S&P 500 schliesst bei *7 297* Punkten",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Fr, 19:00 Uhr",
+      "lines": [
+        {
+          "cap": "Am Freitag steigt der S&P 500 um 1,6 Prozent auf 7 297 Punkte.",
+          "tts": "Am Freitag steigt der S und P fünfhundert um eins Komma sechs Prozent, auf siebentausendzweihundertsiebenundneunzig Punkte."
+        },
+        {
+          "cap": "Auf Wochensicht legt der Dow Jones 5,5 Prozent zu.",
+          "tts": "Auf Wochensicht legt der Dow Jones fünf Komma fünf Prozent zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "S&P 500",
+          "sub": "Standard & Poor's 500",
+          "from": 7182.78,
+          "to": 7297.49,
+          "dec": 1,
+          "pct": 1.6,
+          "abs": 114.71
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wochenbilanz · Schluss Fr",
+          "rows": [
+            [
+              "Nasdaq",
+              6.7
+            ],
+            [
+              "S&P 500",
+              5.6
+            ],
+            [
+              "Dow Jones",
+              5.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin bleibt unter *60 000 Dollar*",
+      "source": "**BTC-ECHO** · So, 29.11., 05:10 Uhr",
+      "lines": [
+        {
+          "cap": "Der Bitcoin notiert am Sonntagmorgen bei 59 277 Dollar.",
+          "tts": "Der Bitcoin notiert am Sonntagmorgen bei neunundfünfzigtausendzweihundertsiebenundsiebzig Dollar."
+        },
+        {
+          "cap": "In Euro gemessen verliert er innert 30 Tagen 22,3 Prozent.",
+          "tts": "In Euro gemessen verliert er innert dreissig Tagen zweiundzwanzig Komma drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -22.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · 30 Tage, in Euro"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "OPEC+ tagt, USA drängten auf *Austritte*",
+      "source": "**Reuters, OPEC** · Stand Fr, 27.11.",
+      "lines": [
+        {
+          "cap": "Heute beraten die Länder der OPEC+ über ihre Förderziele für 2027.",
+          "tts": "Heute beraten die Länder der OPEC+ über ihre Förderziele für zweitausendsiebenundzwanzig."
+        },
+        {
+          "cap": "Laut Reuters drängten die USA Venezuela und den Irak, einen Austritt aus der OPEC zu prüfen.",
+          "tts": "Laut Reuters drängten die U S A Venezuela und den Irak, einen Austritt aus der OPEC zu prüfen."
+        },
+        {
+          "cap": "Beide Länder haben keinen Austritt angekündigt.",
+          "tts": "Beide Länder haben keinen Austritt angekündigt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 95.44,
+          "dec": 2,
+          "unit": "$",
+          "sign": false,
+          "color": "ink",
+          "label": "**Brent** · Schluss Fr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Freitag folgt der *US-Arbeitsmarkt*",
+      "source": "**US-Arbeitsministerium** · Stand Oktober 2026",
+      "lines": [
+        {
+          "cap": "Fazit: Am Freitag folgt der US-Arbeitsmarktbericht. Im Oktober lag die Arbeitslosenquote bei 4,1 Prozent.",
+          "tts": "Fazit: Am Freitag folgt der U S Arbeitsmarktbericht. Im Oktober lag die Arbeitslosenquote bei vier Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**US-Arbeitslosenquote** · Oktober"
+        }
+      ]
+    }
+  ],
+  "title": "Wall Street mit bester Woche seit April 2025, Bitcoin schwach | Börse am Morgen 29.11.",
+  "description": "Der S&P 500 schliesst die beste Woche seit April 2025 ab, der Nasdaq gewinnt 6,7 Prozent. Der Bitcoin bleibt unter 60 000 Dollar. Heute tagt die OPEC+, laut Reuters drängten die USA Venezuela und den Irak, einen OPEC-Austritt zu prüfen.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "S&P 500",
+    "Nasdaq",
+    "Bitcoin",
+    "OPEC",
+    "Wochenbilanz"
+  ]
+}
