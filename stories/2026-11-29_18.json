@@ -1,0 +1,171 @@
+{
+  "date": "2026-11-29",
+  "edition": "18",
+  "mood": "politik",
+  "ticker": [
+    [
+      "SMI",
+      "14 880,0",
+      0.42
+    ],
+    [
+      "DAX",
+      "25 441,2",
+      0.9
+    ],
+    [
+      "Dow Jones",
+      "50 774,9",
+      1.18
+    ],
+    [
+      "S&P 500",
+      "7 297,5",
+      1.6
+    ],
+    [
+      "Gold",
+      "3 653,00 $",
+      2.45
+    ],
+    [
+      "Brent",
+      "95,44 $",
+      -1.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9144",
+      -0.1
+    ]
+  ],
+  "say": {
+    "AHV": "A H V",
+    "SMI": "S M I",
+    "SRF": "S R F",
+    "Baume-Schneider": "Bohm-Schneider"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "*55,2 %* Nein zur AHV-Mehrwertsteuer",
+      "source": "**Bundeskanzlei, swissinfo** · Schlussresultat So, 29.11.",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Schweiz lehnt die höhere Mehrwertsteuer zur Finanzierung der 13. AHV-Rente mit 55,2 Prozent ab.",
+          "tts": "Guten Abend. Die Schweiz lehnt die höhere Mehrwertsteuer zur Finanzierung der dreizehnten AHV-Rente mit fünfundfünfzig Komma zwei Prozent ab."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 55.2,
+          "dec": 1,
+          "unit": " %",
+          "sign": false,
+          "color": "ink",
+          "label": "**Nein** · Schlussresultat"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "AHV-Vorlage scheitert auch am *Ständemehr*",
+      "source": "**swissinfo, SRF** · Medienkonferenz So, 16:00 Uhr",
+      "lines": [
+        {
+          "cap": "Nur Neuenburg und Basel-Stadt sagen Ja, die Stimmbeteiligung liegt bei 48,3 Prozent.",
+          "tts": "Nur Neuenburg und Basel-Stadt sagen Ja. Die Stimmbeteiligung liegt bei achtundvierzig Komma drei Prozent."
+        },
+        {
+          "cap": "Wie die 13. Rente finanziert wird, ist damit offen, der Bundesrat spricht von einer ernsten Lage.",
+          "tts": "Wie die dreizehnte Rente finanziert wird, ist damit offen. Der Bundesrat spricht von einer ernsten Lage."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 48.3,
+          "dec": 1,
+          "unit": " %",
+          "sign": false,
+          "color": "ink",
+          "label": "**Stimmbeteiligung** · So, 29.11."
+        },
+        {
+          "kind": "statement",
+          "at": 1,
+          "quote": "„Die oberste Priorität ist eine stabile AHV.“",
+          "who": "Elisabeth Baume-Schneider",
+          "role": "Bundesrätin, Vorsteherin EDI"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Ja zum *Kriegsmaterialgesetz*",
+      "source": "**SRF, swissinfo** · So, 29.11.",
+      "lines": [
+        {
+          "cap": "Das revidierte Kriegsmaterialgesetz wird laut SRF mit 54,3 Prozent angenommen, deutlicher als in den Umfragen.",
+          "tts": "Das revidierte Kriegsmaterialgesetz wird laut S R F mit vierundfünfzig Komma drei Prozent angenommen, deutlicher als in den Umfragen."
+        },
+        {
+          "cap": "Auch die Feuerwerksinitiative erreicht Volks- und Ständemehr, die Fairness-Initiative der Mitte scheitert.",
+          "tts": "Auch die Feuerwerksinitiative erreicht Volks- und Ständemehr. Die Fairness-Initiative der Mitte scheitert."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 54.3,
+          "dec": 1,
+          "unit": " %",
+          "sign": false,
+          "color": "ink",
+          "label": "**Ja** · Kriegsmaterialgesetz"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI startet mit *Wochenplus*",
+      "source": "**SIX, AWP** · Schluss Fr, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Zwei Ja, zwei Nein – an der Börse geht der SMI nach einem Wochenplus von 2,1 Prozent in die neue Handelswoche.",
+          "tts": "Fazit: Zwei Ja, zwei Nein. An der Börse geht der S M I nach einem Wochenplus von zwei Komma eins Prozent in die neue Handelswoche."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 2.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Woche bis Fr, 27.11."
+        }
+      ]
+    }
+  ],
+  "title": "Nein zur AHV-Mehrwertsteuer, Ja zum Kriegsmaterialgesetz | Börse am Abend 29.11.",
+  "description": "Die Schweiz lehnt die Mehrwertsteuer-Erhöhung für die 13. AHV-Rente mit 55,2 Prozent ab, auch die Stände sagen Nein. Das Kriegsmaterialgesetz und die Feuerwerksinitiative werden angenommen, die Fairness-Initiative scheitert. Die Finanzierung der 13. AHV-Rente bleibt damit offen.",
+  "tags": [
+    "Börse",
+    "Abstimmung",
+    "AHV",
+    "Mehrwertsteuer",
+    "Kriegsmaterialgesetz",
+    "Feuerwerksinitiative",
+    "SMI",
+    "Schweiz"
+  ]
+}
