@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    [
+      "Brent",
+      "95,44 $",
+      -1.2
+    ],
+    [
+      "Gold",
+      "3 653,00 $",
+      2.45
+    ],
+    [
+      "Bitcoin",
+      "58 905 $",
+      -0.2
+    ],
+    [
+      "SMI",
+      "14 880,0",
+      0.42
+    ],
+    [
+      "DAX",
+      "25 441,2",
+      0.9
+    ],
+    [
+      "S&P 500",
+      "7 297,5",
+      1.6
+    ],
+    [
+      "EUR/CHF",
+      "0,9144",
+      -0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8361",
+      0.2
+    ]
+  ],
+  "say": {
+    "OPEC+": "Opek plus",
+    "OPEC": "Opek",
+    "Brent": "Brennt",
+    "Rystad": "Rüstad",
+    "Jorge Leon": "Chorche Leon",
+    "Coinbase": "Koinbeis"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "OPEC+ vertagt Förderziele bis *Juni*",
+      "source": "**Reuters, OPEC** · So, 29.11.",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die OPEC+ legt keine Förderziele für 2027 fest und vertagt den Entscheid auf ihr Treffen im Juni.",
+          "tts": "Guten Abend. Die OPEC+ legt keine Förderziele für zweitausendsiebenundzwanzig fest und vertagt den Entscheid auf ihr Treffen im Juni."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 95.44,
+          "dec": 2,
+          "unit": " $",
+          "sign": false,
+          "color": "ink",
+          "label": "**Brent** · Schluss Fr, 27.11."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Irak bestreitet die *Kapazitätsprüfung*",
+      "source": "**Reuters, Investing.com** · So, 29.11.",
+      "lines": [
+        {
+          "cap": "Die Prüfung der Förderkapazitäten wird verschoben, weil der Irak die Ergebnisse anficht.",
+          "tts": "Die Prüfung der Förderkapazitäten wird verschoben, weil der Irak die Ergebnisse anficht."
+        },
+        {
+          "cap": "Laut Delegierten bleiben die bisherigen Förderziele im ersten Quartal 2027 bestehen.",
+          "tts": "Laut Delegierten bleiben die bisherigen Förderziele im ersten Quartal zweitausendsiebenundzwanzig bestehen."
+        },
+        {
+          "cap": "Der Analyst Jorge Leon von Rystad Energy spricht von einem Entscheid, nicht zu entscheiden.",
+          "tts": "Der Analyst Jorge Leon von Rystad Energy spricht von einem Entscheid, nicht zu entscheiden."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Die Gruppe hat Zeit gekauft, statt ihre Probleme zu lösen.“",
+          "who": "Jorge Leon",
+          "role": "Leiter geopolitische Analyse, Rystad Energy"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Bitcoin notiert bei *58 905 Dollar*",
+      "source": "**Coinbase** · So, 29.11., 14:10 Uhr",
+      "lines": [
+        {
+          "cap": "Bitcoin notiert am Sonntag bei 58 905 Dollar, 0,2 Prozent tiefer als am Vortag.",
+          "tts": "Bitcoin notiert am Sonntag bei achtundfünfzigtausendneunhundertfünf Dollar, null Komma zwei Prozent tiefer als am Vortag."
+        },
+        {
+          "cap": "Auf Wochensicht verliert die Kryptowährung 2,0 Prozent.",
+          "tts": "Auf Wochensicht verliert die Kryptowährung zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": -0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · 24 Stunden"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -2.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · 7 Tage"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Woche der *Teuerungszahlen*",
+      "source": "**Eurostat, BFS, BLS** · Termine 1.–4.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Am Dienstag folgt die Teuerung im Euroraum, am Mittwoch die der Schweiz und am Freitag der US-Arbeitsmarktbericht.",
+          "tts": "Fazit: Am Dienstag folgt die Teuerung im Euroraum, am Mittwoch die der Schweiz, und am Freitag der U S Arbeitsmarktbericht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Teuerung Euroraum** · Oktober"
+        }
+      ]
+    }
+  ],
+  "title": "OPEC+ vertagt Förderziele 2027 bis Juni, Bitcoin schwächer | Börse in der Nacht 29.11.",
+  "description": "Die OPEC+ legt am Sonntag keine Förderziele für 2027 fest und vertagt den Entscheid auf Juni, nachdem der Irak die Kapazitätsprüfung angefochten hat. Bitcoin bleibt unter 59 000 Dollar. In der neuen Woche folgen Teuerungsdaten aus dem Euroraum und der Schweiz sowie der US-Arbeitsmarktbericht.",
+  "tags": [
+    "Börse",
+    "OPEC+",
+    "Ölpreis",
+    "Brent",
+    "Bitcoin",
+    "Teuerung",
+    "Wochenausblick"
+  ]
+}
