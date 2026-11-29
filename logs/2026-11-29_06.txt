@@ -1,0 +1,7 @@
+job: videos/2026-11-29_06.json
+run: 20261129T042343
+Fertig: https://youtu.be/mIci9gF6ADE
+Status: private
+VIDEO_ID=mIci9gF6ADE
+Veröffentlichung geplant: 2026-11-29T05:00:00Z
+rc=0
