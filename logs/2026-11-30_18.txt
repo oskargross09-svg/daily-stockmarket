@@ -1,0 +1,7 @@
+job: videos/2026-11-30_18.json
+run: 20261130T164015
+Fertig: https://youtu.be/MMmHeeMHg2E
+Status: private
+VIDEO_ID=MMmHeeMHg2E
+Veröffentlichung geplant: 2026-11-30T17:00:00Z
+rc=0
