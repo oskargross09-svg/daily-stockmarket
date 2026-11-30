@@ -1,0 +1,252 @@
+{
+  "date": "2026-11-30",
+  "edition": "18",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "14 863,8",
+      -0.1
+    ],
+    [
+      "Nasdaq",
+      "24 281,2",
+      0.6
+    ],
+    [
+      "Dow Jones",
+      "50 818,7",
+      0.1
+    ],
+    [
+      "MTU",
+      "",
+      -4.2
+    ],
+    [
+      "ABB",
+      "",
+      3.2
+    ],
+    [
+      "Logitech",
+      "",
+      -4.0
+    ],
+    [
+      "EUR/CHF",
+      "0,9165",
+      0.2
+    ],
+    [
+      "Bitcoin",
+      "58 861 $",
+      -2.0
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "MTU": "M T U",
+    "ABB": "A B B",
+    "Logitech": "Lodschitek",
+    "JPMorgan": "Dschei Pi Morgen",
+    "Siemens Energy": "Siemens Enerdschi",
+    "Seagate": "Siegeit",
+    "Western Digital": "Western Didschitel",
+    "Dow Jones": "Dau Dschouns"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "MTU *fällt* am Kapitalmarkttag",
+      "source": "**Xetra, dpa-AFX** · Mo, 15:56 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. MTU Aero Engines enttäuscht mit neuen Zielen und ist Schlusslicht im DAX.",
+          "tts": "Guten Abend. M T U Aero Engines enttäuscht mit neuen Zielen und ist Schlusslicht im Dax."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -4.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**MTU Aero Engines** · Mo, 15:56 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "DAX: Chipwerte gefragt, *MTU* hinten",
+      "source": "**Xetra, finanzen.at, dpa-AFX** · Mo, 15:56 Uhr",
+      "lines": [
+        {
+          "cap": "MTU verliert 4,2 Prozent: Die Ziele bis 2030 bestätigen im Kern die alten Pläne.",
+          "tts": "M T U verliert vier Komma zwei Prozent. Die Ziele bis zweitausenddreissig bestätigen im Kern die alten Pläne."
+        },
+        {
+          "cap": "Gefragt sind Siemens Energy mit plus 2,8 Prozent und Infineon mit plus 2,5 Prozent.",
+          "tts": "Gefragt sind Siemens Energy mit plus zwei Komma acht Prozent und Infineon mit plus zwei Komma fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "DAX-Titel · Mo, 15:56 Uhr",
+          "rows": [
+            [
+              "Siemens Energy",
+              2.75
+            ],
+            [
+              "Infineon",
+              2.45
+            ],
+            [
+              "MTU",
+              -4.24
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI leicht tiefer, *Logitech* schwach",
+      "source": "**SIX, finanzen.at, AWP** · Mo, 17:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert um 17 Uhr 0,1 Prozent tiefer bei 14 863,8 Punkten.",
+          "tts": "Der SMI notiert um siebzehn Uhr null Komma eins Prozent tiefer, bei vierzehntausendachthundertdreiundsechzig Komma acht Punkten."
+        },
+        {
+          "cap": "Logitech fällt 4,0 Prozent nach einer Herabstufung durch JPMorgan, ABB gewinnt 3,2 Prozent.",
+          "tts": "Logitech fällt vier Prozent nach einer Herabstufung durch JPMorgan. ABB gewinnt drei Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14879.97,
+          "to": 14863.78,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -16.19
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel · Mo, 15:41 Uhr",
+          "rows": [
+            [
+              "ABB",
+              3.19
+            ],
+            [
+              "Novartis",
+              -1.79
+            ],
+            [
+              "Logitech",
+              -4.02
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street startet *höher*",
+      "source": "**Nasdaq, NYSE, Yahoo Finance** · Mo, 16:30 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street eröffnet im Plus: Der Nasdaq steigt 0,6 Prozent, der Dow Jones 0,1 Prozent.",
+          "tts": "Die Wall Street eröffnet im Plus. Der Nasdaq steigt null Komma sechs Prozent, der Dow Jones null Komma eins Prozent."
+        },
+        {
+          "cap": "Speicherhersteller sind gefragt: Seagate und Western Digital gewinnen rund zehn Prozent.",
+          "tts": "Speicherhersteller sind gefragt. Seagate und Western Digital gewinnen rund zehn Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 24129.5,
+          "to": 24281.2,
+          "dec": 1,
+          "pct": 0.6,
+          "abs": 151.7
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "US-Indizes · Mo, 16:30 Uhr",
+          "rows": [
+            [
+              "Nasdaq",
+              0.63
+            ],
+            [
+              "S&P 500",
+              0.4
+            ],
+            [
+              "Dow Jones",
+              0.09
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Monatsende *ohne Richtung*",
+      "source": "**SIX, Xetra, NYSE** · Mo, 30.11.",
+      "lines": [
+        {
+          "cap": "Fazit: Europa tritt zum Monatsende an Ort, am Freitag folgt der US-Arbeitsmarktbericht.",
+          "tts": "Fazit: Europa tritt zum Monatsende an Ort. Am Freitag folgt der U S Arbeitsmarktbericht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Mo, 17:00 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "MTU fällt, Logitech schwach, Wall Street höher | Börse am Abend 30.11.",
+  "description": "MTU Aero Engines verliert nach dem Kapitalmarkttag rund 4 Prozent und ist Schlusslicht im DAX. Der SMI notiert kurz vor Schluss leicht tiefer, Logitech leidet unter einer Herabstufung, ABB legt zu. Die Wall Street eröffnet höher, angeführt vom Nasdaq.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "MTU",
+    "Logitech",
+    "Wall Street",
+    "Nasdaq"
+  ]
+}
