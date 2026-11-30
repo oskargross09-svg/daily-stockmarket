@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-30",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "14 844,7",
+      -0.2
+    ],
+    [
+      "DAX",
+      "25 512,3",
+      0.3
+    ],
+    [
+      "Novartis",
+      "",
+      -2.1
+    ],
+    [
+      "ABB",
+      "",
+      2.0
+    ],
+    [
+      "Nasdaq-Fut.",
+      "",
+      1.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9161",
+      0.2
+    ],
+    [
+      "Gold",
+      "3 655 $",
+      0.0
+    ],
+    [
+      "Bitcoin",
+      "59 936 $",
+      0.0
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "SECO": "Seko",
+    "Logitech": "Lodschitek",
+    "JPMorgan": "Dschei Pi Morgen",
+    "Remibrutinib": "Remibrutinib",
+    "Infineon": "Infineon",
+    "Siemens Energy": "Siemens Enerdschi",
+    "BIP": "B I P"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Novartis *bremst* den SMI",
+      "source": "**SIX, AWP** · Mo, 09:35 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Studiendaten von Novartis belasten am Montag den Schweizer Leitindex."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -2.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Novartis** · Mo, 09:35 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI am Vormittag *0,2 %* tiefer",
+      "source": "**SIX, finanzen.ch, AWP** · Mo, 10:40 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert um 10:40 Uhr 0,2 Prozent tiefer bei 14 844,7 Punkten.",
+          "tts": "Der SMI notiert um zehn Uhr vierzig null Komma zwei Prozent tiefer, bei vierzehntausendachthundertvierundvierzig Komma sieben Punkten."
+        },
+        {
+          "cap": "Novartis verliert 2,1 Prozent: Nur eine von zwei Studien zu Remibrutinib erreicht ihr Ziel.",
+          "tts": "Novartis verliert zwei Komma eins Prozent. Nur eine von zwei Studien zu Remibrutinib erreicht ihr Ziel."
+        },
+        {
+          "cap": "Logitech fällt 2,3 Prozent, ABB gewinnt 2,0 Prozent.",
+          "tts": "Logitech fällt zwei Komma drei Prozent, A B B gewinnt zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14879.97,
+          "to": 14844.67,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -35.3
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel · Mo früh",
+          "rows": [
+            [
+              "ABB",
+              2.0
+            ],
+            [
+              "Novartis",
+              -2.1
+            ],
+            [
+              "Logitech",
+              -2.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte heben den *DAX*",
+      "source": "**Xetra, dpa-AFX** · Mo, 10:05 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX steigt um 0,3 Prozent auf 25 512,3 Punkte.",
+          "tts": "Der DAX steigt um null Komma drei Prozent, auf fünfundzwanzigtausendfünfhundertzwölf Komma drei Punkte."
+        },
+        {
+          "cap": "Gefragt sind Chipwerte: Infineon gewinnt 2,8 Prozent, Siemens Energy 2,4 Prozent.",
+          "tts": "Gefragt sind Chipwerte. Infineon gewinnt zwei Komma acht Prozent, Siemens Energy zwei Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25441.24,
+          "to": 25512.34,
+          "dec": 1,
+          "pct": 0.3,
+          "abs": 71.1
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Schweizer Wirtschaft wächst *0,2 %*",
+      "source": "**SECO** · BIP 3. Quartal, Mo, 30.11.",
+      "lines": [
+        {
+          "cap": "Laut SECO wächst die Schweizer Wirtschaft im dritten Quartal um 0,2 Prozent, getragen von der Industrie.",
+          "tts": "Laut SECO wächst die Schweizer Wirtschaft im dritten Quartal um null Komma zwei Prozent, getragen von der Industrie."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**BIP Schweiz** · 3. Quartal"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: US-Futures zeigen *höher*",
+      "source": "**Investing.com, Yahoo Finance** · Mo, 08:10 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die US-Futures zeigen höher, jene auf den Nasdaq 100 liegen 1,1 Prozent im Plus.",
+          "tts": "Fazit: Die U S Futures zeigen höher. Jene auf den Nasdaq hundert liegen eins Komma eins Prozent im Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq-100-Futures** · Mo früh"
+        }
+      ]
+    }
+  ],
+  "title": "Novartis bremst den SMI, Chipwerte heben den DAX | Börse am Mittag 30.11.",
+  "description": "Durchzogene Studiendaten zu Remibrutinib drücken Novartis und den SMI am Vormittag leicht ins Minus, während Chipwerte den DAX stützen. Das SECO bestätigt ein Wachstum der Schweizer Wirtschaft von 0,2 Prozent im dritten Quartal. Die US-Futures zeigen höher.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Novartis",
+    "BIP Schweiz",
+    "Infineon",
+    "Nasdaq"
+  ]
+}
