@@ -1,0 +1,7 @@
+job: videos/2026-11-30_06.json
+run: 20261130T042405
+Fertig: https://youtu.be/hczySk_stqY
+Status: private
+VIDEO_ID=hczySk_stqY
+Veröffentlichung geplant: 2026-11-30T05:00:00Z
+rc=0
