@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Nasdaq", "24 479,2", 1.4],
+    ["S&P 500", "7 344,7", 0.6],
+    ["Dow Jones", "50 823,7", 0.1],
+    ["Summit", "", 92.0],
+    ["Gold", "3 630,85 $", -0.65],
+    ["Brent", "95,62 $", 0.19],
+    ["Bitcoin", "59 042,62 $", -1.52],
+    ["EUR/CHF", "0,9159", 0.1]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Summit Therapeutics": "Sammit Therapjutiks",
+    "Summit": "Sammit",
+    "Keytruda": "Kitruda",
+    "Merck": "Mörk",
+    "SpaceX": "Spejs Ex",
+    "Tesla": "Tesla",
+    "Wall Street Journal": "Wohl Striet Dschörnel",
+    "Goldman Sachs": "Goldmen Sacks"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nasdaq schliesst *1,4 %* höher",
+      "source": "**Nasdaq, Fox Business** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Technologiewerte treiben die Wall Street zum Monatsende an, der Nasdaq gewinnt 1,4 Prozent.",
+         "tts": "Guten Abend. Technologiewerte treiben die Wall Street zum Monatsende an. Der Nasdaq gewinnt eins Komma vier Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.4, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq** · Schluss Mo"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street: *Tech* zieht an",
+      "source": "**Nasdaq, NYSE, dpa-AFX** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Nasdaq schliesst bei 24 479,2 Punkten.",
+         "tts": "Der Nasdaq schliesst bei vierundzwanzigtausendvierhundertneunundsiebzig Komma zwei Punkten."},
+        {"cap": "Der S&P 500 steigt 0,6 Prozent, der Dow Jones 0,1 Prozent.",
+         "tts": "Der S&P 500 steigt null Komma sechs Prozent, der Dow Jones null Komma eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Nasdaq", "sub": "Nasdaq Composite", "from": 24129.5, "to": 24479.21, "dec": 1, "pct": 1.4, "abs": 349.71},
+        {"kind": "bars", "at": 1, "title": "US-Indizes · Schluss Mo", "rows": [["Nasdaq", 1.4], ["S&P 500", 0.6], ["Dow Jones", 0.1]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Summit Therapeutics *verdoppelt* fast",
+      "source": "**Nasdaq, dpa-AFX** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {"cap": "Summit Therapeutics steigt 92 Prozent.",
+         "tts": "Summit Therapeutics steigt zweiundneunzig Prozent."},
+        {"cap": "Studiendaten zu ihrem Lungenkrebs-Mittel übertreffen laut Berichten Keytruda von Merck.",
+         "tts": "Studiendaten zu ihrem Lungenkrebs-Mittel übertreffen laut Berichten Keytruda von Merck."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 92, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**Summit Therapeutics** · Schluss Mo"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Tesla gefragt: *Fusion* mit SpaceX",
+      "source": "**Nasdaq, dpa-AFX, WSJ** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {"cap": "Tesla gewinnt bis zu 3,4 Prozent.",
+         "tts": "Tesla gewinnt bis zu drei Komma vier Prozent."},
+        {"cap": "Laut Wall Street Journal rückt ein Zusammenschluss mit SpaceX näher.",
+         "tts": "Laut Wall Street Journal rückt ein Zusammenschluss mit SpaceX näher."},
+        {"cap": "Goldman Sachs steigt 2,2 Prozent nach einer Kaufempfehlung der UBS.",
+         "tts": "Goldman Sachs steigt zwei Komma zwei Prozent nach einer Kaufempfehlung der U B S."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "US-Titel · Schluss Mo", "rows": [["Tesla", 3.4], ["Goldman Sachs", 2.2], ["Nvidia", 1.3]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: *Erholung* zum Monatsende",
+      "source": "**NYSE, Nasdaq** · Schluss Mo, 30.11.",
+      "lines": [
+        {"cap": "Fazit: Die Wall Street erholt sich zum Monatsende, am Freitag folgt der US-Arbeitsmarktbericht.",
+         "tts": "Fazit: Die Wall Street erholt sich zum Monatsende. Am Freitag folgt der U S Arbeitsmarktbericht."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**S&P 500** · Schluss Mo"}
+      ]
+    }
+  ],
+  "title": "Nasdaq +1,4 %, Summit fast verdoppelt, Tesla gefragt | Börse in der Nacht 30.11.",
+  "description": "Technologiewerte treiben die Wall Street am letzten Handelstag im November an: Der Nasdaq schliesst 1,4 Prozent höher. Summit Therapeutics steigt nach Studiendaten um 92 Prozent, Tesla profitiert von Berichten über eine Fusion mit SpaceX. Am Freitag folgt der US-Arbeitsmarktbericht.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "S&P 500", "Dow Jones", "Tesla", "Summit Therapeutics"]
+}
