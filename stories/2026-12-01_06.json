@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-01",
+  "edition": "06",
+  "mood": "flat",
+  "ticker": [
+    [
+      "Hang Seng",
+      "",
+      -1.1
+    ],
+    [
+      "Nikkei",
+      "",
+      -0.2
+    ],
+    [
+      "SMI",
+      "14 862,3",
+      -0.1
+    ],
+    [
+      "DAX",
+      "25 373,7",
+      -0.3
+    ],
+    [
+      "Nasdaq",
+      "24 479,2",
+      1.4
+    ],
+    [
+      "Gold",
+      "3 605 $",
+      -0.6
+    ],
+    [
+      "EUR/CHF",
+      "0,9159",
+      0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8416",
+      0.7
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Hang Seng": "Häng Seng",
+    "Nikkei": "Nikkei",
+    "Kospi": "Kospi",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Novartis": "Novartis"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Hang Seng fällt *1,1 %* im frühen Handel",
+      "source": "**Xinhua, Reuters** · Di, 03:20 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. In Hongkong fällt der Hang Seng im frühen Handel 1,1 Prozent.",
+          "tts": "Guten Morgen. In Hongkong fällt der Hang Seng im frühen Handel eins Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Hang Seng** · Di, früh"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Tokio: Nikkei *pausiert* über 60 000",
+      "source": "**Saxo, Reuters** · Schluss Mo / Di, 03:20 Uhr",
+      "lines": [
+        {
+          "cap": "Am Montag schliesst der Nikkei 2,3 Prozent höher, erstmals seit dem 13. November über 60 000 Punkten.",
+          "tts": "Am Montag schliesst der Nikkei zwei Komma drei Prozent höher, erstmals seit dem dreizehnten November über sechzigtausend Punkten."
+        },
+        {
+          "cap": "Heute früh notiert er 0,2 Prozent tiefer.",
+          "tts": "Heute früh notiert er null Komma zwei Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nikkei 225",
+          "sub": "Schluss Mo, Tokio",
+          "from": 58711.11,
+          "to": 60070.75,
+          "dec": 1,
+          "pct": 2.3,
+          "abs": 1359.64
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Asien · Di, früh",
+          "rows": [
+            [
+              "Kospi",
+              1.5
+            ],
+            [
+              "Nikkei",
+              -0.2
+            ],
+            [
+              "Hang Seng",
+              -1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI und DAX schliessen *leicht tiefer*",
+      "source": "**SIX, Xetra, Nasdaq** · Schluss Mo",
+      "lines": [
+        {
+          "cap": "Der SMI beendet den Montag 0,1 Prozent tiefer bei 14 862,3 Punkten.",
+          "tts": "Der S M I beendet den Montag null Komma eins Prozent tiefer bei vierzehntausendachthundertzweiundsechzig Komma drei Punkten."
+        },
+        {
+          "cap": "Novartis verliert 2,2 Prozent, der DAX 0,3 Prozent.",
+          "tts": "Novartis verliert zwei Komma zwei Prozent, der Dax null Komma drei Prozent."
+        },
+        {
+          "cap": "In New York steigt der Nasdaq 1,4 Prozent.",
+          "tts": "In New York steigt der Nasdaq eins Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14879.97,
+          "to": 14862.27,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -17.7
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss Mo",
+          "rows": [
+            [
+              "Nasdaq",
+              1.4
+            ],
+            [
+              "SMI",
+              -0.1
+            ],
+            [
+              "DAX",
+              -0.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Heute im Fokus: *Inflation* Eurozone",
+      "source": "**Eurostat-Termin, dpa-AFX** · Di, 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Um 11 Uhr folgen die Inflationsdaten der Eurozone für November.",
+          "tts": "Um elf Uhr folgen die Inflationsdaten der Eurozone für November."
+        },
+        {
+          "cap": "Erwartet werden 3,9 Prozent nach 4,0 Prozent im Oktober.",
+          "tts": "Erwartet werden drei Komma neun Prozent, nach vier Prozent im Oktober."
+        },
+        {
+          "cap": "Am 9. Dezember entscheidet die US-Notenbank, die Märkte rechnen mit einer Zinserhöhung.",
+          "tts": "Am neunten Dezember entscheidet die U S Notenbank. Die Märkte rechnen mit einer Zinserhöhung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Inflation Eurozone** · Prognose Nov"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: *Uneinheitlicher* Start in den Dezember",
+      "source": "**Reuters** · Di, 03:20 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Asien startet uneinheitlich in den Dezember, im Fokus stehen Inflation und Zinsen.",
+          "tts": "Fazit: Asien startet uneinheitlich in den Dezember. Im Fokus stehen Inflation und Zinsen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Kospi** · Di, früh"
+        }
+      ]
+    }
+  ],
+  "title": "Hang Seng −1,1 %, Nikkei pausiert über 60 000 | Börse am Morgen 01.12.",
+  "description": "Hongkong startet schwächer in den Dezember, der Hang Seng fällt im frühen Handel 1,1 Prozent. Der Nikkei legt nach dem Sprung über 60 000 Punkte eine Pause ein, der Kospi steigt. SMI und DAX schlossen am Montag leicht tiefer; heute stehen die Inflationsdaten der Eurozone im Fokus.",
+  "tags": [
+    "Börse",
+    "Hang Seng",
+    "Nikkei",
+    "SMI",
+    "DAX",
+    "Inflation",
+    "Eurozone"
+  ]
+}
