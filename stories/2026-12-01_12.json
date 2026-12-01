@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-01",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "DAX",
+      "25 527,1",
+      0.6
+    ],
+    [
+      "Roche",
+      "401,40",
+      -0.6
+    ],
+    [
+      "Novartis",
+      "126,52",
+      0.6
+    ],
+    [
+      "EUR/CHF",
+      "0,9161",
+      0.0
+    ],
+    [
+      "USD/CHF",
+      "0,8387",
+      -0.3
+    ],
+    [
+      "Gold",
+      "3 651 $",
+      0.6
+    ],
+    [
+      "Bitcoin",
+      "51 077 Fr.",
+      1.8
+    ]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "EZB": "E Z B",
+    "ISM": "I S M",
+    "Eurostat": "Eurostat"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Inflation Eurozone sinkt auf *3,7 %*",
+      "source": "**Eurostat, Handelsblatt** · Di, 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Inflation in der Eurozone sinkt im November auf 3,7 Prozent.",
+          "tts": "Die Inflation in der Eurozone sinkt im November auf drei Komma sieben Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Inflation Eurozone** · Nov"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Teuerung *tiefer* als erwartet",
+      "source": "**Eurostat, Handelsblatt** · Schnellschätzung, Di 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Im Oktober lag sie bei 4,0 Prozent, erwartet waren 3,9 Prozent.",
+          "tts": "Im Oktober lag sie bei vier Prozent, erwartet waren drei Komma neun Prozent."
+        },
+        {
+          "cap": "Die Kerninflation sinkt von 2,6 auf 2,4 Prozent.",
+          "tts": "Die Kerninflation sinkt von zwei Komma sechs auf zwei Komma vier Prozent."
+        },
+        {
+          "cap": "Händler rechnen trotzdem mit einer Zinserhöhung der EZB am 17. Dezember.",
+          "tts": "Händler rechnen trotzdem mit einer Zinserhöhung der EZB am siebzehnten Dezember."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Inflation Eurozone",
+          "rows": [
+            [
+              "Oktober",
+              4.0
+            ],
+            [
+              "Prognose",
+              3.9
+            ],
+            [
+              "November",
+              3.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt *0,6 %* am Vormittag",
+      "source": "**Xetra, dpa-AFX** · Di, 10:46 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX steigt am Vormittag 0,6 Prozent auf 25 527 Punkte.",
+          "tts": "Der DAX steigt am Vormittag null Komma sechs Prozent auf fünfundzwanzigtausendfünfhundertsiebenundzwanzig Punkte."
+        },
+        {
+          "cap": "Siemens Energy gewinnt 2,7 Prozent, Lufthansa verliert fast 3 Prozent.",
+          "tts": "Siemens Energy gewinnt zwei Komma sieben Prozent, Lufthansa verliert fast drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25373.68,
+          "to": 25527.11,
+          "dec": 1,
+          "pct": 0.6,
+          "abs": 153.43
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 2.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Siemens Energy** · Di, Vormittag"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI gibt *Startgewinne* ab",
+      "source": "**SIX, finanzen.ch** · Di, 09:10 bis 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI startet 0,4 Prozent höher, gibt die Gewinne bis zum späten Vormittag aber wieder ab.",
+          "tts": "Der SMI startet null Komma vier Prozent höher, gibt die Gewinne bis zum späten Vormittag aber wieder ab."
+        },
+        {
+          "cap": "Roche notiert am Morgen 0,6 Prozent tiefer.",
+          "tts": "Roche notiert am Morgen null Komma sechs Prozent tiefer."
+        },
+        {
+          "cap": "Um 16 Uhr folgt der US-Einkaufsmanagerindex ISM.",
+          "tts": "Um sechzehn Uhr folgt der U S Einkaufsmanagerindex ISM."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Eröffnung Di"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -0.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Roche** · Di, 09:28 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Inflation sinkt, *Zinsen* im Blick",
+      "source": "**Handelsblatt** · Di, 11:01 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die Inflation sinkt, die Märkte erwarten dennoch einen Einlagensatz von 2,75 Prozent.",
+          "tts": "Fazit: Die Inflation sinkt, die Märkte erwarten dennoch einen Einlagensatz von zwei Komma sieben fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 2.75,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**EZB-Einlagensatz** · erwartet 17.12."
+        }
+      ]
+    }
+  ],
+  "title": "Euro-Inflation sinkt auf 3,7 %, DAX im Plus | Börse am Mittag 01.12.",
+  "description": "Die Inflation in der Eurozone sinkt im November auf 3,7 Prozent und damit stärker als erwartet. Der DAX steigt am Vormittag 0,6 Prozent, der SMI gibt seine Startgewinne ab. Trotz tieferer Teuerung rechnen die Märkte mit einer Zinserhöhung der EZB am 17. Dezember.",
+  "tags": [
+    "Börse",
+    "Inflation",
+    "Eurozone",
+    "EZB",
+    "DAX",
+    "SMI",
+    "Roche"
+  ]
+}
