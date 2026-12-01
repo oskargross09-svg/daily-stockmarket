@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-01",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 958,6", 0.6],
+    ["DAX", "25 545,4", 0.7],
+    ["Dow Jones", "50 771,2", -0.1],
+    ["Nasdaq", "24 566,4", 0.4],
+    ["EUR/CHF", "0,9198", 0.4],
+    ["Gold", "3 601 $", -0.8],
+    ["Öl", "94,6 $", -1.2],
+    ["Bitcoin", "51 439 Fr.", 2.6]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "ABB": "A B B"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "DAX und SMI legen *zu*",
+      "source": "**Xetra, finanzen.net** · Di, 16:57 Uhr",
+      "lines": [
+        {"cap": "Die Börsen in Frankfurt und Zürich legen am Dienstag zu, der DAX steigt am späten Nachmittag 0,7 Prozent.",
+         "tts": "Die Börsen in Frankfurt und Zürich legen am Dienstag zu, der DAX steigt am späten Nachmittag null Komma sieben Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Di, 16:57 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt über *25 500* Punkte",
+      "source": "**Xetra, finanzen.net** · Di, 16:57 Uhr",
+      "lines": [
+        {"cap": "Der DAX notiert bei 25 545 Punkten, 172 Punkte über dem Vortag.",
+         "tts": "Der DAX notiert bei fünfundzwanzigtausendfünfhundertfünfundvierzig Punkten, hundertzweiundsiebzig Punkte über dem Vortag."},
+        {"cap": "Gesucht sind Siemens Energy, Commerzbank und Bayer, SAP und Zalando geben nach.",
+         "tts": "Gesucht sind Siemens Energy, Commerzbank und Bayer, S A P und Zalando geben nach."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25373.68, "to": 25545.35, "dec": 1, "pct": 0.7, "abs": 171.67}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI steigt *0,6 %*, Sandoz vorne",
+      "source": "**SIX, finanzen.ch** · Di, 15:40 bis 16:54 Uhr",
+      "lines": [
+        {"cap": "Der SMI steigt am späten Nachmittag 0,6 Prozent auf 14 959 Punkte.",
+         "tts": "Der SMI steigt am späten Nachmittag null Komma sechs Prozent auf vierzehntausendneunhundertneunundfünfzig Punkte."},
+        {"cap": "Sandoz und ABB gewinnen am Nachmittag fast 2 Prozent, Sika verliert knapp 1 Prozent.",
+         "tts": "Sandoz und ABB gewinnen am Nachmittag fast zwei Prozent, Sika verliert knapp ein Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14862.27, "to": 14958.56, "dec": 1, "pct": 0.6, "abs": 96.29},
+        {"kind": "bars", "at": 1, "title": "SMI-Titel · Di, 15:40 Uhr", "rows": [["Sandoz", 1.96], ["ABB", 1.72], ["Sika", -0.93]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street startet *uneinheitlich*",
+      "source": "**Reuters** · Eröffnung Di, 15:30 Uhr",
+      "lines": [
+        {"cap": "In New York steigen zur Eröffnung der Nasdaq 0,4 und der S&P 500 0,3 Prozent.",
+         "tts": "In New York steigen zur Eröffnung der Nasdaq null Komma vier und der S&P 500 null Komma drei Prozent."},
+        {"cap": "Der Dow Jones gibt 0,1 Prozent nach.",
+         "tts": "Der Dow Jones gibt null Komma eins Prozent nach."},
+        {"cap": "Aktien aus dem Bereich künstliche Intelligenz erholen sich weiter."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Eröffnung New York", "rows": [["Nasdaq", 0.36], ["S&P 500", 0.32], ["Dow Jones", -0.10]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Aktien höher, *Gold* tiefer",
+      "source": "**finanzen.at** · Di, Nachmittag",
+      "lines": [
+        {"cap": "Fazit: Aktien legen zu, Gold verbilligt sich um 0,8 Prozent.",
+         "tts": "Fazit: Aktien legen zu, Gold verbilligt sich um null Komma acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.8, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Gold** · Di, Nachmittag"}
+      ]
+    }
+  ],
+  "title": "DAX und SMI im Plus, Wall Street uneinheitlich | Börse am Abend 01.12.",
+  "description": "Der DAX steigt am späten Nachmittag 0,7 Prozent, der SMI 0,6 Prozent – angeführt von Siemens Energy und Sandoz. An der Wall Street legen Nasdaq und S&P 500 zur Eröffnung zu, der Dow Jones gibt leicht nach.",
+  "tags": ["Börse", "SMI", "DAX", "Wall Street", "Siemens Energy", "Sandoz", "Gold"]
+}
