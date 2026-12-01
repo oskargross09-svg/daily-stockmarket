@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-01",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "50 935,3", 0.2],
+    ["S&P 500", "7 404,2", 0.8],
+    ["Nasdaq", "24 800,1", 1.3],
+    ["Brent", "94,79 $", 4.8],
+    ["EUR/CHF", "0,9197", 0.4],
+    ["USD/CHF", "0,8468", 0.7],
+    ["Bitcoin", "61 200 $", 2.7]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Marvell": "Marwell",
+    "Brent": "Brent",
+    "Fed": "Fed"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nasdaq steigt *1,3 %*",
+      "source": "**Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Wall Street schliesst am Dienstag höher, Technologiewerte führen den Anstieg an."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.3, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq** · Schluss Di"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Tech-Erholung trägt die *Wall Street*",
+      "source": "**NYSE, Nasdaq, dpa-AFX** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Nasdaq Composite steigt 1,3 Prozent auf 24 800 Punkte, der S&P 500 gewinnt 0,8 Prozent.",
+         "tts": "Der Nasdaq Composite steigt eins Komma drei Prozent auf vierundzwanzigtausendachthundert Punkte, der S&P 500 gewinnt null Komma acht Prozent."},
+        {"cap": "Der Dow Jones legt 0,2 Prozent zu, Cisco und Caterpillar steigen über 3 Prozent.",
+         "tts": "Der Dow Jones legt null Komma zwei Prozent zu, Cisco und Caterpillar steigen über drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss New York", "rows": [["Nasdaq", 1.31], ["S&P 500", 0.81], ["Dow Jones", 0.22]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Ölpreis steigt fast *5 %*",
+      "source": "**Reuters** · Schluss Di",
+      "lines": [
+        {"cap": "Brent-Öl verteuert sich um 4,8 Prozent auf 94,79 Dollar je Fass.",
+         "tts": "Brent-Öl verteuert sich um vier Komma acht Prozent auf vierundneunzig Dollar neunundsiebzig je Fass."},
+        {"cap": "Irans Revolutionsgarden melden, drei Tanker seien in der Strasse von Hormus auf Minen gelaufen."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Brent", "sub": "Rohöl, Februar-Kontrakt", "from": 90.44, "to": 94.79, "dec": 2, "unit": "$", "pct": 4.8, "abs": 4.35, "absUnit": "$", "absDec": 2}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Marvell: Umsatz *+52 %*, Aktie tiefer",
+      "source": "**Marvell, Reuters** · nachbörslich Di",
+      "lines": [
+        {"cap": "Der Chipkonzern Marvell steigert den Quartalsumsatz um 52 Prozent auf 3,16 Milliarden Dollar.",
+         "tts": "Der Chipkonzern Marvell steigert den Quartalsumsatz um zweiundfünfzig Prozent auf drei Komma eins sechs Milliarden Dollar."},
+        {"cap": "Die Aktie gibt nachbörslich nach, im regulären Handel war sie 6 Prozent gestiegen.",
+         "tts": "Die Aktie gibt nachbörslich nach, im regulären Handel war sie sechs Prozent gestiegen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 52, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**Marvell** · Umsatz Q3 zum Vorjahr"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Blick auf die *Fed*",
+      "source": "**Forbes, finanzen.net** · Stand Di",
+      "lines": [
+        {"cap": "Fazit: Die Märkte erwarten, dass die US-Notenbank am 9. Dezember den Leitzins um 0,25 Prozentpunkte erhöht.",
+         "tts": "Fazit: Die Märkte erwarten, dass die US-Notenbank am neunten Dezember den Leitzins um null Komma zwei fünf Prozentpunkte erhöht."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.25, "dec": 2, "unit": "%", "sign": true, "color": "ink", "label": "**Fed** · erwartet am 9. Dezember"}
+      ]
+    }
+  ],
+  "title": "Nasdaq +1,3 %, Ölpreis springt fast 5 % | Börse in der Nacht 01.12.",
+  "description": "Technologiewerte tragen die Wall Street: Der Nasdaq schliesst 1,3 Prozent höher, der Dow Jones 0,2 Prozent. Brent-Öl verteuert sich nach Minen-Meldungen aus der Strasse von Hormus um 4,8 Prozent, und vor dem Fed-Entscheid am 9. Dezember erwarten die Märkte eine Zinserhöhung.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "Dow Jones", "Ölpreis", "Marvell", "Fed"]
+}
