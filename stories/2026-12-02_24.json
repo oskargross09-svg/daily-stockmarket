@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-02",
+  "edition": "24",
+  "mood": "flat",
+  "ticker": [
+    ["Dow Jones", "51 257,3", 0.6],
+    ["S&P 500", "7 401,3", 0.0],
+    ["Nasdaq", "24 689,0", -0.4],
+    ["Brent", "95,30 $", 0.5],
+    ["EUR/CHF", "0,9204", 0.1],
+    ["USD/CHF", "0,8493", 0.3],
+    ["Bitcoin", "59 475 $", -0.1]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Salesforce": "Seilsfors",
+    "Nvidia": "Enwidia",
+    "Jensen Huang": "Dschensen Huang",
+    "Brian Mast": "Braien Mast",
+    "Fed": "Fed"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Salesforce fällt nachbörslich *9 %*",
+      "source": "**Nasdaq, Investing.com** · nachbörslich Mi",
+      "lines": [
+        {"cap": "Die Salesforce-Aktie fällt nach Börsenschluss rund 9 Prozent, trotz besserer Zahlen als erwartet.",
+         "tts": "Die Salesforce-Aktie fällt nach Börsenschluss rund neun Prozent, trotz besserer Zahlen als erwartet."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -9, "dec": 0, "unit": "%", "sign": true, "color": "down", "label": "**Salesforce** · nachbörslich Mi"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Dow steigt, *Nasdaq* gibt nach",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Dow Jones schliesst 0,6 Prozent höher bei 51 257 Punkten.",
+         "tts": "Der Dow Jones schliesst null Komma sechs Prozent höher bei einundfünfzigtausendzweihundertsiebenundfünfzig Punkten."},
+        {"cap": "Der S&P 500 bleibt fast unverändert, der Nasdaq Composite fällt 0,4 Prozent.",
+         "tts": "Der S&P 500 bleibt fast unverändert, der Nasdaq Composite fällt null Komma vier Prozent."},
+        {"cap": "Gesundheitswerte sind gesucht, Nvidia belastet am stärksten."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial Average", "from": 50935.33, "to": 51257.32, "dec": 1, "pct": 0.6, "abs": 321.99},
+        {"kind": "bars", "at": 1, "title": "Schluss New York", "rows": [["Dow Jones", 0.6], ["S&P 500", 0.0], ["Nasdaq", -0.4]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Schwacher *Ausblick* bei Salesforce",
+      "source": "**Salesforce, Investing.com** · Mi, nach 22:00 Uhr",
+      "lines": [
+        {"cap": "Im dritten Quartal steigt der Umsatz 13 Prozent auf 11,6 Milliarden Dollar.",
+         "tts": "Im dritten Quartal steigt der Umsatz dreizehn Prozent auf elf Komma sechs Milliarden Dollar."},
+        {"cap": "Der Ausblick auf das vierte Quartal liegt aber bei Umsatz und Gewinn unter den Schätzungen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 13, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**Umsatz Q3** · zum Vorjahr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Druck auf *Nvidia*-Chef Huang",
+      "source": "**AP** · Mi",
+      "lines": [
+        {"cap": "US-Abgeordnete kritisieren Nvidia-Chef Jensen Huang nach einer Anhörung zu Chip-Lieferungen nach China."},
+        {"cap": "Der Ausschussvorsitzende Brian Mast wirft ihm vorsätzliche Blindheit vor."}
+      ],
+      "objects": [
+        {"kind": "statement", "quote": "„Willful blindness“", "who": "Brian Mast", "role": "Vorsitzender Aussenausschuss, US-Repräsentantenhaus"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: US-Rendite bei *5,08 %*",
+      "source": "**AP** · Schluss Mi",
+      "lines": [
+        {"cap": "Fazit: Die Rendite zehnjähriger US-Staatsanleihen steigt auf 5,08 Prozent, der Blick geht auf die Fed.",
+         "tts": "Fazit: Die Rendite zehnjähriger US-Staatsanleihen steigt auf fünf Komma null acht Prozent, der Blick geht auf die Fed."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.08, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**US-Rendite 10 J.** · Schluss Mi"}
+      ]
+    }
+  ],
+  "title": "Salesforce fällt nachbörslich, Dow +0,6 % | Börse in der Nacht 02.12.",
+  "description": "Die Wall Street schliesst am Mittwoch uneinheitlich: Der Dow Jones steigt, Nvidia belastet den Nasdaq. Nach Börsenschluss fällt Salesforce trotz starker Quartalszahlen wegen eines schwachen Ausblicks.",
+  "tags": ["Börse", "Wall Street", "Dow Jones", "Nasdaq", "Salesforce", "Nvidia", "Fed"]
+}
