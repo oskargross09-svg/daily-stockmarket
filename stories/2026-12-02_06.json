@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Nikkei", "61 357,5", 1.7],
+    ["Hang Seng", "22 550", -1.1],
+    ["Nasdaq", "24 800,1", 1.3],
+    ["S&P 500", "7 404,2", 0.8],
+    ["Dow Jones", "50 935,3", 0.2],
+    ["SMI", "14 976,2", 0.8],
+    ["DAX", "25 558,8", 0.7],
+    ["Brent", "94,79 $", 4.8]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Hang Seng": "Häng Seng",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Berkshire Hathaway": "Börkschir Hässeweh",
+    "Berkshire": "Börkschir",
+    "Warren Buffett": "Worren Baffett",
+    "Greg Abel": "Gräg Äibel"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Tokio steigt *1,7 %* bis Mittag",
+      "source": "**Reuters, Longbridge** · Mi, Mittagspause Tokio",
+      "lines": [
+        {"cap": "Die Börse in Tokio folgt der Wall Street und legt am Morgen deutlich zu."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei 225** · Mi, Mittagspause"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Asien: Tokio hoch, *Hongkong* tiefer",
+      "source": "**Reuters, Longbridge** · Mi, Mittagspause",
+      "lines": [
+        {"cap": "Der Nikkei steigt bis zur Mittagspause um 1,7 Prozent auf 61 357 Punkte.",
+         "tts": "Der Nikkei steigt bis zur Mittagspause um eins Komma sieben Prozent auf einundsechzigtausenddreihundertsiebenundfünfzig Punkte."},
+        {"cap": "Der Hang Seng in Hongkong fällt dagegen um 1,1 Prozent.",
+         "tts": "Der Hang Seng in Hongkong fällt dagegen um eins Komma eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien · Mi, Mittag", "rows": [["Nikkei", 1.66], ["Hang Seng", -1.1]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte tragen die *Wall Street*",
+      "source": "**NYSE, Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {"cap": "In New York schliesst der Nasdaq am Dienstag 1,3 Prozent höher.",
+         "tts": "In New York schliesst der Nasdaq am Dienstag eins Komma drei Prozent höher."},
+        {"cap": "Der S&P 500 gewinnt 0,8 Prozent, der Dow Jones 0,2 Prozent.",
+         "tts": "Der S&P 500 gewinnt null Komma acht Prozent, der Dow Jones null Komma zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss New York", "rows": [["Nasdaq", 1.31], ["S&P 500", 0.83], ["Dow Jones", 0.22]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Warren Buffett mit *96* gestorben",
+      "source": "**Berkshire Hathaway** · Mitteilung Di",
+      "lines": [
+        {"cap": "Berkshire Hathaway meldet den Tod von Warren Buffett, der Investor wurde 96 Jahre alt.",
+         "tts": "Berkshire Hathaway meldet den Tod von Warren Buffett, der Investor wurde sechsundneunzig Jahre alt."},
+        {"cap": "Konzernchef Greg Abel schreibt: Wir alle bei Berkshire werden ihn vermissen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 96, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Warren Buffett** · Jahre"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI zuletzt *+0,8 %*",
+      "source": "**SIX** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {"cap": "Fazit: Der SMI schloss gestern 0,8 Prozent höher, um 8.30 Uhr folgen die Schweizer Teuerungsdaten.",
+         "tts": "Fazit: Der S M I schloss gestern null Komma acht Prozent höher, um acht Uhr dreissig folgen die Schweizer Teuerungsdaten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Schluss Di"}
+      ]
+    }
+  ],
+  "title": "Tokio +1,7 %, Warren Buffett gestorben | Börse am Morgen 02.12.",
+  "description": "Die Börse in Tokio folgt der festen Wall Street: Der Nikkei steigt bis Mittag 1,7 Prozent, Hongkong gibt nach. Berkshire Hathaway meldet den Tod von Warren Buffett im Alter von 96 Jahren. In der Schweiz stehen heute die Teuerungsdaten für November an.",
+  "tags": ["Börse", "Nikkei", "Hang Seng", "Nasdaq", "Warren Buffett", "Berkshire Hathaway", "SMI"]
+}
