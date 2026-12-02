@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-02",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "15 162,7", 1.2],
+    ["DAX", "25 780,2", 0.9],
+    ["Dow Jones", "51 228", 0.6],
+    ["Nasdaq 100", "27 286", -0.9],
+    ["EUR/CHF", "0,9211", 0.2],
+    ["Gold", "3 645 $", 1.1],
+    ["Brent", "94,84 $", 0.2],
+    ["Bitcoin", "59 653 $", -1.2]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "ABB": "A B B",
+    "UBS": "U B S",
+    "ADP": "A D P",
+    "Nasdaq": "Nasdäk",
+    "Nvidia": "Enwidia"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Pharma hebt SMI um *1,2 %*",
+      "source": "**SIX, cash.ch** · Mi, 17:18 Uhr",
+      "lines": [
+        {"cap": "Die Schweizer Börse legt am Mittwoch deutlich zu, der SMI steigt 1,2 Prozent.",
+         "tts": "Die Schweizer Börse legt am Mittwoch deutlich zu, der S M I steigt eins Komma zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Mi, 17:18 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Novartis und ABB *vorne*",
+      "source": "**SIX, finanzen.ch** · Mi, 16:17 bis 17:18 Uhr",
+      "lines": [
+        {"cap": "Der SMI steht kurz vor Handelsschluss bei 15 163 Punkten.",
+         "tts": "Der S M I steht kurz vor Handelsschluss bei fünfzehntausendhundertdreiundsechzig Punkten."},
+        {"cap": "Gesucht sind Novartis, ABB und Roche, UBS gibt leicht nach."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14976.17, "to": 15162.74, "dec": 1, "pct": 1.2, "abs": 186.57},
+        {"kind": "bars", "at": 1, "title": "SMI-Titel · 16:17 Uhr", "rows": [["Novartis", 2.25], ["ABB", 1.88], ["Roche", 1.21], ["UBS", -0.44]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt Richtung *25 800*",
+      "source": "**Xetra, finanzen.ch** · Mi, 15:46 Uhr",
+      "lines": [
+        {"cap": "Der DAX in Frankfurt steigt am Nachmittag 0,9 Prozent auf 25 780 Punkte.",
+         "tts": "Der Dax in Frankfurt steigt am Nachmittag null Komma neun Prozent auf fünfundzwanzigtausendsiebenhundertachtzig Punkte."},
+        {"cap": "Airbus und Daimler Truck gewinnen rund 5 Prozent, Volkswagen gibt nach.",
+         "tts": "Airbus und Daimler Truck gewinnen rund fünf Prozent, Volkswagen gibt nach."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25558.80, "to": 25780.23, "dec": 1, "pct": 0.9, "abs": 221.43}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street *gespalten*",
+      "source": "**NYSE, Nasdaq, cash.ch** · Mi, 16:45 Uhr",
+      "lines": [
+        {"cap": "In New York steigt der Dow Jones 0,6 Prozent, der Nasdaq 100 verliert 0,9 Prozent.",
+         "tts": "In New York steigt der Dow Jones null Komma sechs Prozent, der Nasdäk hundert verliert null Komma neun Prozent."},
+        {"cap": "Nvidia gibt rund 4 Prozent nach.",
+         "tts": "Nvidia gibt rund vier Prozent nach."},
+        {"cap": "Die ADP-Daten zeigen wie erwartet mehr Stellen in der US-Privatwirtschaft.",
+         "tts": "Die A D P Daten zeigen wie erwartet mehr Stellen in der US-Privatwirtschaft."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Wall Street · 16:45 Uhr", "rows": [["Dow Jones", 0.57], ["Nasdaq 100", -0.86]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI *+1,2 %*",
+      "source": "**SIX** · Mi, 17:18 Uhr",
+      "lines": [
+        {"cap": "Fazit: Pharma und Industrie heben den SMI deutlich über 15 000 Punkte.",
+         "tts": "Fazit: Pharma und Industrie heben den S M I deutlich über fünfzehntausend Punkte."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Mi, 17:18 Uhr"}
+      ]
+    }
+  ],
+  "title": "Pharma hebt SMI um 1,2 %, Nasdaq im Minus | Börse am Abend 02.12.",
+  "description": "Novartis, ABB und Roche heben den SMI am Mittwoch deutlich über 15 000 Punkte, auch der DAX legt zu. In New York steigt der Dow Jones, während Technologiewerte wie Nvidia nachgeben.",
+  "tags": ["Börse", "SMI", "DAX", "Dow Jones", "Nasdaq", "Novartis", "Nvidia", "Schweiz"]
+}
