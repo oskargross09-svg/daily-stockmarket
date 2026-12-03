@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-03",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    [
+      "Nikkei",
+      "61 468,5",
+      1.4
+    ],
+    [
+      "SMI",
+      "15 157,2",
+      1.2
+    ],
+    [
+      "DAX",
+      "25 801,2",
+      0.9
+    ],
+    [
+      "Dow Jones",
+      "51 257,3",
+      0.6
+    ],
+    [
+      "S&P 500",
+      "7 401,3",
+      0.0
+    ],
+    [
+      "Nasdaq",
+      "24 689,0",
+      -0.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9206",
+      0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8494",
+      0.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Salesforce": "Seilsfors",
+    "Nvidia": "Enwidia",
+    "Jensen Huang": "Dschensen Huang",
+    "Nikkei": "Nikkei",
+    "Airbus": "Airbus"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Tokio legt am Mittag *1,4 %* zu",
+      "source": "**Kyodo, Diamond Zai** · Mittag Do, 11:30 Uhr Tokio",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Der japanische Nikkei steigt bis zur Mittagspause 1,4 Prozent auf 61 468 Punkte.",
+          "tts": "Guten Morgen. Der japanische Nikkei steigt bis zur Mittagspause eins Komma vier Prozent auf einundsechzigtausendvierhundertachtundsechzig Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nikkei 225** · Mittag Do"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street schliesst *uneinheitlich*",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones schliesst 0,6 Prozent höher.",
+          "tts": "Der Dow Jones schliesst null Komma sechs Prozent höher."
+        },
+        {
+          "cap": "Der S&P 500 bleibt fast unverändert, der Nasdaq Composite fällt 0,4 Prozent.",
+          "tts": "Der S&P 500 bleibt fast unverändert, der Nasdaq Composite fällt null Komma vier Prozent."
+        },
+        {
+          "cap": "Nachbörslich verliert Salesforce über 10 Prozent nach einem schwachen Umsatzausblick.",
+          "tts": "Nachbörslich verliert Salesforce über zehn Prozent nach einem schwachen Umsatzausblick."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Dow Jones Industrial Average",
+          "from": 50935.33,
+          "to": 51257.32,
+          "dec": 1,
+          "pct": 0.6,
+          "abs": 321.99
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss New York",
+          "rows": [
+            [
+              "Dow Jones",
+              0.6
+            ],
+            [
+              "S&P 500",
+              0.0
+            ],
+            [
+              "Nasdaq",
+              -0.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI startet über *15 000* Punkten",
+      "source": "**SIX, Xetra** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schliesst am Mittwoch 1,2 Prozent höher.",
+          "tts": "Der S M I schliesst am Mittwoch eins Komma zwei Prozent höher."
+        },
+        {
+          "cap": "Novartis gewinnt 2,7 Prozent, auch Roche und Nestlé legen zu.",
+          "tts": "Novartis gewinnt zwei Komma sieben Prozent, auch Roche und Nestlé legen zu."
+        },
+        {
+          "cap": "Der DAX steigt 0,9 Prozent, angeführt von Airbus mit plus 6,4 Prozent.",
+          "tts": "Der DAX steigt null Komma neun Prozent, angeführt von Airbus mit plus sechs Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14976.17,
+          "to": 15157.22,
+          "dec": 1,
+          "pct": 1.2,
+          "abs": 181.05
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "Schluss Europa",
+          "rows": [
+            [
+              "SMI",
+              1.2
+            ],
+            [
+              "DAX",
+              0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Blick auf *Nvidia* und US-Daten",
+      "source": "**AP, Investing.com** · Schluss Mi",
+      "lines": [
+        {
+          "cap": "Fazit: Die US-Rendite liegt bei 5,08 Prozent, um 16 Uhr folgen US-Konjunkturdaten und die Anhörung von Nvidia-Chef Jensen Huang im Senat.",
+          "tts": "Fazit: Die U S Rendite liegt bei fünf Komma null acht Prozent, um sechzehn Uhr folgen U S Konjunkturdaten und die Anhörung von Nvidia-Chef Jensen Huang im Senat."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 5.08,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**US-Rendite 10 J.** · Schluss Mi"
+        }
+      ]
+    }
+  ],
+  "title": "Nikkei +1,4 %, SMI über 15 000, Salesforce fällt | Börse am Morgen 03.12.",
+  "description": "Tokio legt am Donnerstagmorgen deutlich zu, während die Wall Street am Mittwoch uneinheitlich schloss. Der SMI geht nach einem Plus von 1,2 Prozent über 15 000 Punkten in den Tag; am Nachmittag stehen US-Konjunkturdaten und die Senatsanhörung von Nvidia-Chef Jensen Huang an.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "Nikkei",
+    "Dow Jones",
+    "DAX",
+    "Salesforce",
+    "Nvidia"
+  ]
+}
