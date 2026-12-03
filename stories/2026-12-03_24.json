@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "edition": "24",
+  "mood": "flat",
+  "ticker": [
+    ["Dow Jones", "51 156,9", -0.2],
+    ["S&P 500", "7 406,0", 0.1],
+    ["Nasdaq 100", "27 611,0", 0.9],
+    ["EUR/CHF", "0,9212", 0.1],
+    ["USD/CHF", "0,8517", 0.3],
+    ["Gold", "3 765 $", 2.8],
+    ["Brent", "92,83 $", -3.1],
+    ["Bitcoin", "51 453 $", -12.3]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "NSA": "N S A",
+    "CrowdStrike": "Kraudstreik",
+    "SentinelOne": "Sentinel Wan",
+    "Guidewire": "Gaidwaier",
+    "Veeva": "Wiewa",
+    "Fed": "Fed"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Cyber-Aktien steigen bis *14 %*",
+      "source": "**Nasdaq, AWP** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {"cap": "Nach einer Warnung der NSA vor Lücken in der Verschlüsselung steigt Palo Alto Networks um 14,2 Prozent.",
+         "tts": "Nach einer Warnung der N S A vor Lücken in der Verschlüsselung steigt Palo Alto Networks um vierzehn Komma zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 14.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Palo Alto Networks** · Schluss Do"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Dow leicht tiefer, *Nasdaq 100* im Plus",
+      "source": "**NYSE, Nasdaq, AWP** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Dow Jones schliesst 0,2 Prozent tiefer bei 51 157 Punkten.",
+         "tts": "Der Dow Jones schliesst null Komma zwei Prozent tiefer bei einundfünfzigtausendeinhundertsiebenundfünfzig Punkten."},
+        {"cap": "Der S&P 500 bleibt fast unverändert, der Nasdaq 100 steigt 0,9 Prozent.",
+         "tts": "Der S und P fünfhundert bleibt fast unverändert, der Nasdäk hundert steigt null Komma neun Prozent."},
+        {"cap": "CrowdStrike gewinnt 13,5 Prozent, Microsoft verliert 2 Prozent.",
+         "tts": "CrowdStrike gewinnt dreizehn Komma fünf Prozent, Microsoft verliert zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial Average", "from": 51257.32, "to": 51156.87, "dec": 1, "pct": -0.2, "abs": -100.45},
+        {"kind": "bars", "at": 1, "title": "Schluss New York", "rows": [["Dow Jones", -0.20], ["S&P 500", 0.06], ["Nasdaq 100", 0.89]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin auf *Zweijahrestief*",
+      "source": "**Google Finance, Bloomberg** · Do, 20:43 Uhr",
+      "lines": [
+        {"cap": "Bitcoin fällt um 12,3 Prozent auf 51 453 Dollar, den tiefsten Stand seit August 2024.",
+         "tts": "Bitcoin fällt um zwölf Komma drei Prozent auf einundfünfzigtausendvierhundertdreiundfünfzig Dollar, den tiefsten Stand seit August zweitausendvierundzwanzig."},
+        {"cap": "Auslöser ist die Sorge um die Sicherheit der Verschlüsselung.",
+         "tts": "Auslöser ist die Sorge um die Sicherheit der Verschlüsselung."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Bitcoin", "sub": "USD je Bitcoin", "from": 58680.85, "to": 51453.05, "dec": 0, "pct": -12.3, "abs": -7227.80, "absDec": 0, "unit": "$", "absUnit": "$"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Nachbörslich: *SentinelOne* steigt",
+      "source": "**NYSE, Nasdaq, Investing.com** · nachbörslich Do",
+      "lines": [
+        {"cap": "SentinelOne steigt nach Börsenschluss fast 12 Prozent, das Unternehmen hebt die Jahresprognose an.",
+         "tts": "SentinelOne steigt nach Börsenschluss fast zwölf Prozent, das Unternehmen hebt die Jahresprognose an."},
+        {"cap": "Guidewire verliert rund 15 Prozent, Veeva rund 7 Prozent.",
+         "tts": "Guidewire verliert rund fünfzehn Prozent, Veeva rund sieben Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Nachbörslich · Do", "rows": [["SentinelOne", 11.8], ["Veeva", -7.0], ["Guidewire", -15.0]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Gold *+2,8 %*",
+      "source": "**cash.ch, finanzen.ch** · Do, Abend",
+      "lines": [
+        {"cap": "Fazit: Gold ist als sicherer Hafen gefragt, am Freitag folgt der US-Arbeitsmarktbericht.",
+         "tts": "Fazit: Gold ist als sicherer Hafen gefragt, am Freitag folgt der U S Arbeitsmarktbericht."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Gold** · 3 765 $ je Unze"}
+      ]
+    }
+  ],
+  "title": "Cyber-Aktien steigen, Bitcoin auf Zweijahrestief | Börse in der Nacht 03.12.",
+  "description": "Nach einer Warnung der NSA vor Schwächen in der Verschlüsselung steigen Cybersecurity-Aktien wie Palo Alto Networks und CrowdStrike zweistellig, Bitcoin fällt auf den tiefsten Stand seit August 2024. Der Dow Jones schliesst leicht tiefer, der Nasdaq 100 im Plus. Nachbörslich steigt SentinelOne nach höherer Prognose.",
+  "tags": ["Börse", "Wall Street", "Dow Jones", "Nasdaq", "Bitcoin", "Cybersecurity", "SentinelOne", "Gold"]
+}
