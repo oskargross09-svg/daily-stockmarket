@@ -1,0 +1,7 @@
+job: videos/2026-12-03_06.json
+run: 20261203T042925
+Fertig: https://youtu.be/gMu_F-b4GpY
+Status: private
+VIDEO_ID=gMu_F-b4GpY
+Veröffentlichung geplant: 2026-12-03T05:00:00Z
+rc=0
