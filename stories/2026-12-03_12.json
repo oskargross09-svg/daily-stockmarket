@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-03",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 138,9",
+      -0.1
+    ],
+    [
+      "DAX",
+      "25 819,0",
+      0.1
+    ],
+    [
+      "Bitcoin",
+      "52 910 $",
+      -11.0
+    ],
+    [
+      "EUR/CHF",
+      "0,9198",
+      -0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8521",
+      0.3
+    ],
+    [
+      "Gold",
+      "3 650 $",
+      -0.3
+    ],
+    [
+      "Brent",
+      "93,81 $",
+      -2.0
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "UBS": "U B S",
+    "ISM": "I S M",
+    "Nvidia": "Enwidia",
+    "Jensen Huang": "Dschensen Huang",
+    "Leonteq": "Leontek",
+    "Cembra": "Cembra",
+    "RBC": "R B C",
+    "JPMorgan": "Dschei Pi Morgan"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Bitcoin fällt über *11 %*",
+      "source": "**Handelsblatt, cash.ch** · Do, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Bitcoin fällt innert 24 Stunden über 11 Prozent und notiert so tief wie seit Anfang 2024 nicht mehr.",
+          "tts": "Guten Mittag. Bitcoin fällt innert vierundzwanzig Stunden über elf Prozent und notiert so tief wie seit Anfang zweitausendvierundzwanzig nicht mehr."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -11,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · 24 Std., Do 11 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Zinsangst belastet *Krypto*",
+      "source": "**Handelsblatt, cash.ch** · Do, 11:06 Uhr",
+      "lines": [
+        {
+          "cap": "Der Kurs fällt zeitweise auf 52 488 Dollar.",
+          "tts": "Der Kurs fällt zeitweise auf zweiundfünfzigtausendvierhundertachtundachtzig Dollar."
+        },
+        {
+          "cap": "Belastend wirken die erwartete Zinserhöhung der US-Notenbank und eine schwache Nachfrage von Grossanlegern.",
+          "tts": "Belastend wirken die erwartete Zinserhöhung der U S Notenbank und eine schwache Nachfrage von Grossanlegern."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 52488,
+          "dec": 0,
+          "unit": "$",
+          "sign": false,
+          "color": "down",
+          "label": "**Bitcoin** · Tief Do, 11 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI am Mittag *knapp im Minus*",
+      "source": "**SIX, Xetra, AWP** · Do, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert 0,1 Prozent tiefer bei 15 139 Punkten, der DAX liegt knapp im Plus.",
+          "tts": "Der S M I notiert null Komma eins Prozent tiefer bei fünfzehntausendeinhundertneununddreissig Punkten, der DAX liegt knapp im Plus."
+        },
+        {
+          "cap": "Leonteq bricht 10,5 Prozent ein, Konzernchef Christian Spieler tritt Ende Dezember zurück.",
+          "tts": "Leonteq bricht zehn Komma fünf Prozent ein, Konzernchef Christian Spieler tritt Ende Dezember zurück."
+        },
+        {
+          "cap": "UBS verliert 1,8 Prozent, Cembra steigt nach einem Strategie-Update 3,1 Prozent.",
+          "tts": "UBS verliert eins Komma acht Prozent, Cembra steigt nach einem Strategie-Update drei Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15157.22,
+          "to": 15138.92,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -18.3
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Einzeltitel am Mittag",
+          "rows": [
+            [
+              "Leonteq",
+              -10.5
+            ],
+            [
+              "UBS",
+              -1.8
+            ],
+            [
+              "Cembra",
+              3.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Huang um *16 Uhr* im Senat",
+      "source": "**Yahoo Finance, AWP** · Do, 10:18 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die Dow-Futures liegen 0,5 Prozent tiefer, um 16 Uhr folgen ISM-Daten und die Anhörung von Nvidia-Chef Jensen Huang.",
+          "tts": "Fazit: Die Dow Futures liegen null Komma fünf Prozent tiefer, um sechzehn Uhr folgen ISM Daten und die Anhörung von Nvidia-Chef Jensen Huang."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dow-Futures** · Do, 10:18 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin fällt über 11 %, Leonteq-Chef geht | Börse am Mittag 03.12.",
+  "description": "Bitcoin fällt am Donnerstag innert 24 Stunden über 11 Prozent auf den tiefsten Stand seit Anfang 2024, belastet von der erwarteten US-Zinserhöhung. Der SMI notiert am Mittag knapp im Minus, Leonteq bricht nach dem Rücktritt des Konzernchefs ein. Um 16 Uhr folgen der ISM-Index und die Senatsanhörung von Nvidia-Chef Jensen Huang.",
+  "tags": [
+    "Börse",
+    "Bitcoin",
+    "SMI",
+    "Leonteq",
+    "UBS",
+    "Nvidia",
+    "DAX"
+  ]
+}
