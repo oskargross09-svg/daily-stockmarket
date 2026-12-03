@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "15 110,7", -0.3],
+    ["DAX", "25 798,3", -0.0],
+    ["Dow Jones", "51 061", -0.4],
+    ["Nasdaq 100", "27 592", 0.8],
+    ["EUR/CHF", "0,9217", 0.1],
+    ["Gold", "3 748 $", 2.4],
+    ["Brent", "93,88 $", -2.0],
+    ["Bitcoin", "54 213 $", -8.8]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "ABB": "A B B",
+    "UBS": "U B S",
+    "VAT": "V A T",
+    "Nasdaq": "Nasdäk",
+    "Salesforce": "Sejlsfors",
+    "Swiss Life": "Swiss Leif"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Salesforce fällt *über 9 %*",
+      "source": "**NYSE, cash.ch** · Do, 17:19 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Salesforce verliert an der Wall Street 9,3 Prozent, die Umsatzprognose liegt unter den Erwartungen.",
+         "tts": "Guten Abend. Salesforce verliert an der Wall Street neun Komma drei Prozent, die Umsatzprognose liegt unter den Erwartungen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -9.3, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Salesforce** · Do, 17:19 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Banken drücken den *SMI*",
+      "source": "**SIX, cash.ch** · Do, 17:19 Uhr",
+      "lines": [
+        {"cap": "Der SMI notiert kurz vor Handelsschluss 0,3 Prozent tiefer bei 15 111 Punkten.",
+         "tts": "Der S M I notiert kurz vor Handelsschluss null Komma drei Prozent tiefer bei fünfzehntausendeinhundertelf Punkten."},
+        {"cap": "Swiss Life und UBS verlieren je rund 1,5 Prozent.",
+         "tts": "Swiss Life und UBS verlieren je rund eins Komma fünf Prozent."},
+        {"cap": "VAT und ABB steigen über 2 Prozent.",
+         "tts": "VAT und ABB steigen über zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 15157.22, "to": 15110.71, "dec": 1, "pct": -0.3, "abs": -46.51},
+        {"kind": "bars", "at": 1, "title": "SMI-Titel · 17:19 Uhr", "rows": [["VAT", 2.76], ["ABB", 2.05], ["UBS", -1.40], ["Swiss Life", -1.57]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "DAX *unverändert*, Dow im Minus",
+      "source": "**Xetra, NYSE, Nasdaq** · Do, 17:19 bis 17:34 Uhr",
+      "lines": [
+        {"cap": "Der DAX tritt bei 25 798 Punkten auf der Stelle.",
+         "tts": "Der Dax tritt bei fünfundzwanzigtausendsiebenhundertachtundneunzig Punkten auf der Stelle."},
+        {"cap": "In New York verliert der Dow Jones 0,4 Prozent, der Nasdaq 100 steigt 0,8 Prozent.",
+         "tts": "In New York verliert der Dow Jones null Komma vier Prozent, der Nasdäk hundert steigt null Komma acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Leitindizes · 17:34 Uhr", "rows": [["DAX", 0.0], ["Dow Jones", -0.42], ["Nasdaq 100", 0.82]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Gold steigt auf *3 748 Dollar*",
+      "source": "**cash.ch** · Do, 17:34 Uhr",
+      "lines": [
+        {"cap": "Gold gewinnt 2,4 Prozent auf 3 748 Dollar je Feinunze.",
+         "tts": "Gold gewinnt zwei Komma vier Prozent auf dreitausendsiebenhundertachtundvierzig Dollar je Feinunze."},
+        {"cap": "Anleger warten auf den US-Arbeitsmarktbericht am Freitag und den Zinsentscheid der US-Notenbank nächste Woche.",
+         "tts": "Anleger warten auf den U S Arbeitsmarktbericht am Freitag und den Zinsentscheid der U S Notenbank nächste Woche."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Gold", "sub": "USD je Feinunze", "from": 3661.39, "to": 3748.22, "dec": 2, "pct": 2.4, "abs": 86.83, "unit": "$", "absUnit": "$"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Bitcoin *−8,8 %*",
+      "source": "**cash.ch** · 24 Std., Do 16:19 Uhr",
+      "lines": [
+        {"cap": "Fazit: Bitcoin bleibt unter Druck und liegt innert 24 Stunden 8,8 Prozent tiefer.",
+         "tts": "Fazit: Bitcoin bleibt unter Druck und liegt innert vierundzwanzig Stunden acht Komma acht Prozent tiefer."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -8.8, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Bitcoin** · 24 Std., Do 16:19 Uhr"}
+      ]
+    }
+  ],
+  "title": "Salesforce fällt über 9 %, Gold steigt | Börse am Abend 03.12.",
+  "description": "Salesforce verliert nach einer schwachen Umsatzprognose über 9 Prozent, der Dow Jones liegt im Minus. Der SMI notiert kurz vor Schluss wegen Bankwerten leicht tiefer, Gold steigt 2,4 Prozent. Anleger warten auf den US-Arbeitsmarktbericht am Freitag.",
+  "tags": ["Börse", "SMI", "DAX", "Dow Jones", "Salesforce", "Gold", "Bitcoin", "UBS"]
+}
