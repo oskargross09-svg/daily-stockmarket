@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-04",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow Jones",
+      "51 156,9",
+      -0.2
+    ],
+    [
+      "S&P 500",
+      "7 406,0",
+      0.1
+    ],
+    [
+      "Nasdaq",
+      "24 773,0",
+      0.3
+    ],
+    [
+      "Nasdaq-100-Fut.",
+      "",
+      -1.4
+    ],
+    [
+      "SMI",
+      "15 129,1",
+      -0.2
+    ],
+    [
+      "Gold",
+      "3 710 $",
+      -0.7
+    ],
+    [
+      "Bitcoin",
+      "51 857 $",
+      -3.4
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Dow Jones": "Dau Dschouns",
+    "OpenAI": "Open A I",
+    "Wall Street Journal": "Wol Striet Dschörnel",
+    "Hang Seng": "Hang Seng",
+    "SMI": "S M I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "US-Futures fallen nach *OpenAI*-Bericht",
+      "source": "**Bloomberg, Investing.com** · Stand Fr, 03:46 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Ein Bericht über OpenAI belastet die US-Futures, der Nasdaq 100 liegt 1,4 Prozent tiefer.",
+          "tts": "Guten Morgen. Ein Bericht über OpenAI belastet die U S Futures, der Nasdaq hundert liegt eins Komma vier Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq-100-Futures** · Fr, 03:46 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Dow beendet *Gewinnserie*",
+      "source": "**NYSE, Nasdaq** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones schliesst 0,2 Prozent tiefer bei 51 157 Punkten, nach sieben Gewinntagen.",
+          "tts": "Der Dow Jones schliesst null Komma zwei Prozent tiefer bei einundfünfzigtausendeinhundertsiebenundfünfzig Punkten, nach sieben Gewinntagen."
+        },
+        {
+          "cap": "Der S&P 500 steigt 0,1 Prozent, die Nasdaq 0,3 Prozent.",
+          "tts": "Der S&P 500 steigt null Komma eins Prozent, die Nasdaq null Komma drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average",
+          "from": 51257.32,
+          "to": 51156.87,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -100.45
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss New York",
+          "rows": [
+            [
+              "Dow",
+              -0.2
+            ],
+            [
+              "S&P 500",
+              0.06
+            ],
+            [
+              "Nasdaq",
+              0.34
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bericht: OpenAI verfehlt *Umsatzziel*",
+      "source": "**Wall Street Journal, Bloomberg** · Fr, 03:46 Uhr",
+      "lines": [
+        {
+          "cap": "Laut Wall Street Journal verfehlt OpenAI sein internes Umsatzziel für das vierte Quartal.",
+          "tts": "Laut Wall Street Journal verfehlt OpenAI sein internes Umsatzziel für das vierte Quartal."
+        },
+        {
+          "cap": "Der Jahresumsatz liegt demnach bei rund 50 Milliarden Dollar, kaum mehr als vor zwei Monaten.",
+          "tts": "Der Jahresumsatz liegt demnach bei rund fünfzig Milliarden Dollar, kaum mehr als vor zwei Monaten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 50,
+          "dec": 0,
+          "unit": "Mrd. $",
+          "color": "ink",
+          "label": "**OpenAI** · Jahresumsatz laut WSJ"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "*Nikkei* fällt, SMI leicht tiefer",
+      "source": "**Börse Tokio, HKEX, SIX** · Stand Fr, früh",
+      "lines": [
+        {
+          "cap": "In Tokio fällt der Nikkei 1,4 Prozent, auch der Hang Seng in Hongkong notiert tiefer.",
+          "tts": "In Tokio fällt der Nikkei eins Komma vier Prozent, auch der Hang Seng in Hongkong notiert tiefer."
+        },
+        {
+          "cap": "Der SMI hatte am Donnerstag 0,2 Prozent tiefer bei 15 129 Punkten geschlossen.",
+          "tts": "Der SMI hatte am Donnerstag null Komma zwei Prozent tiefer bei fünfzehntausendeinhundertneunundzwanzig Punkten geschlossen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Asien · Fr früh",
+          "rows": [
+            [
+              "Nikkei",
+              -1.37
+            ],
+            [
+              "Hang Seng",
+              -0.3
+            ]
+          ]
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15157.85,
+          "to": 15129.05,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -28.8
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Heute zählt der *US-Arbeitsmarkt*",
+      "source": "**Dow Jones Newswires** · Termin Fr, 14:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Um 14:30 Uhr folgt der US-Arbeitsmarktbericht, erwartet sind 86 000 neue Stellen.",
+          "tts": "Fazit: Um vierzehn Uhr dreissig folgt der U S Arbeitsmarktbericht, erwartet sind sechsundachtzigtausend neue Stellen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 86000,
+          "dec": 0,
+          "unit": "",
+          "color": "ink",
+          "label": "**US-Stellen November** · Prognose"
+        }
+      ]
+    }
+  ],
+  "title": "OpenAI-Bericht belastet US-Futures, Nikkei im Minus | Börse am Morgen 04.12.",
+  "description": "Laut Wall Street Journal verfehlt OpenAI sein internes Umsatzziel, die Nasdaq-100-Futures fallen 1,4 Prozent und der Nikkei gibt nach. Der Dow Jones beendet am Donnerstag eine Serie von sieben Gewinntagen. Heute um 14:30 Uhr folgt der US-Arbeitsmarktbericht.",
+  "tags": [
+    "Börse",
+    "Aktien",
+    "Dow Jones",
+    "Nasdaq",
+    "OpenAI",
+    "Nikkei",
+    "SMI",
+    "Arbeitsmarkt"
+  ]
+}
