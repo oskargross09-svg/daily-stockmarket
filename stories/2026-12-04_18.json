@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-04",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 194,9",
+      0.4
+    ],
+    [
+      "DAX",
+      "25 925,0",
+      0.4
+    ],
+    [
+      "S&P 500",
+      "7 326,4",
+      -1.0
+    ],
+    [
+      "Nasdaq 100",
+      "27 001,2",
+      -2.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9225",
+      0.1
+    ],
+    [
+      "Brent",
+      "91,32 $",
+      -1.6
+    ],
+    [
+      "Bitcoin",
+      "51 310 $",
+      -1.8
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nasdaq": "Nasdäk",
+    "OpenAI": "Open A I",
+    "Nvidia": "Enn Vidia",
+    "AMD": "A M D",
+    "Dow Jones": "Dau Dschouns",
+    "Amrize": "Ämrais"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "USA verlieren *6000* Stellen",
+      "source": "**US-Arbeitsministerium** · Fr, 14:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die US-Wirtschaft verliert im November 6000 Stellen, erwartet waren rund 90 000 neue.",
+          "tts": "Guten Abend. Die U S Wirtschaft verliert im November sechstausend Stellen, erwartet waren rund neunzigtausend neue."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -6000,
+          "dec": 0,
+          "unit": "",
+          "sign": true,
+          "color": "down",
+          "label": "**US-Stellen** · November"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Arbeitslosenquote sinkt auf *4,0 %*",
+      "source": "**US-Arbeitsministerium, AWP** · Fr, 14:30 Uhr",
+      "lines": [
+        {
+          "cap": "Die Arbeitslosenquote sinkt trotzdem auf 4,0 Prozent.",
+          "tts": "Die Arbeitslosenquote sinkt trotzdem auf vier Komma null Prozent."
+        },
+        {
+          "cap": "Die schwachen Stellenzahlen dämpfen an den Märkten die Zinssorgen.",
+          "tts": "Die schwachen Stellenzahlen dämpfen an den Märkten die Zinssorgen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 4.0,
+          "dec": 1,
+          "unit": "%",
+          "color": "ink",
+          "label": "**US-Arbeitslosenquote** · November"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI kurz vor Schluss *0,4 %* höher",
+      "source": "**SIX, Xetra** · Fr, 17:17 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI liegt kurz vor Handelsschluss 0,4 Prozent höher bei 15 195 Punkten, der DAX ebenfalls 0,4 Prozent.",
+          "tts": "Der SMI liegt kurz vor Handelsschluss null Komma vier Prozent höher bei fünfzehntausendeinhundertfünfundneunzig Punkten, der DAX ebenfalls null Komma vier Prozent."
+        },
+        {
+          "cap": "Alcon und Amrize legen rund drei Prozent zu, Swiss Re ist nach dem gesenkten Gewinnziel Schlusslicht.",
+          "tts": "Alcon und Amrize legen rund drei Prozent zu, Swiss Re ist nach dem gesenkten Gewinnziel Schlusslicht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15129.05,
+          "to": 15194.86,
+          "dec": 1,
+          "pct": 0.4,
+          "abs": 65.81
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel",
+          "rows": [
+            [
+              "Alcon",
+              3.1
+            ],
+            [
+              "Amrize",
+              3.01
+            ],
+            [
+              "VAT",
+              -2.54
+            ],
+            [
+              "Swiss Re",
+              -5.54
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Chipwerte drücken die *Nasdaq*",
+      "source": "**Nasdaq, NYSE** · Fr, 17:32 Uhr",
+      "lines": [
+        {
+          "cap": "An der Wall Street fällt der Nasdaq 100 2,2 Prozent, der S&P 500 verliert 1,0 Prozent.",
+          "tts": "An der Wall Street fällt der Nasdaq hundert zwei Komma zwei Prozent, der S und P fünfhundert verliert ein Prozent."
+        },
+        {
+          "cap": "Nvidia und AMD fallen über acht Prozent, nach dem Bericht über stockende Umsätze bei OpenAI.",
+          "tts": "Nvidia und AMD fallen über acht Prozent, nach dem Bericht über stockende Umsätze bei OpenAI."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "Dow Jones",
+              -0.11
+            ],
+            [
+              "S&P 500",
+              -0.98
+            ],
+            [
+              "Nasdaq 100",
+              -2.21
+            ]
+          ]
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Chipwerte",
+          "rows": [
+            [
+              "Nvidia",
+              -8.36
+            ],
+            [
+              "AMD",
+              -8.78
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "*Techwerte* unter Druck",
+      "source": "**Nasdaq** · Fr, 17:17 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa beendet die Woche im Plus, in New York belasten Jobdaten und KI-Sorgen die Technologiewerte.",
+          "tts": "Fazit: Europa beendet die Woche im Plus, in New York belasten Jobdaten und K I Sorgen die Technologiewerte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -2.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq 100** · Fr, 17:17 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "USA verlieren 6000 Stellen, Chipwerte fallen | Börse am Abend 04.12.",
+  "description": "Die US-Wirtschaft hat im November überraschend 6000 Stellen abgebaut, die Arbeitslosenquote sinkt aber auf 4,0 Prozent. Der SMI liegt kurz vor Handelsschluss 0,4 Prozent höher, an der Wall Street fallen Nvidia und AMD nach dem Bericht über stockende Umsätze bei OpenAI.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Arbeitsmarkt",
+    "Nasdaq",
+    "Nvidia",
+    "Wall Street",
+    "Aktien"
+  ]
+}
