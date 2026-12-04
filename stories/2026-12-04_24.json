@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    ["Dow Jones", "50 760,8", -0.8],
+    ["S&P 500", "7 297,1", -1.5],
+    ["Nasdaq Comp.", "24 186,8", -2.4],
+    ["EUR/CHF", "0,9227", 0.2],
+    ["USD/CHF", "0,8519", 0.0],
+    ["Brent", "91,63 $", -1.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert",
+    "Nvidia": "Enn Vidia",
+    "AMD": "A M D",
+    "OpenAI": "Open A I",
+    "CoreWeave": "Kor Wiev",
+    "Broadcom": "Brodkom",
+    "Dow Jones": "Dau Dschouns",
+    "Fed": "Fed"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Nasdaq schliesst *2,4 %* tiefer",
+      "source": "**Nasdaq, AP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Nasdaq schliesst 2,4 Prozent tiefer, die Wall Street gibt damit ihren Wochengewinn ab.",
+         "tts": "Die Nasdaq schliesst zwei Komma vier Prozent tiefer, die Wall Street gibt damit ihren Wochengewinn ab."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -2.4, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nasdaq Composite** · Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "S&P 500 fällt um *1,5 %*",
+      "source": "**NYSE, AP, AFP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der S&P 500 fällt 1,5 Prozent auf 7 297 Punkte.",
+         "tts": "Der S&P 500 fällt eins Komma fünf Prozent auf siebentausendzweihundertsiebenundneunzig Punkte."},
+        {"cap": "Der Dow Jones verliert 0,8 Prozent auf 50 761 Punkte.",
+         "tts": "Der Dow Jones verliert null Komma acht Prozent auf fünfzigtausendsiebenhunderteinundsechzig Punkte."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "S&P 500", "sub": "Standard & Poor's 500", "from": 7405.98, "to": 7297.07, "dec": 1, "pct": -1.5, "abs": -108.91},
+        {"kind": "bars", "at": 1, "title": "Schluss New York", "rows": [["Dow Jones", -0.77], ["S&P 500", -1.47], ["Nasdaq Comp.", -2.37]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "KI-Sorgen belasten *Chipwerte*",
+      "source": "**Nasdaq, AP, WSJ** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Nvidia fällt 7,8 Prozent, AMD und Broadcom verlieren rund 8 Prozent, CoreWeave 12,2 Prozent.",
+         "tts": "Nvidia fällt sieben Komma acht Prozent, AMD und Broadcom verlieren rund acht Prozent, CoreWeave zwölf Komma zwei Prozent."},
+        {"cap": "Belastend wirkt ein Bericht des Wall Street Journal, wonach OpenAI interne Umsatzziele verfehlen könnte.",
+         "tts": "Belastend wirkt ein Bericht des Wall Street Journal, wonach OpenAI interne Umsatzziele verfehlen könnte."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "KI-Werte", "rows": [["AMD", -8.0], ["Broadcom", -7.9], ["Nvidia", -7.8]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fed vor *Zinserhöhung* am Mittwoch",
+      "source": "**Reuters, AP** · Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Trotz Stellenabbau erwarten Ökonomen, dass die US-Notenbank Fed am Mittwoch die Zinsen um einen Viertelprozentpunkt erhöht.",
+         "tts": "Trotz Stellenabbau erwarten Ökonomen, dass die U S Notenbank Fed am Mittwoch die Zinsen um einen Viertelprozentpunkt erhöht."},
+        {"cap": "Die Rendite zehnjähriger US-Staatsanleihen sinkt auf 5,01 Prozent.",
+         "tts": "Die Rendite zehnjähriger U S Staatsanleihen sinkt auf fünf Komma null eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 0.25, "dec": 2, "unit": "%", "sign": true, "color": "ink", "label": "**Erwartete Fed-Erhöhung** · 9.12."},
+        {"kind": "kennzahl", "at": 1, "value": 5.01, "dec": 2, "unit": "%", "color": "ink", "label": "**US-Rendite 10 Jahre** · Fr"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Nvidia *−7,8 %*",
+      "source": "**Nasdaq, AP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Fazit: KI-Sorgen drücken die Techwerte, im Fokus steht nun der Zinsentscheid der Fed.",
+         "tts": "Fazit: K I Sorgen drücken die Techwerte, im Fokus steht nun der Zinsentscheid der Fed."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -7.8, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nvidia** · Schluss Fr"}
+      ]
+    }
+  ],
+  "title": "KI-Sorgen: Nvidia zieht Nasdaq 2,4 % tiefer | Börse in der Nacht 04.12.",
+  "description": "Die Wall Street schliesst den Freitag deutlich tiefer: Die Nasdaq verliert 2,4 Prozent, Nvidia 7,8 Prozent, nachdem ein Bericht des Wall Street Journal Zweifel an den Umsatzzielen von OpenAI weckte. Trotz Stellenabbau im November erwarten Ökonomen, dass die US-Notenbank Fed am Mittwoch die Zinsen erhöht.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "Nvidia", "Fed", "Zinsen", "S&P 500", "Aktien"]
+}
