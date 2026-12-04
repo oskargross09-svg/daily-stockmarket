@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-04",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    ["SMI", "15 194,7", 0.4],
+    ["DAX", "25 845,0", 0.1],
+    ["Swiss Re", "144,10 Fr.", -5.6],
+    ["Nasdaq-100-Fut.", "26 977", -2.4],
+    ["EUR/CHF", "0,9225", 0.1],
+    ["Gold", "3 645 $", -2.3],
+    ["Brent", "90,93 $", -2.1]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nasdaq": "Nasdäk",
+    "OpenAI": "Open A I",
+    "VAT": "Vau A Te",
+    "ABB": "A B B",
+    "Nestlé": "Nestle"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Swiss Re fällt *5,6 %*",
+      "source": "**SIX, cash.ch** · Fr, 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Swiss Re verliert am Mittag 5,6 Prozent, der Rückversicherer senkt sein Gewinnziel.",
+          "tts": "Guten Tag. Swiss Re verliert am Mittag fünf Komma sechs Prozent, der Rückversicherer senkt sein Gewinnziel."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -5.6, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Swiss Re** · Fr, 11:00 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Swiss Re senkt *Gewinnziel* für 2027",
+      "source": "**Swiss Re, AWP** · Fr, 07:24 Uhr",
+      "lines": [
+        {
+          "cap": "Für 2027 erwartet Swiss Re mehr als 4,2 Milliarden Dollar Gewinn, für 2026 lautet das Ziel 4,5 Milliarden.",
+          "tts": "Für zweitausendsiebenundzwanzig erwartet Swiss Re mehr als vier Komma zwei Milliarden Dollar Gewinn, für zweitausendsechsundzwanzig lautet das Ziel vier Komma fünf Milliarden."
+        },
+        {
+          "cap": "Dazu kommt ein ausserordentlicher Aktienrückkauf über eine Milliarde Dollar.",
+          "tts": "Dazu kommt ein ausserordentlicher Aktienrückkauf über eine Milliarde Dollar."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Swiss Re", "sub": "SREN · SIX", "from": 152.60, "to": 144.10, "dec": 2, "unit": "Fr.", "pct": -5.6, "abs": -8.50, "absDec": 2, "absUnit": "Fr."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI im Plus, *Nestlé* stützt",
+      "source": "**SIX, Xetra** · Fr, 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steigt 0,4 Prozent auf 15 195 Punkte, Nestlé und Novartis legen über ein Prozent zu.",
+          "tts": "Der SMI steigt null Komma vier Prozent auf fünfzehntausendeinhundertfünfundneunzig Punkte, Nestlé und Novartis legen über ein Prozent zu."
+        },
+        {
+          "cap": "Technologiewerte wie ABB und VAT geben nach, der DAX notiert 0,1 Prozent höher.",
+          "tts": "Technologiewerte wie ABB und VAT geben nach, der DAX notiert null Komma eins Prozent höher."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 15129.05, "to": 15194.66, "dec": 1, "pct": 0.4, "abs": 65.61},
+        {"kind": "bars", "at": 1, "title": "SMI-Titel", "rows": [["Nestlé", 1.44], ["Novartis", 1.33], ["ABB", -1.51], ["VAT", -2.40]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nasdaq-Futures fallen *2,4 %*",
+      "source": "**wallstreet-online** · Fr, 08:54 Uhr",
+      "lines": [
+        {
+          "cap": "Die Futures auf den Nasdaq 100 liegen 2,4 Prozent tiefer, der Rückgang seit dem Morgen hat sich verstärkt.",
+          "tts": "Die Futures auf den Nasdaq hundert liegen zwei Komma vier Prozent tiefer, der Rückgang seit dem Morgen hat sich verstärkt."
+        },
+        {
+          "cap": "Auslöser bleibt der Bericht über das verfehlte Umsatzziel von OpenAI.",
+          "tts": "Auslöser bleibt der Bericht über das verfehlte Umsatzziel von OpenAI."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -2.4, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nasdaq-100-Futures** · Fr, 08:54 Uhr"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Um *14:30 Uhr* folgen US-Jobdaten",
+      "source": "**Trading Economics** · Termin Fr, 14:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Um 14:30 Uhr folgt der US-Arbeitsmarktbericht, erwartet sind rund 90 000 neue Stellen.",
+          "tts": "Fazit: Um vierzehn Uhr dreissig folgt der U S Arbeitsmarktbericht, erwartet sind rund neunzigtausend neue Stellen."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 90000, "dec": 0, "unit": "", "color": "ink", "label": "**US-Stellen November** · Prognose"}
+      ]
+    }
+  ],
+  "title": "Swiss Re senkt Gewinnziel, SMI im Plus | Börse am Mittag 04.12.",
+  "description": "Swiss Re verliert über fünf Prozent, nachdem der Rückversicherer für 2027 ein tieferes Gewinnziel und einen Aktienrückkauf über eine Milliarde Dollar angekündigt hat. Der SMI steigt dank Nestlé und Novartis, während die Nasdaq-Futures nach dem OpenAI-Bericht 2,4 Prozent tiefer liegen. Um 14:30 Uhr folgt der US-Arbeitsmarktbericht.",
+  "tags": ["Börse", "SMI", "Swiss Re", "DAX", "Nasdaq", "OpenAI", "Arbeitsmarkt", "Aktien"]
+}
