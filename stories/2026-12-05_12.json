@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-05",
+  "edition": "12",
+  "mood": "politik",
+  "ticker": [
+    [
+      "SMI",
+      "15 175,4",
+      0.3
+    ],
+    [
+      "DAX",
+      "25 917,1",
+      0.4
+    ],
+    [
+      "Dow Jones",
+      "50 760,8",
+      -0.8
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 186,8",
+      -2.4
+    ],
+    [
+      "Bitcoin",
+      "44 245 $",
+      -15.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9227",
+      0.2
+    ],
+    [
+      "USD/CHF",
+      "0,8519",
+      0.0
+    ],
+    [
+      "Brent",
+      "91,63 $",
+      -1.4
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SNB": "S N B",
+    "Fed": "Fed",
+    "EFG": "E F G"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Zinswoche: Fed und *SNB* entscheiden",
+      "source": "**SNB, cash.ch** · Stand Sa, 5.12.",
+      "lines": [
+        {
+          "cap": "Guten Tag. In der kommenden Woche entscheiden die US-Notenbank Fed am Mittwoch und die SNB am Donnerstag über die Zinsen.",
+          "tts": "Guten Tag. In der kommenden Woche entscheiden die U S Notenbank Fed am Mittwoch und die S N B am Donnerstag über die Zinsen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**SNB-Leitzins** · aktuell"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Teuerung über *SNB-Prognose*",
+      "source": "**BFS, SNB, cash.ch** · Teuerung November",
+      "lines": [
+        {
+          "cap": "Die Teuerung in der Schweiz liegt im November bei 1,4 Prozent, die SNB hatte für das Quartal 1,2 Prozent erwartet.",
+          "tts": "Die Teuerung in der Schweiz liegt im November bei eins Komma vier Prozent. Die S N B hatte für das Quartal eins Komma zwei Prozent erwartet."
+        },
+        {
+          "cap": "Ökonomen sind uneins, ob die SNB den Leitzins von null Prozent bereits am Donnerstag anhebt.",
+          "tts": "Ökonomen sind uneins, ob die S N B den Leitzins von null Prozent bereits am Donnerstag anhebt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Teuerung Schweiz** · November"
+        },
+        {
+          "kind": "statement",
+          "at": 1,
+          "quote": "„Die SNB wird jetzt um mindestens 0,25 Prozentpunkte nach oben gehen.“",
+          "who": "Gian-Luigi Mandruzzato",
+          "role": "Ökonom, EFG"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fed: Erhöhung um *0,25 Punkte* erwartet",
+      "source": "**cash.ch, broker-test.de** · Stand Fr, 4.12.",
+      "lines": [
+        {
+          "cap": "Für Mittwoch erwarten die Märkte eine Zinserhöhung der Fed um einen Viertelprozentpunkt."
+        },
+        {
+          "cap": "Am Donnerstag folgen die US-Teuerungsdaten für November, erwartet sind 3,8 Prozent.",
+          "tts": "Am Donnerstag folgen die U S Teuerungsdaten für November, erwartet sind drei Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": true,
+          "color": "ink",
+          "label": "**Erwartet: Fed** · Mi, 9.12."
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 3.8,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**US-Teuerung** · Prognose Nov."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin zeitweise unter *42 000* Dollar",
+      "source": "**dpa-AFX, CoinGecko** · Stand Sa, 09:41 Uhr",
+      "lines": [
+        {
+          "cap": "In der Nacht auf Samstag fällt Bitcoin zeitweise unter 42 000 Dollar, auf den tiefsten Stand seit Januar 2024.",
+          "tts": "In der Nacht auf Samstag fällt Bitcoin zeitweise unter zweiundvierzigtausend Dollar, auf den tiefsten Stand seit Januar zweitausendvierundzwanzig."
+        },
+        {
+          "cap": "Am Vormittag erholt sich der Kurs auf rund 45 000 Dollar.",
+          "tts": "Am Vormittag erholt sich der Kurs auf rund fünfundvierzigtausend Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": -15.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · 24 Std., Sa 04:51 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Woche der *Notenbanken*",
+      "source": "**SNB, Fed** · Termine 9. und 10.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Die neue Woche steht im Zeichen der Notenbanken, Bitcoin bleibt unter Druck."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Teuerung Schweiz** · SNB am Do, 10.12."
+        }
+      ]
+    }
+  ],
+  "title": "Zinswoche: Fed und SNB entscheiden, Bitcoin unter 42 000 $ | Börse am Mittag 05.12.",
+  "description": "In der kommenden Woche entscheiden die US-Notenbank Fed am Mittwoch und die SNB am Donnerstag über die Zinsen. Die Schweizer Teuerung liegt mit 1,4 Prozent über der SNB-Prognose. Bitcoin fällt in der Nacht auf Samstag zeitweise unter 42 000 Dollar, den tiefsten Stand seit Januar 2024.",
+  "tags": [
+    "Börse",
+    "SNB",
+    "Fed",
+    "Zinsen",
+    "Bitcoin",
+    "Wochenausblick",
+    "SMI"
+  ]
+}
