@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-05",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["SMI", "15 175,4", 0.3],
+    ["DAX", "25 917,1", 0.4],
+    ["Dow Jones", "50 760,8", -0.8],
+    ["S&P 500", "7 297,1", -1.5],
+    ["Nasdaq Comp.", "24 186,8", -2.4],
+    ["Bitcoin", "42 203,55 $", -6.6],
+    ["EUR/CHF", "0,9227", 0.2],
+    ["Brent", "91,63 $", -1.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SNB": "S N B",
+    "Fed": "Fed",
+    "USA": "U S A"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "US-Haushalt: Frist läuft *Freitag* ab",
+      "source": "**Dow Jones Newswires** · Stand Fr, 4.12.",
+      "lines": [
+        {"cap": "Guten Abend. In den USA läuft am Freitag die Übergangsfinanzierung des Staates aus."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 6, "dec": 0, "unit": "Tage", "color": "ink", "label": "**Frist** · 11.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kongress ohne *Jahresbudget*",
+      "source": "**Newsweek, Dow Jones Newswires** · Stand 4.12.",
+      "lines": [
+        {"cap": "Der Kongress hat noch keines der zwölf jährlichen Budgetgesetze verabschiedet."},
+        {"cap": "Ohne neues Gesetz droht der dritte Finanzierungsstopp in diesem Jahr."},
+        {"cap": "Im Gespräch ist eine weitere Übergangslösung bis Februar oder März."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 12, "dec": 0, "unit": "", "color": "ink", "label": "**Budgetgesetze** · noch offen"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "US-Teuerung am *Donnerstag*",
+      "source": "**Dow Jones, FactSet** · Stand 4.12.",
+      "lines": [
+        {"cap": "Am Donnerstag um 14:30 Uhr folgen die US-Konsumentenpreise für November.",
+         "tts": "Am Donnerstag um vierzehn Uhr dreissig folgen die U S Konsumentenpreise für November."},
+        {"cap": "Erwartet wird ein Anstieg der Kernrate um 0,2 Prozent zum Vormonat, nach 0,3 Prozent im Oktober.",
+         "tts": "Erwartet wird ein Anstieg der Kernrate um null Komma zwei Prozent zum Vormonat, nach null Komma drei Prozent im Oktober."},
+        {"cap": "Schon am Mittwochabend entscheidet die Fed, am Donnerstagmorgen die SNB."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 1, "title": "US-Kernteuerung zum Vormonat", "rows": [["Oktober", 0.3], ["November erw.", 0.2]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Woche der *Entscheidungen*",
+      "source": "**Dow Jones Newswires** · Termine 9. bis 11.12.",
+      "lines": [
+        {"cap": "Fazit: Fed, SNB, US-Inflation und die Haushaltsfrist bestimmen die neue Börsenwoche, erwartet wird eine Fed-Erhöhung auf 4,00 bis 4,25 Prozent.",
+         "tts": "Fazit: Fed, S N B, U S Inflation und die Haushaltsfrist bestimmen die neue Börsenwoche. Erwartet wird eine Zinserhöhung der Fed auf vier bis vier Komma zwei fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.25, "dec": 2, "unit": "%", "color": "ink", "label": "**Fed-Leitzins** · erwartete Obergrenze"}
+      ]
+    }
+  ],
+  "title": "US-Haushaltsfrist, Fed und SNB: Die Woche der Entscheidungen | Börse in der Nacht 05.12.",
+  "description": "In den USA läuft am 11. Dezember die Übergangsfinanzierung des Staates aus, der Kongress hat noch kein Jahresbudget verabschiedet. In der neuen Woche entscheiden zudem Fed und SNB über die Zinsen, am Donnerstag folgen die US-Konsumentenpreise für November.",
+  "tags": ["Börse", "USA", "Shutdown", "Fed", "SNB", "Inflation", "Wochenausblick"]
+}
