@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-05",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    [
+      "Bitcoin",
+      "42 203,55 $",
+      -6.6
+    ],
+    [
+      "Ether",
+      "1 287,64 $",
+      -9.4
+    ],
+    [
+      "SMI",
+      "15 175,4",
+      0.3
+    ],
+    [
+      "DAX",
+      "25 917,1",
+      0.4
+    ],
+    [
+      "S&P 500",
+      "7 297,1",
+      -1.5
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 186,8",
+      -2.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9227",
+      0.2
+    ],
+    [
+      "Brent",
+      "91,63 $",
+      -1.4
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SNB": "S N B",
+    "Fed": "Fed",
+    "Ether": "Ieter",
+    "dpa-AFX": "d p a A F X"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Bitcoin fällt am Samstag *weiter*",
+      "source": "**finanzen.ch** · Stand Sa, 17:11 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Bitcoin fällt am Samstag weiter und notiert am Abend 6,6 Prozent tiefer.",
+          "tts": "Guten Abend. Bitcoin fällt am Samstag weiter und notiert am Abend sechs Komma sechs Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -6.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · Sa, 17:11 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin zeitweise bei *40 800* Dollar",
+      "source": "**Bitstamp, finanzen.ch, dpa-AFX** · Stand Sa, 17:11 Uhr",
+      "lines": [
+        {
+          "cap": "Am Nachmittag fällt Bitcoin zeitweise auf rund 40 800 Dollar, den tiefsten Stand seit Januar 2024.",
+          "tts": "Am Nachmittag fällt Bitcoin zeitweise auf rund vierzigtausendachthundert Dollar, den tiefsten Stand seit Januar zweitausendvierundzwanzig."
+        },
+        {
+          "cap": "Zuletzt kostet ein Bitcoin 42 204 Dollar.",
+          "tts": "Zuletzt kostet ein Bitcoin zweiundvierzigtausendzweihundertvier Dollar."
+        },
+        {
+          "cap": "Ether verliert 9,4 Prozent auf 1 288 Dollar.",
+          "tts": "Ether verliert neun Komma vier Prozent auf tausendzweihundertachtundachtzig Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Bitcoin",
+          "sub": "BTC · US-Dollar",
+          "from": 45171.13,
+          "to": 42203.55,
+          "dec": 2,
+          "unit": "$",
+          "pct": -6.6,
+          "abs": -2967.58,
+          "absDec": 2,
+          "absUnit": "$",
+          "countLine": 1
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": -9.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Ether** · Sa, 17:11 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street mit *flacher* Wochenbilanz",
+      "source": "**NYSE, Nasdaq** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "An der Wall Street gleicht der Kursrutsch vom Freitag die Wochengewinne weitgehend aus."
+        },
+        {
+          "cap": "Der S&P 500 schliesst die Woche praktisch unverändert, die Nasdaq gewinnt 0,2 Prozent.",
+          "tts": "Der S und P fünfhundert schliesst die Woche praktisch unverändert, die Nasdaq gewinnt null Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wochenbilanz USA",
+          "rows": [
+            [
+              "Dow Jones",
+              0.0
+            ],
+            [
+              "S&P 500",
+              0.0
+            ],
+            [
+              "Nasdaq",
+              0.24
+            ],
+            [
+              "Russell 2000",
+              0.82
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Krypto weiter unter *Druck*",
+      "source": "**dpa-AFX, Bitstamp** · Stand Sa, 5.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Bitcoin verliert seit Anfang Dezember rund 30 Prozent, am Mittwoch und Donnerstag entscheiden Fed und SNB über die Zinsen.",
+          "tts": "Fazit: Bitcoin verliert seit Anfang Dezember rund dreissig Prozent. Am Mittwoch und Donnerstag entscheiden Fed und S N B über die Zinsen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -30,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · seit 1. Dezember"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin fällt weiter, zeitweise bei 40 800 $ | Börse am Abend 05.12.",
+  "description": "Bitcoin fällt am Samstag zeitweise auf rund 40 800 Dollar, den tiefsten Stand seit Januar 2024, und notiert am Abend 6,6 Prozent tiefer. Die Wall Street beendet die Woche nach dem Kursrutsch vom Freitag kaum verändert. In der kommenden Woche entscheiden Fed und SNB über die Zinsen.",
+  "tags": [
+    "Börse",
+    "Bitcoin",
+    "Krypto",
+    "Ether",
+    "Wall Street",
+    "Nasdaq",
+    "Wochenbilanz"
+  ]
+}
