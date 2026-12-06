@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "15 175,4", 0.3],
+    ["DAX", "25 917,1", 0.4],
+    ["Dow Jones", "50 760,8", -0.8],
+    ["Nasdaq Comp.", "24 186,8", -2.4],
+    ["Bitcoin", "43 059,71 $", -5.1],
+    ["EUR/CHF", "0,9227", 0.2],
+    ["USD/CHF", "0,8519", 0.0],
+    ["Brent", "91,63 $", -1.4]
+  ],
+  "say": {
+    "NSA": "N S A",
+    "Fed": "Fed",
+    "US-Notenbank": "U S Notenbank",
+    "Captrader": "Käptreider"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Bitcoin seit Montag *−28,2 %*",
+      "source": "**Yahoo Finance, finanzen.ch** · Schluss Sa, 5.12.",
+      "lines": [
+        {"cap": "Guten Abend. Bitcoin hat seit Montag 28,2 Prozent an Wert verloren.",
+         "tts": "Guten Abend. Bitcoin hat seit Montag achtundzwanzig Komma zwei Prozent an Wert verloren."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -28.2, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Bitcoin** · Mo bis Sa"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Tiefster Stand seit *Januar 2024*",
+      "source": "**Yahoo Finance, finanzen.ch** · Schluss Sa, 5.12.",
+      "lines": [
+        {"cap": "Am Montag eröffnete Bitcoin bei 59 959 Dollar, am Samstag schloss er bei 43 060 Dollar.",
+         "tts": "Am Montag eröffnete Bitcoin bei neunundfünfzigtausendneunhundertneunundfünfzig Dollar, am Samstag schloss er bei dreiundvierzigtausendsechzig Dollar."},
+        {"cap": "Zeitweise fiel der Kurs auf den tiefsten Stand seit Januar 2024.",
+         "tts": "Zeitweise fiel der Kurs auf den tiefsten Stand seit Januar zweitausendvierundzwanzig."},
+        {"cap": "Vom Rekord im Oktober 2025 ist er fast zwei Drittel entfernt.",
+         "tts": "Vom Rekord im Oktober zweitausendfünfundzwanzig ist er fast zwei Drittel entfernt."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Bitcoin", "sub": "USD je Bitcoin", "from": 59959.48, "to": 43059.71, "dec": 0, "pct": -28.2, "abs": -16899.77, "absDec": 0, "unit": "$", "absUnit": "$"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Ruf nach *Quantenschutz*",
+      "source": "**Handelsblatt, finanzen.ch** · Stand 6.12.",
+      "lines": [
+        {"cap": "Belastet hat ein Aufruf von Google, Microsoft, Apple und weiteren Firmen, rasch auf quantensichere Verschlüsselung umzustellen."},
+        {"cap": "Zuvor hatte die US-Sicherheitsbehörde NSA dazu gemahnt.",
+         "tts": "Zuvor hatte die U S Sicherheitsbehörde N S A dazu gemahnt."},
+        {"cap": "Händler fürchten nun Sicherheitslücken bei Kryptowährungen."}
+      ],
+      "objects": [
+        {"kind": "statement", "at": 0, "quote": "„Ein deutlicher Rutsch unter die 50.000-Dollar-Marke könnte Anleger erneut Reissaus nehmen lassen.“", "who": "Timo Emden", "role": "Analyst, Captrader"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Fed entscheidet am *Mittwoch*",
+      "source": "**Federal Reserve, finanzen.ch** · Termin Mi, 9.12.",
+      "lines": [
+        {"cap": "Fazit: Am Mittwoch um 20 Uhr entscheidet die US-Notenbank, Händler erwarten eine weitere Zinserhöhung.",
+         "tts": "Fazit: Am Mittwoch um zwanzig Uhr entscheidet die U S Notenbank, Händler erwarten eine weitere Zinserhöhung."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 20, "dec": 0, "unit": "Uhr", "color": "ink", "label": "**Fed-Entscheid** · Mi, 9.12."}
+      ]
+    }
+  ],
+  "title": "Bitcoin verliert seit Montag 28,2 Prozent, Fed am Mittwoch | Börse am Abend 06.12.",
+  "description": "Bitcoin fällt seit Montag um 28,2 Prozent und erreicht zeitweise den tiefsten Stand seit Januar 2024. Belastet haben Sorgen um die Sicherheit von Verschlüsselung; am Mittwoch entscheidet die US-Notenbank über die Zinsen.",
+  "tags": ["Börse", "Bitcoin", "Krypto", "Fed", "Zinsen", "Wochenbilanz", "SMI"]
+}
