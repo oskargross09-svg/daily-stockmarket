@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "edition": "06",
+  "mood": "flat",
+  "ticker": [
+    ["SMI", "15 175,4", 0.3],
+    ["DAX", "25 917,1", 0.4],
+    ["Dow Jones", "50 760,8", -0.8],
+    ["S&P 500", "7 297,1", -1.5],
+    ["Nasdaq Comp.", "24 186,8", -2.4],
+    ["Bitcoin", "44 383,50 $", 0.4],
+    ["EUR/CHF", "0,9227", 0.2],
+    ["Brent", "91,63 $", -1.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "NYSE Arca": "N Y S E Arca",
+    "NYSE": "N Y S E",
+    "SNB": "S N B",
+    "Fed": "Fed",
+    "USA": "U S A"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "US-Aktien bald *23 Stunden* am Tag",
+      "source": "**Nasdaq, NYSE Arca, Euronews** · Start Mo, 03:00 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Ab der kommenden Nacht lassen sich US-Aktien fast rund um die Uhr handeln."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 23, "dec": 0, "unit": "Std.", "color": "ink", "label": "**Handel pro Tag** · ab Mo, 7.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Nachthandel startet um *3 Uhr*",
+      "source": "**Nasdaq, NYSE Arca, Morgan Lewis** · Stand 4.12.",
+      "lines": [
+        {"cap": "Nasdaq und NYSE Arca öffnen den Nachthandel in der Nacht auf Montag um 3 Uhr Schweizer Zeit.",
+         "tts": "Nasdaq und NYSE Arca öffnen den Nachthandel in der Nacht auf Montag um drei Uhr Schweizer Zeit."},
+        {"cap": "Gehandelt wird von Sonntagabend bis Freitagabend, mit einer Stunde Pause pro Tag."},
+        {"cap": "In der Nacht gelten Preisbänder von 20 Prozent um einen Referenzkurs, die NYSE selbst behält ihre Zeiten.",
+         "tts": "In der Nacht gelten Preisbänder von zwanzig Prozent um einen Referenzkurs. Die N Y S E selbst behält ihre Zeiten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 3, "dec": 0, "unit": "Uhr", "color": "ink", "label": "**Start** · Mo, 7.12., Schweizer Zeit"},
+        {"kind": "kennzahl", "at": 2, "value": 20, "dec": 0, "unit": "%", "sign": false, "color": "ink", "label": "**Preisband** · Nachthandel"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin wieder über *44 000* Dollar",
+      "source": "**CoinGlass, dpa-AFX/Bitstamp** · So, 04:38 Uhr",
+      "lines": [
+        {"cap": "Bitcoin notiert am Sonntagmorgen bei rund 44 400 Dollar.",
+         "tts": "Bitcoin notiert am Sonntagmorgen bei rund vierundvierzigtausendvierhundert Dollar."},
+        {"cap": "Am Samstag war die Kryptowährung zeitweise auf rund 40 800 Dollar gefallen, den tiefsten Stand seit Januar 2024.",
+         "tts": "Am Samstag war die Kryptowährung zeitweise auf rund vierzigtausendachthundert Dollar gefallen, den tiefsten Stand seit Januar zweitausendvierundzwanzig."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Bitcoin", "sub": "seit Tief Sa · in US-Dollar", "from": 40800, "to": 44383.5, "dec": 0, "unit": "$", "pct": 8.8, "abs": 3583.5, "absDec": 0, "absUnit": "$", "countLine": 0, "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Am Mittwoch folgt die *Fed*",
+      "source": "**VP Bank, ARIVA/dpa-AFX** · Stand Fr, 4.12.",
+      "lines": [
+        {"cap": "Fazit: Die Börsenwoche beginnt mit dem Nachthandel, am Mittwoch wird eine Zinserhöhung der Fed um einen Viertelprozentpunkt erwartet."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.25, "dec": 2, "unit": "%", "sign": true, "color": "ink", "label": "**Erwartete Fed-Erhöhung** · Mi, 9.12."}
+      ]
+    }
+  ],
+  "title": "US-Aktien bald 23 Stunden am Tag handelbar, Bitcoin erholt sich | Börse am Morgen 06.12.",
+  "description": "Ab der Nacht auf Montag öffnen Nasdaq und NYSE Arca den Handel mit US-Aktien fast rund um die Uhr, Start ist um 3 Uhr Schweizer Zeit. Bitcoin steigt nach dem Tief vom Samstag wieder über 44 000 Dollar. Am Mittwoch entscheidet die US-Notenbank Fed über die Zinsen.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "Nachthandel", "Bitcoin", "Fed", "Wochenausblick"]
+}
