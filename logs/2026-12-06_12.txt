@@ -1,0 +1,7 @@
+job: videos/2026-12-06_12.json
+run: 20261206T102321
+Fertig: https://youtu.be/YatVoCHa4ao
+Status: private
+VIDEO_ID=YatVoCHa4ao
+Veröffentlichung geplant: 2026-12-06T11:00:00Z
+rc=0
