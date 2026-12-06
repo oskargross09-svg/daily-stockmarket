@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-06",
+  "edition": "12",
+  "mood": "politik",
+  "ticker": [
+    [
+      "SMI",
+      "15 175,4",
+      0.3
+    ],
+    [
+      "DAX",
+      "25 917,1",
+      0.4
+    ],
+    [
+      "Dow Jones",
+      "50 760,8",
+      -0.8
+    ],
+    [
+      "Gold",
+      "3 726,72 $",
+      -0.3
+    ],
+    [
+      "Bitcoin",
+      "43 728 $",
+      -1.9
+    ],
+    [
+      "EUR/CHF",
+      "0,9227",
+      0.2
+    ],
+    [
+      "USD/CHF",
+      "0,8519",
+      0.0
+    ],
+    [
+      "Brent",
+      "91,63 $",
+      -1.4
+    ]
+  ],
+  "say": {
+    "SVP": "S V P",
+    "SNB": "S N B",
+    "Seco": "Seko",
+    "Fed": "Fed",
+    "SMI": "S M I",
+    "Klopfenstein Broggini": "Klopfenstein Brodschini",
+    "Aeschi": "Äschi"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Bundesrat: Wahl am *Mittwoch*",
+      "source": "**SRF, Blick** · Stand Sa, 5.12.",
+      "lines": [
+        {
+          "cap": "Am Mittwoch wählt das Parlament die Nachfolge von Wirtschaftsminister Guy Parmelin."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 246,
+          "dec": 0,
+          "unit": "",
+          "color": "ink",
+          "label": "**Wahlberechtigte** · Mi, 9.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "SVP-Ticket: *Aeschi* und Graber",
+      "source": "**SRF, Blick, imTicker** · Stand 2.12.",
+      "lines": [
+        {
+          "cap": "Die SVP nominiert Fraktionschef Thomas Aeschi aus Zug und Nationalrat Michael Graber aus dem Wallis."
+        },
+        {
+          "cap": "Die Grünen stellen die Genfer Nationalrätin Delphine Klopfenstein Broggini dagegen."
+        },
+        {
+          "cap": "Gewählt werden kann auch, wer nicht auf dem Ticket steht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Mit den beiden Kandidaten Aeschi/Graber hat die SVP ein Hardliner-Ticket aufgestellt.“",
+          "who": "Yvonne Bürgin",
+          "role": "Fraktionspräsidentin Die Mitte"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Montag: Arbeitsmarkt und *Glencore*",
+      "source": "**cash.ch, Dow Jones Newswires** · Termine Mo, 7.12.",
+      "lines": [
+        {
+          "cap": "Der SMI schloss am Freitag bei 15 175 Punkten, mit einem Wochenplus von 2 Prozent.",
+          "tts": "Der S M I schloss am Freitag bei fünfzehntausendeinhundertfünfundsiebzig Punkten, mit einem Wochenplus von zwei Prozent."
+        },
+        {
+          "cap": "Am Montag veröffentlichen das Seco die Arbeitslosenzahlen und die SNB die Devisenreserven für November.",
+          "tts": "Am Montag veröffentlichen das Seco die Arbeitslosenzahlen und die S N B die Devisenreserven für November."
+        },
+        {
+          "cap": "Um 11 Uhr hält Glencore seinen Investorentag.",
+          "tts": "Um elf Uhr hält Glencore seinen Investorentag."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 2.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Woche, Schluss Fr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Woche der *Entscheide*",
+      "source": "**Parlament, SNB, Fed** · Termine 9. und 10.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Auf die Bundesratswahl am Mittwoch folgen am Abend die Fed und am Donnerstag die SNB.",
+          "tts": "Fazit: Auf die Bundesratswahl am Mittwoch folgen am Abend die Fed und am Donnerstag die S N B."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3,
+          "dec": 0,
+          "unit": "",
+          "color": "ink",
+          "label": "**Entscheide** · Mi und Do"
+        }
+      ]
+    }
+  ],
+  "title": "Bundesratswahl: Wer folgt auf Parmelin, SMI mit Wochenplus | Börse am Mittag 06.12.",
+  "description": "Am Mittwoch wählt die Bundesversammlung die Nachfolge von Wirtschaftsminister Guy Parmelin; die SVP nominiert Thomas Aeschi und Michael Graber, die Grünen Delphine Klopfenstein Broggini. Am Montag folgen Arbeitsmarktdaten, die Devisenreserven der SNB und der Glencore-Investorentag.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "Bundesratswahl",
+    "Parmelin",
+    "SVP",
+    "SNB",
+    "Wochenausblick"
+  ]
+}
