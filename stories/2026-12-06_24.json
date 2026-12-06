@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-06",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    [
+      "SMI",
+      "15 175,4",
+      0.3
+    ],
+    [
+      "DAX",
+      "25 917,1",
+      0.4
+    ],
+    [
+      "Dow Jones",
+      "50 760,8",
+      -0.8
+    ],
+    [
+      "S&P 500",
+      "7 297,1",
+      -1.5
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 186,8",
+      -2.4
+    ],
+    [
+      "Nvidia",
+      "138,81 $",
+      -7.8
+    ],
+    [
+      "EUR/CHF",
+      "0,9227",
+      0.2
+    ],
+    [
+      "Brent",
+      "91,63 $",
+      -1.4
+    ]
+  ],
+  "say": {
+    "Nvidia": "Enn-vidia",
+    "Jensen Huang": "Dschensen Huang",
+    "Huang": "Huang",
+    "Crawford": "Kroford"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Nvidia-Chef: *138 Mal* keine Erinnerung",
+      "source": "**ORF, Der Standard** · Protokoll, Stand 5.12.",
+      "lines": [
+        {
+          "cap": "Guten Abend. Nvidia-Chef Jensen Huang konnte sich im US-Kongress 138 Mal nicht erinnern.",
+          "tts": "Guten Abend. Nvidia-Chef Jensen Huang konnte sich im U S Kongress hundertachtunddreissig Mal nicht erinnern."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 138,
+          "dec": 0,
+          "unit": "Mal",
+          "color": "ink",
+          "label": "**„Nicht erinnern“** · Protokoll"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Es geht um *KI-Chips* für China",
+      "source": "**ORF, Der Standard** · Stand 5.12.",
+      "lines": [
+        {
+          "cap": "Thema der Befragung waren Lieferungen von KI-Chips nach China.",
+          "tts": "Thema der Befragung waren Lieferungen von K I Chips nach China."
+        },
+        {
+          "cap": "Das Protokoll umfasst 253 Seiten, 122 Mal sagte Huang, er wisse es nicht.",
+          "tts": "Das Protokoll umfasst zweihundertdreiundfünfzig Seiten, hundertzweiundzwanzig Mal sagte Huang, er wisse es nicht."
+        },
+        {
+          "cap": "Veröffentlicht haben es die Ausschüsse für Aussenpolitik und China."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 253,
+          "dec": 0,
+          "unit": "Seiten",
+          "color": "ink",
+          "label": "**Protokoll** · US-Repräsentantenhaus"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nvidia verschiebt *Quartalsbericht*",
+      "source": "**Nasdaq, ORF** · Schluss Fr, 4.12., 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Nvidia verschiebt zudem den Quartalsbericht an die Börsenaufsicht."
+        },
+        {
+          "cap": "Grund ist eine interne Untersuchung zu möglichen Verstössen gegen Exportregeln."
+        },
+        {
+          "cap": "Die Aktie schloss am Freitag 7,8 Prozent tiefer bei 138,81 Dollar.",
+          "tts": "Die Aktie schloss am Freitag sieben Komma acht Prozent tiefer bei hundertachtunddreissig Dollar einundachtzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nvidia",
+          "sub": "Nasdaq · USD",
+          "from": 150.57,
+          "to": 138.81,
+          "dec": 2,
+          "pct": -7.8,
+          "abs": -11.76,
+          "absDec": 2,
+          "unit": "$",
+          "absUnit": "$",
+          "countLine": 2
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Geheime Anhörung am *Donnerstag*",
+      "source": "**House Intelligence Committee** · Mitteilung 4.12.",
+      "lines": [
+        {
+          "cap": "Am Donnerstag befragt ihn der Geheimdienstausschuss hinter verschlossenen Türen."
+        },
+        {
+          "cap": "Vorsitzender Rick Crawford spricht von ernsten Fragen der nationalen Sicherheit."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Die amerikanische Bevölkerung verdient Transparenz in dieser Frage.“",
+          "who": "Rick Crawford",
+          "role": "Vorsitzender, Geheimdienstausschuss"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Nvidia unter *Druck*",
+      "source": "**Nasdaq** · Schluss Fr, 4.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Nvidia steht politisch unter Druck, am Donnerstag folgt die Anhörung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -7.8,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nvidia** · Schluss Fr"
+        }
+      ]
+    }
+  ],
+  "title": "Nvidia-Chef Huang: 138 Erinnerungslücken | Börse in der Nacht 06.12.",
+  "description": "Nvidia-Chef Jensen Huang konnte sich in einer Kongress-Befragung zu KI-Chip-Lieferungen nach China 138 Mal nicht erinnern. Nvidia verschiebt den Quartalsbericht wegen einer internen Untersuchung, am Donnerstag folgt eine geheime Anhörung im Geheimdienstausschuss.",
+  "tags": [
+    "Börse",
+    "Nvidia",
+    "Jensen Huang",
+    "KI-Chips",
+    "China",
+    "Wall Street",
+    "Politik"
+  ]
+}
