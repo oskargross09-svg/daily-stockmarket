@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-07",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "15 193,4",
+      0.1
+    ],
+    [
+      "DAX",
+      "25 901,7",
+      -0.1
+    ],
+    [
+      "Vontobel",
+      "82,50 Fr.",
+      -6.5
+    ],
+    [
+      "Swiss Re",
+      "",
+      1.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9246",
+      0.3
+    ],
+    [
+      "USD/CHF",
+      "0,8517",
+      0.0
+    ],
+    [
+      "Gold",
+      "3 783 $",
+      -0.2
+    ],
+    [
+      "Brent",
+      "92,62 $",
+      1.3
+    ]
+  ],
+  "say": {
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "SNB": "S N B",
+    "Fed": "Fedd",
+    "Finma": "Finma",
+    "TKMS": "T K M S",
+    "Goldman Sachs": "Goldmän Säcks",
+    "Swiss Re": "Swiss Ri",
+    "Bloomberg": "Blumberg"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "flat",
+      "headline": "SMI stabil, *Vontobel* unter Druck",
+      "source": "**SIX, cash.ch** · Stand Mo, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Der SMI hält sich stabil, Vontobel verliert deutlich."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -6.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Vontobel** · Stand 11:03 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI hält sich bei *15 193* Punkten",
+      "source": "**SIX, cash.ch** · Stand Mo, 11:02 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steht kurz nach elf Uhr 0,1 Prozent höher bei 15 193 Punkten.",
+          "tts": "Der S M I steht kurz nach elf Uhr null Komma eins Prozent höher, bei fünfzehntausendeinhundertdreiundneunzig Punkten."
+        },
+        {
+          "cap": "Swiss Re legt rund ein Prozent zu, Alcon verliert nach einer Rückstufung rund ein Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15175.42,
+          "to": 15193.42,
+          "dec": 1,
+          "pct": 0.1,
+          "abs": 18.0
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel (Vormittag)",
+          "rows": [
+            [
+              "Swiss Re",
+              1.12
+            ],
+            [
+              "Lonza",
+              0.6
+            ],
+            [
+              "Alcon",
+              -1.12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Vontobel verliert *6,5 %*",
+      "source": "**SIX, cash.ch, Bloomberg** · Stand Mo, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Die Aktie von Vontobel fällt um 6,5 Prozent auf 82,50 Franken.",
+          "tts": "Die Aktie von Vontobel fällt um sechs Komma fünf Prozent, auf zweiundachtzig Franken fünfzig."
+        },
+        {
+          "cap": "Laut Bloomberg untersucht die Finma das Geschäft mit Kunden aus Osteuropa.",
+          "tts": "Laut Bloomberg untersucht die Finma das Geschäft mit Kunden aus Osteuropa."
+        },
+        {
+          "cap": "Finma und Vontobel äussern sich nicht dazu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Vontobel",
+          "sub": "Bank Vontobel, Franken",
+          "from": 88.2,
+          "to": 82.5,
+          "dec": 2,
+          "pct": -6.5,
+          "abs": -5.7
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Rüstungswerte belasten, *TKMS* fällt",
+      "source": "**Xetra, finanzen.net** · Stand Mo, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX notiert 0,1 Prozent tiefer bei 25 902 Punkten.",
+          "tts": "Der DAX notiert null Komma eins Prozent tiefer, bei fünfundzwanzigtausendneunhundertzwei Punkten."
+        },
+        {
+          "cap": "TKMS verliert nach dem Jahresausblick rund fünf Prozent, Renk ebenfalls fast fünf Prozent.",
+          "tts": "T K M S verliert nach dem Jahresausblick rund fünf Prozent, Renk ebenfalls fast fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Xetra",
+          "from": 25917.05,
+          "to": 25901.65,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -15.4
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Rüstungswerte",
+          "rows": [
+            [
+              "Renk",
+              -4.72
+            ],
+            [
+              "TKMS",
+              -4.47
+            ],
+            [
+              "Hensoldt",
+              -3.09
+            ],
+            [
+              "Rheinmetall",
+              -1.65
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Blick auf *Fed und SNB*",
+      "source": "**cash.ch** · Stand Mo, 7.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Am Donnerstag entscheidet die SNB, Händler sehen eine Zinserhöhung bei 22 Prozent.",
+          "tts": "Fazit: Am Donnerstag entscheidet die S N B. Händler sehen eine Zinserhöhung bei zweiundzwanzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 22,
+          "dec": 0,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**SNB** · Chance Zinserhöhung laut Händlern"
+        }
+      ]
+    }
+  ],
+  "title": "SMI stabil, Vontobel unter Druck, Rüstungswerte schwach | Börse am Mittag 07.12.",
+  "description": "Der SMI hält sich am Mittag knapp im Plus, während die Vontobel-Aktie nach einem Bloomberg-Bericht über eine Finma-Untersuchung 6,5 Prozent verliert. In Frankfurt belasten Rüstungswerte wie TKMS und Renk; diese Woche entscheiden Fed und SNB über die Zinsen.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Vontobel",
+    "Finma",
+    "TKMS",
+    "SNB",
+    "Fed"
+  ]
+}
