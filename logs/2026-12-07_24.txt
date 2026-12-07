@@ -1,0 +1,7 @@
+job: videos/2026-12-07_24.json
+run: 20261207T222238
+Fertig: https://youtu.be/BG_BdldiC24
+Status: private
+VIDEO_ID=BG_BdldiC24
+Veröffentlichung geplant: 2026-12-07T23:00:00Z
+rc=0
