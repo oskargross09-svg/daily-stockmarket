@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-07",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 161,2",
+      -0.1
+    ],
+    [
+      "DAX",
+      "25 803,2",
+      -0.4
+    ],
+    [
+      "Dow Jones",
+      "50 468,7",
+      -0.6
+    ],
+    [
+      "Nasdaq 100",
+      "26 472,1",
+      -1.6
+    ],
+    [
+      "Tesla",
+      "",
+      -10.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9265",
+      0.5
+    ],
+    [
+      "Gold",
+      "3 760 $",
+      -0.8
+    ],
+    [
+      "Brent",
+      "90,96 $",
+      -0.6
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "SpaceX": "Spejs Ex",
+    "Tesla": "Tesla",
+    "Micron": "Maikron",
+    "AMD": "A M D",
+    "Nvidia": "Enwidia",
+    "Swiss Re": "Swiss Ri",
+    "Infineon": "Infineon",
+    "Fed": "Fedd",
+    "SNB": "S N B"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Tesla fällt nach *Fusions-Aus*",
+      "source": "**Nasdaq, dpa-AFX** · Stand Mo, früher US-Handel",
+      "lines": [
+        {
+          "cap": "Guten Abend. Tesla und SpaceX brechen ihre Fusionsgespräche ab, die Tesla-Aktie fällt deutlich."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -11.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Tesla** · früher US-Handel"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nasdaq eröffnet *1,1 %* tiefer",
+      "source": "**Nasdaq, Reuters, cash.ch** · Eröffnung Mo, 15:34 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq eröffnet 1,1 Prozent tiefer, der Dow Jones liegt knapp im Plus.",
+          "tts": "Die Nasdaq eröffnet eins Komma eins Prozent tiefer. Der Dow Jones liegt knapp im Plus."
+        },
+        {
+          "cap": "Laut Tesla gibt es keine Einigung, unter anderem bei der Bewertung."
+        },
+        {
+          "cap": "Auch Chipwerte wie Micron, AMD und Nvidia verlieren rund fünf Prozent und mehr."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 24186.76,
+          "to": 23920.16,
+          "dec": 1,
+          "pct": -1.1,
+          "abs": -266.6
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "US-Tech (17:33 Uhr)",
+          "rows": [
+            [
+              "Tesla",
+              -10.41
+            ],
+            [
+              "Micron",
+              -7.68
+            ],
+            [
+              "AMD",
+              -5.18
+            ],
+            [
+              "Nvidia",
+              -5.05
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI knapp im Minus, *Swiss Re* gefragt",
+      "source": "**SIX, cash.ch** · Stand Mo, 17:33 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schliesst 0,1 Prozent tiefer bei 15 161 Punkten.",
+          "tts": "Der S M I schliesst null Komma eins Prozent tiefer, bei fünfzehntausendeinhunderteinundsechzig Punkten."
+        },
+        {
+          "cap": "Swiss Re und Lonza legen über zwei Prozent zu, ABB und Amrize verlieren.",
+          "tts": "Swiss Re und Lonza legen über zwei Prozent zu. A B B und Amrize verlieren."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15175.42,
+          "to": 15161.24,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -14.18
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel (Nachmittag)",
+          "rows": [
+            [
+              "Swiss Re",
+              2.68
+            ],
+            [
+              "Lonza",
+              2.11
+            ],
+            [
+              "ABB",
+              -1.87
+            ],
+            [
+              "Amrize",
+              -1.81
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "DAX im Minus, *Infineon* am Ende",
+      "source": "**Xetra, cash.ch, finanzen.ch** · Stand Mo, 17:11 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX liegt kurz vor Handelsschluss 0,4 Prozent tiefer bei rund 25 800 Punkten.",
+          "tts": "Der DAX liegt kurz vor Handelsschluss null Komma vier Prozent tiefer, bei rund fünfundzwanzigtausendachthundert Punkten."
+        },
+        {
+          "cap": "Infineon verliert rund vier Prozent, Versicherer wie Münchener Rück sind gefragt.",
+          "tts": "Infineon verliert rund vier Prozent. Versicherer wie Münchener Rück sind gefragt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Xetra",
+          "from": 25917.05,
+          "to": 25803.17,
+          "dec": 1,
+          "pct": -0.4,
+          "abs": -113.88
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "DAX-Titel (Nachmittag)",
+          "rows": [
+            [
+              "Münchener Rück",
+              1.96
+            ],
+            [
+              "Infineon",
+              -3.93
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: *Tech-Werte* belasten",
+      "source": "**Nasdaq, SIX, Xetra** · Stand Mo, 7.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Tech-Werte belasten, Versicherer stützen die Börsen in Europa."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq** · Eröffnung Mo"
+        }
+      ]
+    }
+  ],
+  "title": "Tesla fällt nach Fusions-Aus mit SpaceX, SMI knapp im Minus | Börse am Abend 07.12.",
+  "description": "Tesla und SpaceX brechen ihre Fusionsgespräche ab, die Tesla-Aktie fällt zweistellig und zieht die Nasdaq nach unten. In Zürich schliesst der SMI knapp im Minus, Versicherer wie Swiss Re sind gefragt, im DAX verliert Infineon.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Tesla",
+    "SpaceX",
+    "Nasdaq",
+    "Swiss Re",
+    "Infineon"
+  ]
+}
