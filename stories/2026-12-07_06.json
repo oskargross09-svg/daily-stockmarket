@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-07",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 175,4",
+      0.3
+    ],
+    [
+      "DAX",
+      "25 917,1",
+      0.4
+    ],
+    [
+      "Dow Jones",
+      "50 760,8",
+      -0.8
+    ],
+    [
+      "S&P 500",
+      "7 297,1",
+      -1.5
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 186,8",
+      -2.4
+    ],
+    [
+      "Nikkei",
+      "59 918,5",
+      0.0
+    ],
+    [
+      "Hang Seng",
+      "22 292,9",
+      0.1
+    ],
+    [
+      "Brent",
+      "92,86 $",
+      1.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "KI": "K I",
+    "Fed": "Fedd",
+    "Hang Seng": "Häng Seng"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Asien nach *KI-Ausverkauf* gespalten",
+      "source": "**Nasdaq** · Schluss Fr, 4.12., 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Nach dem Ausverkauf bei KI-Aktien in New York reagiert Asien gespalten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -2.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq Composite** · Schluss Fr, 4.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nasdaq schliesst *2,4 %* tiefer",
+      "source": "**Nasdaq, NYSE** · Schluss Fr, 4.12., 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq schliesst am Freitag 2,4 Prozent tiefer bei 24 186,8 Punkten.",
+          "tts": "Die Nasdaq schliesst am Freitag zwei Komma vier Prozent tiefer, bei vierundzwanzigtausendeinhundertsechsundachtzig Komma acht Punkten."
+        },
+        {
+          "cap": "Der S&P 500 verliert 1,5 Prozent, der Dow Jones 0,8 Prozent.",
+          "tts": "Der S und P fünfhundert verliert eins Komma fünf Prozent, der Dow Jones null Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 24773.02,
+          "to": 24186.78,
+          "dec": 1,
+          "pct": -2.4,
+          "abs": -586.24
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wall Street (Fr)",
+          "rows": [
+            [
+              "Dow Jones",
+              -0.77
+            ],
+            [
+              "S&P 500",
+              -1.47
+            ],
+            [
+              "Nasdaq",
+              -2.37
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Tokio stabil, *Taiwan* unter Druck",
+      "source": "**Börse Tokio, HKEX** · Stand Mo, 03:30 Uhr",
+      "lines": [
+        {
+          "cap": "Heute früh hält sich der Nikkei in Tokio stabil bei 59 918 Punkten.",
+          "tts": "Heute früh hält sich der Nikkei in Tokio stabil, bei neunundfünfzigtausendneunhundertachtzehn Punkten."
+        },
+        {
+          "cap": "Hongkong legt 0,1 Prozent zu, Taiwan verliert über drei Prozent.",
+          "tts": "Hongkong legt null Komma eins Prozent zu, Taiwan verliert über drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nikkei 225",
+          "sub": "Börse Tokio",
+          "from": 59944.73,
+          "to": 59918.48,
+          "dec": 1,
+          "pct": 0.0,
+          "abs": -26.25
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fed vor *Zinserhöhung* trotz Jobminus",
+      "source": "**US-Arbeitsministerium, CME FedWatch** · Stand 4.12.",
+      "lines": [
+        {
+          "cap": "In den USA fallen im November 6 000 Stellen weg, erwartet waren 90 000 neue.",
+          "tts": "In den U S A fallen im November sechstausend Stellen weg, erwartet waren neunzigtausend neue."
+        },
+        {
+          "cap": "Trotzdem rechnet der Markt am Mittwoch mit einer Zinserhöhung der Fed um 0,25 Prozentpunkte.",
+          "tts": "Trotzdem rechnet der Markt am Mittwoch mit einer Zinserhöhung der Fed um null Komma zwei fünf Prozentpunkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": -6000,
+          "dec": 0,
+          "unit": "",
+          "sign": true,
+          "color": "down",
+          "label": "**US-Stellen** · November"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 0.25,
+          "dec": 2,
+          "unit": "Pp.",
+          "sign": true,
+          "color": "ink",
+          "label": "**Fed** · erwarteter Zinsschritt Mi, 9.12."
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Zinswoche für *SMI und DAX*",
+      "source": "**SIX, Xetra** · Schluss Fr, 4.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: SMI und DAX starten nach einem Plus am Freitag in eine Woche mit Fed und SNB.",
+          "tts": "Fazit: S M I und DAX starten nach einem Plus am Freitag in eine Woche mit Fed und S N B."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Schluss Fr, 4.12."
+        }
+      ]
+    }
+  ],
+  "title": "Asien nach KI-Ausverkauf gespalten, Fed vor Zinsschritt | Börse am Morgen 07.12.",
+  "description": "Nach dem Ausverkauf bei KI-Aktien an der Nasdaq am Freitag hält sich Tokio stabil, Taiwan gibt deutlich nach. Trotz 6 000 weggefallener US-Stellen im November rechnet der Markt am Mittwoch mit einer Zinserhöhung der Fed.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Nasdaq",
+    "Nikkei",
+    "Fed",
+    "Zinsen",
+    "KI-Aktien"
+  ]
+}
