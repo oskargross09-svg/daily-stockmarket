@@ -1,0 +1,6 @@
+job: videos/2026-12-07_18.json
+run: 20261207T165231
+Fertig: https://youtu.be/UluCwMNVQs4
+Status: public
+VIDEO_ID=UluCwMNVQs4
+rc=0
