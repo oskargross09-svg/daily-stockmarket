@@ -1,0 +1,7 @@
+job: videos/2026-12-07_06.json
+run: 20261207T042233
+Fertig: https://youtu.be/E8pOMXijRz0
+Status: private
+VIDEO_ID=E8pOMXijRz0
+Veröffentlichung geplant: 2026-12-07T05:00:00Z
+rc=0
