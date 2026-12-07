@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-07",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    ["Dow Jones", "50 420,6", -0.7],
+    ["S&P 500", "7 222,5", -1.0],
+    ["Nasdaq Comp.", "23 826,0", -1.5],
+    ["Tesla", "368,08 $", -10.4],
+    ["Nvidia", "130,82 $", -5.8],
+    ["Meta", "650,80 $", 4.0],
+    ["VIX", "23,3", 7.3],
+    ["Brent", "89,55 $", -2.3]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "Enwidia",
+    "Fed": "Fedd",
+    "NYSE": "Nei Ess",
+    "VIX": "Wicks",
+    "Warsh": "Worsch",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Wall Street schliesst *tiefer*",
+      "source": "**Nasdaq, NYSE** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Wall Street schliesst im Minus, die Nasdaq verliert 1,5 Prozent.",
+          "tts": "Guten Abend. Die Wall Street schliesst im Minus. Die Nasdaq verliert eins Komma fünf Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -1.5, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nasdaq Composite** · Schluss Mo"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "*Nvidia* und Tesla drücken die Nasdaq",
+      "source": "**Nasdaq, NYSE** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq schliesst bei 23 826 Punkten, der S&P 500 verliert 1,0 Prozent.",
+          "tts": "Die Nasdaq schliesst bei dreiundzwanzigtausendachthundertsechsundzwanzig Punkten. Der S und P fünfhundert verliert ein Prozent."
+        },
+        {
+          "cap": "Nvidia fällt 5,8 Prozent, der Konzern verschiebt einen Quartalsbericht an die Börsenaufsicht.",
+          "tts": "Nvidia fällt fünf Komma acht Prozent. Der Konzern verschiebt einen Quartalsbericht an die Börsenaufsicht."
+        },
+        {
+          "cap": "Tesla verliert 10,4 Prozent, Meta legt 4,0 Prozent zu.",
+          "tts": "Tesla verliert zehn Komma vier Prozent. Meta legt vier Prozent zu."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Nasdaq", "sub": "Nasdaq Composite", "from": 24186.78, "to": 23826.04, "dec": 1, "pct": -1.5, "abs": -360.74},
+        {"kind": "bars", "at": 1, "title": "US-Titel", "rows": [["Tesla", -10.37], ["Nvidia", -5.76], ["Meta", 4.01]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Fed: Markt erwartet *Zinserhöhung*",
+      "source": "**CME FedWatch, cash, Fox Business** · Stand 4.12.",
+      "lines": [
+        {
+          "cap": "Die US-Notenbank Fed entscheidet am Mittwoch über den Leitzins.",
+          "tts": "Die U S Notenbank Fed entscheidet am Mittwoch über den Leitzins."
+        },
+        {
+          "cap": "Terminmärkte rechnen mit einer Erhöhung auf 4,00 bis 4,25 Prozent.",
+          "tts": "Terminmärkte rechnen mit einer Erhöhung auf vier bis vier Komma zwei fünf Prozent."
+        },
+        {
+          "cap": "US-Präsident Trump fordert dagegen tiefere Zinsen.",
+          "tts": "U S Präsident Trump fordert dagegen tiefere Zinsen."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.25, "dec": 2, "unit": "%", "color": "ink", "label": "**Fed-Leitzins** · erwartete Obergrenze"},
+        {"kind": "statement", "at": 2, "quote": "„No, now we should lower interest rates.“", "who": "Donald Trump", "role": "US-Präsident"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "US-Börsen handeln neu *23 Stunden*",
+      "source": "**Nasdaq, NYSE Arca** · Start Mo, 7.12.",
+      "lines": [
+        {
+          "cap": "Seit heute handeln Nasdaq und NYSE Arca an fünf Tagen 23 Stunden pro Tag.",
+          "tts": "Seit heute handeln Nasdaq und Nei Ess Arca an fünf Tagen dreiundzwanzig Stunden pro Tag."
+        },
+        {
+          "cap": "Die Nachtsitzung läuft von 3 bis 10 Uhr Schweizer Zeit.",
+          "tts": "Die Nachtsitzung läuft von drei bis zehn Uhr Schweizer Zeit."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 23, "dec": 0, "unit": "Std.", "color": "ink", "label": "**Handelszeit** · pro Tag"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Vorsicht vor dem *Fed-Entscheid*",
+      "source": "**Cboe** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Vor dem Zinsentscheid steigt der Volatilitätsindex VIX auf 23,3 Punkte.",
+          "tts": "Fazit: Vor dem Zinsentscheid steigt der Volatilitätsindex Wicks auf dreiundzwanzig Komma drei Punkte."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 23.3, "dec": 1, "unit": "", "color": "down", "label": "**VIX** · Schluss Mo"}
+      ]
+    }
+  ],
+  "title": "Wall Street im Minus, Fed vor Zinserhöhung, Nvidia unter Druck | Börse in der Nacht 07.12.",
+  "description": "Die Wall Street schliesst tiefer: Nvidia fällt nach einem verschobenen Quartalsbericht, Tesla nach dem Aus der SpaceX-Gespräche. Am Mittwoch entscheidet die US-Notenbank Fed, Terminmärkte erwarten eine Zinserhöhung auf 4,00 bis 4,25 Prozent. Seit heute handeln Nasdaq und NYSE Arca 23 Stunden pro Tag.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "Fed", "Leitzins", "Nvidia", "Tesla", "Zinserhöhung"]
+}
