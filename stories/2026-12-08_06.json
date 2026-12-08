@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-08",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 144,3",
+      -0.2
+    ],
+    [
+      "DAX",
+      "25 799,4",
+      -0.5
+    ],
+    [
+      "Dow Jones",
+      "50 420,6",
+      -0.7
+    ],
+    [
+      "S&P 500",
+      "7 222,5",
+      -1.0
+    ],
+    [
+      "Nasdaq Comp.",
+      "23 826,0",
+      -1.5
+    ],
+    [
+      "Nikkei",
+      "59 357,2",
+      -0.4
+    ],
+    [
+      "Brent",
+      "89,40 $",
+      -0.5
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "Enwidia",
+    "Fed": "Fedd",
+    "Topix": "Toppix",
+    "SMI": "S M I",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Tokio folgt der Wall Street *tiefer*",
+      "source": "**Nasdaq, NYSE** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Nach Verlusten an der Wall Street geben auch die Aktien in Tokio nach."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq Composite** · Schluss Mo"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street: Nasdaq verliert *1,5 %*",
+      "source": "**NYSE, Nasdaq** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones schliesst 0,7 Prozent tiefer.",
+          "tts": "Der Dow Jones schliesst null Komma sieben Prozent tiefer."
+        },
+        {
+          "cap": "Der S&P 500 verliert 1,0 Prozent, die Nasdaq 1,5 Prozent.",
+          "tts": "Der S und P fünfhundert verliert ein Prozent, die Nasdaq eins Komma fünf Prozent."
+        },
+        {
+          "cap": "Belastet werden Technologiewerte, Nvidia fällt 5,8 Prozent.",
+          "tts": "Belastet werden Technologiewerte. Nvidia fällt fünf Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average",
+          "from": 50760.79,
+          "to": 50420.61,
+          "dec": 1,
+          "pct": -0.7,
+          "abs": -340.18
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "Dow",
+              -0.67
+            ],
+            [
+              "S&P 500",
+              -1.02
+            ],
+            [
+              "Nasdaq",
+              -1.49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nikkei tiefer, Japans Wirtschaft *schrumpft*",
+      "source": "**Börse Tokio, Reuters** · Mittagspause Di, 04:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Tokio notiert der Nikkei zur Mittagspause 0,4 Prozent tiefer.",
+          "tts": "In Tokio notiert der Nikkei zur Mittagspause null Komma vier Prozent tiefer."
+        },
+        {
+          "cap": "Japans Wirtschaft schrumpft im dritten Quartal um 0,2 Prozent.",
+          "tts": "Japans Wirtschaft schrumpft im dritten Quartal um null Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Tokio, Mittag",
+          "rows": [
+            [
+              "Nikkei",
+              -0.4
+            ],
+            [
+              "Topix",
+              -0.6
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Japan BIP** · 3. Quartal, revidiert"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Mittwoch: *Fed* und Nvidia-Frist",
+      "source": "**AFP, CME FedWatch** · Stand Di, 05:00 Uhr",
+      "lines": [
+        {
+          "cap": "Am Mittwoch entscheidet die US-Notenbank Fed über den Leitzins.",
+          "tts": "Am Mittwoch entscheidet die U S Notenbank Fed über den Leitzins."
+        },
+        {
+          "cap": "Händler erwarten eine Erhöhung auf 4,00 bis 4,25 Prozent.",
+          "tts": "Händler erwarten eine Erhöhung auf vier bis vier Komma zwei fünf Prozent."
+        },
+        {
+          "cap": "Am selben Tag muss Nvidia seinen Quartalsbericht bei der Börsenaufsicht einreichen.",
+          "tts": "Am selben Tag muss Nvidia seinen Quartalsbericht bei der Börsenaufsicht einreichen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.25,
+          "dec": 2,
+          "unit": "%",
+          "color": "ink",
+          "label": "**Fed-Leitzins** · erwartete Obergrenze"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Vorsicht vor dem *Fed-Entscheid*",
+      "source": "**SIX** · Schluss Mo, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Vor dem Zinsentscheid bleiben Anleger vorsichtig, auch in Zürich."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Schluss Mo, 7.12."
+        }
+      ]
+    }
+  ],
+  "title": "Tokio folgt Wall Street tiefer, Japans Wirtschaft schrumpft | Börse am Morgen 08.12.",
+  "description": "Nach Verlusten an der Wall Street notiert auch der Nikkei in Tokio tiefer, Japans Wirtschaft schrumpft im dritten Quartal stärker als zuerst gemeldet. Am Mittwoch entscheidet die US-Notenbank Fed über den Leitzins, am selben Tag läuft die Frist für Nvidias Quartalsbericht ab.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nikkei",
+    "Japan",
+    "Fed",
+    "Nvidia",
+    "SMI",
+    "Leitzins"
+  ]
+}
