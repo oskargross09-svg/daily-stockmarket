@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-08",
+  "edition": "18",
+  "mood": "flat",
+  "ticker": [
+    ["SMI", "15 124,4", -0.1],
+    ["DAX", "25 738,3", -0.2],
+    ["Dow", "50 359,0", -0.1],
+    ["Nasdaq 100", "26 488,2", 0.1],
+    ["EUR/CHF", "0,9292", 0.3],
+    ["USD/CHF", "0,8548", 0.3],
+    ["Gold", "3 778 $", -0.1],
+    ["Bitcoin", "46 322 $", -2.4]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dachs",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Logitech": "Lodschitek",
+    "Swiss Re": "Swiss Ri",
+    "Nvidia": "En Vidia",
+    "Tesla": "Tesla",
+    "Fed": "Fedd",
+    "KI": "K I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "flat",
+      "headline": "Europa leicht tiefer, *New York* höher",
+      "source": "**SIX, Xetra, cash.ch** · Stand Di, 17:24 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Europas Börsen gehen kaum verändert aus dem Handel, die Wall Street startet höher."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.1, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**SMI** · Stand Di, 17:24 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI und DAX vor dem *Fed*-Entscheid leichter",
+      "source": "**SIX, Xetra, cash.ch** · Stand Di, 17:24 Uhr",
+      "lines": [
+        {"cap": "Der SMI steht kurz vor Handelsschluss 0,1 Prozent tiefer bei 15 124 Punkten.", "tts": "Der SMI steht kurz vor Handelsschluss null Komma eins Prozent tiefer, bei fünfzehntausend hundertvierundzwanzig Punkten."},
+        {"cap": "Der DAX gibt 0,2 Prozent nach. Anleger warten auf den Zinsentscheid der US-Notenbank am Mittwoch.", "tts": "Der DAX gibt null Komma zwei Prozent nach. Anleger warten auf den Zinsentscheid der U S Notenbank am Mittwoch."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 15144.25, "to": 15124.41, "dec": 1, "pct": -0.1, "abs": -19.84},
+        {"kind": "bars", "at": 1, "title": "Leitindizes", "rows": [["SMI", -0.13], ["DAX", -0.24]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*Logitech* vorn, Alcon hinten",
+      "source": "**SIX, Xetra, finanzen.ch** · Stand Di, 15:41 Uhr",
+      "lines": [
+        {"cap": "Im SMI gewinnen Logitech 1,9 Prozent und Swiss Re 1,2 Prozent.", "tts": "Im SMI gewinnen Logitech eins Komma neun Prozent, und Swiss Re eins Komma zwei Prozent."},
+        {"cap": "Alcon verliert 1,9 Prozent, Richemont 1,0 Prozent.", "tts": "Alcon verliert eins Komma neun Prozent, Richemont ein Prozent."},
+        {"cap": "Im DAX steigt Infineon um 1,9 Prozent, Beiersdorf fällt um 2,5 Prozent.", "tts": "Im DAX steigt Infineon um eins Komma neun Prozent, Beiersdorf fällt um zwei Komma fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI-Titel", "rows": [["Logitech", 1.87], ["Swiss Re", 1.21], ["Richemont", -1.03], ["Alcon", -1.90]]},
+        {"kind": "bars", "at": 2, "title": "DAX-Titel", "rows": [["Infineon", 1.85], ["Beiersdorf", -2.51]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street startet *höher*",
+      "source": "**NYSE, Nasdaq, AP** · Stand Di, 16:09 Uhr",
+      "lines": [
+        {"cap": "In New York beendet die Börse einen zweitägigen Ausverkauf. Der Dow Jones eröffnet 0,2 Prozent höher.", "tts": "In New York beendet die Börse einen zweitägigen Ausverkauf. Der Dow Jones eröffnet null Komma zwei Prozent höher."},
+        {"cap": "Nvidia erholt sich leicht, Tesla gibt nach dem Ende der Fusionsgespräche mit SpaceX weiter nach.", "tts": "Nvidia erholt sich leicht. Tesla gibt nach dem Ende der Fusionsgespräche mit Space X weiter nach."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Eröffnung", "rows": [["Dow", 0.2], ["S&P 500", 0.1], ["Nasdaq", 0.2]]},
+        {"kind": "bars", "at": 1, "title": "US-Titel", "rows": [["Nvidia", 0.5], ["Tesla", -1.5]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Alle Augen auf die *Fed*",
+      "source": "**AP** · Fed-Sitzung 8.–9. Dezember",
+      "lines": [
+        {"cap": "Die US-Notenbank entscheidet morgen. Ökonomen erwarten eine Zinserhöhung.", "tts": "Die U S Notenbank entscheidet morgen. Ökonomen erwarten eine Zinserhöhung."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.01, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**10-j. US-Rendite** · Di"}
+      ]
+    }
+  ],
+  "title": "SMI und DAX leicht tiefer, Wall Street erholt vor Fed-Entscheid | Börse am Abend 08.12.",
+  "description": "SMI und DAX gehen vor dem Zinsentscheid der US-Notenbank leicht tiefer aus dem Handel. Logitech und Swiss Re gewinnen, Alcon verliert. Die Wall Street beendet ihren zweitägigen Ausverkauf und startet höher.",
+  "tags": ["Börse", "SMI", "DAX", "Wall Street", "Fed", "Logitech", "Aktien"]
+}
