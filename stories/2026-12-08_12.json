@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-08",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "15 119,8",
+      -0.2
+    ],
+    [
+      "DAX",
+      "25 845,4",
+      0.2
+    ],
+    [
+      "Swatch",
+      "216,40 Fr.",
+      2.3
+    ],
+    [
+      "Dürr",
+      "14,40 €",
+      -12.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9276",
+      0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8548",
+      0.3
+    ],
+    [
+      "Gold",
+      "3 781 $",
+      0.0
+    ],
+    [
+      "Brent",
+      "90,02 $",
+      0.6
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "Swatch": "Swotsch",
+    "Kepler Cheuvreux": "Kepler Schöwrö",
+    "Fed": "Fedd"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "flat",
+      "headline": "SMI gibt Gewinne *wieder ab*",
+      "source": "**SIX, cash.ch** · Stand Di, 11:04 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Der SMI gibt seine Gewinne vom Morgen wieder ab."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Stand Di, 11:04 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI bei *15 120* Punkten, DAX im Plus",
+      "source": "**SIX, Xetra** · Stand Di, 11:10 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert kurz nach elf Uhr 0,2 Prozent tiefer bei 15 120 Punkten.",
+          "tts": "Der S M I notiert kurz nach elf Uhr null Komma zwei Prozent tiefer, bei fünfzehntausendeinhundertzwanzig Punkten."
+        },
+        {
+          "cap": "Der DAX liegt 0,2 Prozent im Plus, Infineon gewinnt 1,6 Prozent.",
+          "tts": "Der DAX liegt null Komma zwei Prozent im Plus. Infineon gewinnt eins Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15144.25,
+          "to": 15119.79,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -24.46
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Leitindizes, Mittag",
+          "rows": [
+            [
+              "SMI",
+              -0.16
+            ],
+            [
+              "DAX",
+              0.18
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*Swatch* steigt, Galenica fällt",
+      "source": "**SIX, cash.ch** · Stand Di, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Swatch steigt 2,3 Prozent, Kepler Cheuvreux erhöht das Kursziel auf 250 Franken.",
+          "tts": "Swatch steigt zwei Komma drei Prozent. Kepler Cheuvreux erhöht das Kursziel auf zweihundertfünfzig Franken."
+        },
+        {
+          "cap": "Galenica verliert 2,0 Prozent und senkt die Umsatzprognose auf 4 bis 6 Prozent Wachstum.",
+          "tts": "Galenica verliert zwei Prozent und senkt die Umsatzprognose auf vier bis sechs Prozent Wachstum."
+        },
+        {
+          "cap": "Alcon fällt 1,8 Prozent, BNP Paribas stuft die Aktie herunter.",
+          "tts": "Alcon fällt eins Komma acht Prozent. B N P Paribas stuft die Aktie herunter."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 2.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Swatch** · Stand Di, 11:01 Uhr"
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schweizer Titel",
+          "rows": [
+            [
+              "Swatch",
+              2.27
+            ],
+            [
+              "Galenica",
+              -1.96
+            ],
+            [
+              "Alcon",
+              -1.78
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Dürr fällt auf *Tief seit 2012*",
+      "source": "**Xetra, dpa-AFX** · Stand Di, 11:00 Uhr",
+      "lines": [
+        {
+          "cap": "In Deutschland bricht Dürr um 12,4 Prozent ein, nach gesenkten Geschäftszielen.",
+          "tts": "In Deutschland bricht Dürr um zwölf Komma vier Prozent ein, nach gesenkten Geschäftszielen."
+        },
+        {
+          "cap": "Thyssenkrupp fiel zum Handelsstart 6,1 Prozent, der Ausblick enttäuscht.",
+          "tts": "Thyssenkrupp fiel zum Handelsstart sechs Komma eins Prozent. Der Ausblick enttäuscht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -12.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dürr** · Stand Di, 11:00 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Warten auf die *Fed*",
+      "source": "**finanzen.ch, AWP** · Stand Di, 8.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Am Mittwochabend wird eine Zinserhöhung der Fed um 0,25 Prozentpunkte erwartet.",
+          "tts": "Fazit: Am Mittwochabend wird eine Zinserhöhung der Fed um null Komma zwei fünf Prozentpunkte erwartet."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": true,
+          "color": "ink",
+          "label": "**Fed** · erwartete Erhöhung, Mi"
+        }
+      ]
+    }
+  ],
+  "title": "SMI gibt Gewinne ab, Swatch gefragt, Dürr bricht ein | Börse am Mittag 08.12.",
+  "description": "Der SMI gibt seine Morgengewinne wieder ab und notiert am Mittag leicht tiefer, der DAX hält sich im Plus. Swatch steigt nach einem höheren Kursziel, Galenica und Alcon geben nach, in Deutschland fällt Dürr auf den tiefsten Stand seit 2012. Heute beginnt die Sitzung der US-Notenbank Fed.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Swatch",
+    "Galenica",
+    "Dürr",
+    "Fed",
+    "Aktien Schweiz"
+  ]
+}
