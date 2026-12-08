@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-08",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    [
+      "Dow Jones",
+      "50 738,8",
+      0.6
+    ],
+    [
+      "S&P 500",
+      "7 257,1",
+      0.5
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 026,1",
+      0.8
+    ],
+    [
+      "Microsoft",
+      "476,88 $",
+      4.0
+    ],
+    [
+      "EUR/CHF",
+      "0,9299",
+      0.4
+    ],
+    [
+      "USD/CHF",
+      "0,8560",
+      0.4
+    ],
+    [
+      "Brent",
+      "90,75 $",
+      1.0
+    ],
+    [
+      "Bitcoin",
+      "47 487 $",
+      -0.4
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Microsoft": "Maikrosoft",
+    "SailPoint": "Seilpeunt",
+    "Fed": "Fedd",
+    "SNB": "S N B",
+    "KI": "K I",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "*Microsoft* zieht die Wall Street hoch",
+      "source": "**Nasdaq, NYSE** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Wall Street schliesst im Plus, Microsoft steigt 4,0 Prozent.",
+          "tts": "Guten Abend. Die Wall Street schliesst im Plus. Microsoft steigt vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Microsoft** · Schluss Di"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Nasdaq schliesst *0,8 %* höher",
+      "source": "**Nasdaq, NYSE, ICE** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq gewinnt 0,8 Prozent auf 24 026 Punkte.",
+          "tts": "Die Nasdaq gewinnt null Komma acht Prozent, auf vierundzwanzigtausendsechsundzwanzig Punkte."
+        },
+        {
+          "cap": "Der Dow Jones legt 0,6 Prozent zu, der S&P 500 0,5 Prozent.",
+          "tts": "Der Dow Jones legt null Komma sechs Prozent zu, der S und P fünfhundert null Komma fünf Prozent."
+        },
+        {
+          "cap": "Der Ölpreis Brent steigt 1,0 Prozent auf 90,75 Dollar je Fass.",
+          "tts": "Der Ölpreis Brent steigt ein Prozent, auf neunzig Dollar fünfundsiebzig je Fass."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 23826.04,
+          "to": 24026.11,
+          "dec": 1,
+          "pct": 0.8,
+          "abs": 200.07
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Leitindizes",
+          "rows": [
+            [
+              "Nasdaq",
+              0.84
+            ],
+            [
+              "Dow",
+              0.63
+            ],
+            [
+              "S&P 500",
+              0.48
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Software-Titel *gefragt*",
+      "source": "**Nasdaq, Yahoo Finance** · Schluss Di / nachbörslich",
+      "lines": [
+        {
+          "cap": "Microsoft schliesst bei 476,88 Dollar. Der Konzern schlägt dem Kongress Regeln für KI-Modelle vor.",
+          "tts": "Microsoft schliesst bei vierhundertsechsundsiebzig Dollar achtundachtzig. Der Konzern schlägt dem Kongress Regeln für K I Modelle vor."
+        },
+        {
+          "cap": "SailPoint steigt im Handel 11,1 Prozent.",
+          "tts": "SailPoint steigt im Handel elf Komma eins Prozent."
+        },
+        {
+          "cap": "Nach Quartalszahlen im Rahmen der Erwartungen fällt die Aktie nachbörslich 4,6 Prozent.",
+          "tts": "Nach Quartalszahlen im Rahmen der Erwartungen fällt die Aktie nachbörslich vier Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Microsoft",
+          "sub": "MSFT · Nasdaq",
+          "from": 458.57,
+          "to": 476.88,
+          "dec": 2,
+          "unit": "$",
+          "absUnit": "$",
+          "absDec": 2,
+          "pct": 4.0,
+          "abs": 18.31
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SailPoint",
+          "rows": [
+            [
+              "Handel",
+              11.12
+            ],
+            [
+              "Nachbörse",
+              -4.58
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Erholung vor dem *Fed*-Entscheid",
+      "source": "**Fool, cash.ch** · Fed Mi, SNB Do",
+      "lines": [
+        {
+          "cap": "Fazit: Am Mittwoch entscheidet die Fed, erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte. Am Donnerstag folgt die SNB.",
+          "tts": "Fazit: Am Mittwoch entscheidet die Fed. Erwartet wird eine Zinserhöhung um null Komma zwei fünf Prozentpunkte. Am Donnerstag folgt die S N B."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**S&P 500** · Schluss Di"
+        }
+      ]
+    }
+  ],
+  "title": "Microsoft +4 %: Wall Street erholt sich vor dem Fed-Entscheid | Börse in der Nacht 08.12.",
+  "description": "Die Wall Street schliesst höher, angeführt von Microsoft und Software-Titeln. Die Nasdaq gewinnt 0,8 Prozent. SailPoint fällt nach Quartalszahlen nachbörslich. Am Mittwoch entscheidet die US-Notenbank Fed, am Donnerstag die SNB.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nasdaq",
+    "Microsoft",
+    "Fed",
+    "SNB",
+    "Aktien"
+  ]
+}
