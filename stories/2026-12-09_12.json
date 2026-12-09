@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-09",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 186,5",
+      0.4
+    ],
+    [
+      "DAX",
+      "25 909,0",
+      0.6
+    ],
+    [
+      "Interroll",
+      "",
+      6.8
+    ],
+    [
+      "Nasdaq-100 Fut.",
+      "",
+      -0.9
+    ],
+    [
+      "EUR/CHF",
+      "0,9291",
+      -0.1
+    ],
+    [
+      "Gold",
+      "3 788,25 $",
+      0.8
+    ],
+    [
+      "Brent",
+      "90,93 $",
+      0.2
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Fed": "Fedd",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Barclays": "Bärkliss",
+    "Broadcom": "Brodkomm",
+    "Chiesa": "Kiesa",
+    "Aeschi": "Äschi",
+    "Parmelin": "Parmelän",
+    "Interroll": "Interroll",
+    "Swisscom": "Swisskomm"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Interroll springt um *6,8 %*",
+      "source": "**SIX** · Stand Mi, 10:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Zürich legt zu, Interroll springt um 6,8 Prozent.",
+          "tts": "Guten Mittag. Zürich legt zu, Interroll springt um sechs Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 6.8,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Interroll** · Stand Mi, 10:00 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI steigt um *0,4 %*",
+      "source": "**SIX** · Stand Mi, 10:52 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steigt um 0,4 Prozent auf 15 186 Punkte.",
+          "tts": "Der S M I steigt um null Komma vier Prozent, auf fünfzehntausendeinhundertsechsundachtzig Punkte."
+        },
+        {
+          "cap": "Bei Interroll meldet Thomas Schmidheiny über 3 Prozent der Aktien.",
+          "tts": "Bei Interroll meldet Thomas Schmidheiny über drei Prozent der Aktien."
+        },
+        {
+          "cap": "Sika gewinnt 1 Prozent nach einer Ersteinstufung durch Barclays. Swisscom verliert 1,2 Prozent.",
+          "tts": "Sika gewinnt ein Prozent nach einer Ersteinstufung durch Barclays. Swisscom verliert eins Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15129.49,
+          "to": 15186.49,
+          "dec": 1,
+          "pct": 0.4,
+          "abs": 57.0
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "SMI-Titel, Mittwoch",
+          "rows": [
+            [
+              "Sika",
+              1.0
+            ],
+            [
+              "Geberit",
+              -0.6
+            ],
+            [
+              "Swisscom",
+              -1.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Marco Chiesa wird *Bundesrat*",
+      "source": "**Bundesversammlung** · Mi, 3. Wahlgang",
+      "lines": [
+        {
+          "cap": "Das Parlament wählt den Tessiner SVP-Ständerat Marco Chiesa zum Nachfolger von Guy Parmelin.",
+          "tts": "Das Parlament wählt den Tessiner S V P Ständerat Marco Chiesa zum Nachfolger von Guy Parmelin."
+        },
+        {
+          "cap": "Er erhält im dritten Wahlgang 132 Stimmen, Thomas Aeschi 78.",
+          "tts": "Er erhält im dritten Wahlgang hundertzweiunddreissig Stimmen, Thomas Aeschi achtundsiebzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 132,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Stimmen** · absolutes Mehr 123"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "DAX fester, US-Futures *tiefer*",
+      "source": "**Xetra, CME** · Stand Mi, 10:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX steigt um 0,6 Prozent auf 25 909 Punkte.",
+          "tts": "Der Dax steigt um null Komma sechs Prozent, auf fünfundzwanzigtausendneunhundertneun Punkte."
+        },
+        {
+          "cap": "Die US-Futures zeigen nach unten, der Nasdaq-100-Future verliert 0,9 Prozent.",
+          "tts": "Die U S Futures zeigen nach unten, der Nasdäk hundert Future verliert null Komma neun Prozent."
+        },
+        {
+          "cap": "Um 20 Uhr entscheidet die Fed über den Leitzins.",
+          "tts": "Um zwanzig Uhr entscheidet die Fed über den Leitzins."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Mittwochvormittag",
+          "rows": [
+            [
+              "DAX",
+              0.58
+            ],
+            [
+              "S&P-Future",
+              -0.5
+            ],
+            [
+              "Nasdaq-Future",
+              -0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Zürich im Plus vor der *Fed*",
+      "source": "**SIX** · Stand Mi, 10:52 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Der SMI liegt 0,4 Prozent im Plus, der Blick geht zur Fed.",
+          "tts": "Fazit: Der S M I liegt null Komma vier Prozent im Plus. Der Blick geht zur Fed."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Stand Mi, 10:52 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Interroll springt, Chiesa neuer Bundesrat | Börse am Mittag 09.12.",
+  "description": "Der SMI steigt am Mittwochvormittag um 0,4 Prozent, Interroll springt nach dem Einstieg von Thomas Schmidheiny um 6,8 Prozent. In Bern wählt das Parlament Marco Chiesa zum Nachfolger von Bundesrat Guy Parmelin. Am Abend entscheidet die US-Notenbank Fed über den Leitzins.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "Interroll",
+    "Bundesrat",
+    "Marco Chiesa",
+    "DAX",
+    "Fed"
+  ]
+}
