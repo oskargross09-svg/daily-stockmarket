@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-09",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    ["Dow Jones", "50 738,8", 0.6],
+    ["Nasdaq Comp.", "24 026,1", 0.8],
+    ["SMI", "15 129,5", -0.1],
+    ["DAX", "25 759,0", -0.2],
+    ["EUR/CHF", "0,9298", 0.3],
+    ["USD/CHF", "0,8556", 0.4],
+    ["Gold", "3 754 $", 0.0],
+    ["Brent", "90,80 $", 0.1]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "Enwidia",
+    "Fed": "Fedd",
+    "Kospi": "Kospi",
+    "SMI": "S M I",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Chipwerte ziehen Asien *tiefer*",
+      "source": "**Reuters** · Stand Mi, 03:30 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Chipwerte ziehen die Börsen in Asien nach unten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -7, "dec": 0, "unit": "%", "sign": true, "color": "down", "label": "**Tokyo Electron** · Stand Mi"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Tokio: Nikkei gibt *rund 1 %* nach",
+      "source": "**Reuters** · Stand Mi, 03:30 Uhr",
+      "lines": [
+        {"cap": "In Tokio gibt der Nikkei rund 1 Prozent nach, in Seoul der Kospi ebenso.",
+         "tts": "In Tokio gibt der Nikkei rund ein Prozent nach, in Seoul der Kospi ebenso."},
+        {"cap": "Tokyo Electron fällt um mehr als 7 Prozent.",
+         "tts": "Tokyo Electron fällt um mehr als sieben Prozent."},
+        {"cap": "Belastend wirkt die Unsicherheit um Nvidia. Der verspätete Quartalsbericht wird heute erwartet."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien, Mittwoch", "rows": [["Nikkei", -1.0], ["Kospi", -1.0]]},
+        {"kind": "kennzahl", "at": 1, "value": -7, "dec": 0, "unit": "%", "sign": true, "color": "down", "label": "**Tokyo Electron** · Stand Mi"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street schliesst *höher*",
+      "source": "**NYSE, Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Dow Jones schliesst 0,6 Prozent höher bei 50 739 Punkten.",
+         "tts": "Der Dow Jones schliesst null Komma sechs Prozent höher, bei fünfzigtausendsiebenhundertneununddreissig Punkten."},
+        {"cap": "Die Nasdaq gewinnt 0,8 Prozent, der S&P 500 0,5 Prozent.",
+         "tts": "Die Nasdaq gewinnt null Komma acht Prozent, der S und P fünfhundert null Komma fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial Average", "from": 50420.6, "to": 50738.8, "dec": 1, "pct": 0.6, "abs": 318.2},
+        {"kind": "bars", "at": 1, "title": "Leitindizes", "rows": [["Nasdaq", 0.84], ["Dow", 0.63], ["S&P 500", 0.48]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Heute Abend entscheidet die *Fed*",
+      "source": "**finanzen.ch, CME FedWatch** · Stand Mi, 05:00 Uhr",
+      "lines": [
+        {"cap": "Um 20 Uhr Schweizer Zeit gibt die US-Notenbank Fed ihren Zinsentscheid bekannt.",
+         "tts": "Um zwanzig Uhr Schweizer Zeit gibt die US-Notenbank Fed ihren Zinsentscheid bekannt."},
+        {"cap": "Erwartet wird eine Erhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent.",
+         "tts": "Erwartet wird eine Erhöhung um null Komma zwei fünf Prozentpunkte, auf vier bis vier Komma zwei fünf Prozent."},
+        {"cap": "Am Donnerstag entscheidet die Schweizerische Nationalbank."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.25, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**Fed** · erwartete Obergrenze"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Zürich wartet auf die *Notenbanken*",
+      "source": "**SIX** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {"cap": "Fazit: Der SMI schliesst am Dienstag 0,1 Prozent tiefer, Anleger warten auf Fed und SNB.",
+         "tts": "Fazit: Der S M I schliesst am Dienstag null Komma eins Prozent tiefer. Anleger warten auf Fed und S N B."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.1, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**SMI** · Schluss Di"}
+      ]
+    }
+  ],
+  "title": "Chipwerte belasten Asien, heute entscheidet die Fed | Börse am Morgen 09.12.",
+  "description": "In Tokio fallen Chipwerte, Tokyo Electron verliert mehr als 7 Prozent, der Nikkei rund 1 Prozent. Die Wall Street hat am Dienstag höher geschlossen. Heute Abend entscheidet die US-Notenbank Fed über den Leitzins, am Donnerstag die SNB.",
+  "tags": ["Börse", "Nikkei", "Tokyo Electron", "Wall Street", "Fed", "SMI", "Aktien"]
+}
