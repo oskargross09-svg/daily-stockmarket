@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-09",
+  "edition": "24",
+  "mood": "flat",
+  "ticker": [
+    [
+      "Dow Jones",
+      "50 735,2",
+      -0.0
+    ],
+    [
+      "S&P 500",
+      "7 258,1",
+      0.0
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 063,4",
+      0.2
+    ],
+    [
+      "Nvidia",
+      "",
+      2.3
+    ],
+    [
+      "EUR/CHF",
+      "0,9294",
+      0.0
+    ],
+    [
+      "USD/CHF",
+      "0,8533",
+      -0.3
+    ],
+    [
+      "Gold",
+      "3 864,90 $",
+      1.8
+    ],
+    [
+      "Bitcoin",
+      "50 280 $",
+      6.1
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Fed": "Fedd",
+    "Warsh": "Worsch",
+    "Broadcom": "Brodkomm",
+    "Nvidia": "Enwidia",
+    "SNB": "S N B",
+    "KI": "K I",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Fed erhöht Leitzins auf *4,25 %*",
+      "source": "**Federal Reserve** · Entscheid Mi, 20:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die US-Notenbank Fed erhöht den Leitzins um 0,25 Prozentpunkte.",
+          "tts": "Guten Abend. Die U S Notenbank Fed erhöht den Leitzins um null Komma zwei fünf Prozentpunkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed** · neue Obergrenze Leitzins"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Fed signalisiert *weitere Erhöhungen*",
+      "source": "**Federal Reserve** · Projektionen Mi, 20:00 Uhr",
+      "lines": [
+        {
+          "cap": "Das neue Zinsband liegt bei 4,00 bis 4,25 Prozent. Der Entscheid fällt einstimmig.",
+          "tts": "Das neue Zinsband liegt bei vier bis vier Komma zwei fünf Prozent. Der Entscheid fällt einstimmig."
+        },
+        {
+          "cap": "Neun von 18 Notenbankern erwarten 2027 zwei weitere Erhöhungen, acht sogar drei.",
+          "tts": "Neun von achtzehn Notenbankern erwarten zwanzig siebenundzwanzig zwei weitere Erhöhungen, acht sogar drei."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 4.0,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed** · neue Untergrenze Leitzins"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 0.5,
+          "dec": 2,
+          "unit": "",
+          "sign": true,
+          "color": "ink",
+          "label": "**Fed** · Projektion 2027, in Prozentpunkten"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street schliesst *fast unverändert*",
+      "source": "**NYSE, Nasdaq** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street schliesst fast unverändert, der Dow Jones bei 50 735 Punkten.",
+          "tts": "Die Wall Street schliesst fast unverändert, der Dow Jones bei fünfzigtausendsiebenhundertfünfunddreissig Punkten."
+        },
+        {
+          "cap": "Die Nasdaq gewinnt 0,2 Prozent, Nvidia steigt 2,3 Prozent.",
+          "tts": "Die Nasdaq gewinnt null Komma zwei Prozent, Nvidia steigt zwei Komma drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Tech-Werte, Schluss Mi",
+          "rows": [
+            [
+              "Nvidia",
+              2.3
+            ],
+            [
+              "Nasdaq 100",
+              0.6
+            ],
+            [
+              "Nasdaq",
+              0.16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Broadcom: Umsatz fast *verdoppelt*",
+      "source": "**Broadcom, AP** · Zahlen Mi, nachbörslich",
+      "lines": [
+        {
+          "cap": "Broadcom meldet nachbörslich 35,4 Milliarden Dollar Quartalsumsatz, 97 Prozent mehr.",
+          "tts": "Broadcom meldet nachbörslich fünfunddreissig Komma vier Milliarden Dollar Quartalsumsatz, siebenundneunzig Prozent mehr."
+        },
+        {
+          "cap": "Der Umsatz mit KI-Chips steigt auf 22,3 Milliarden Dollar.",
+          "tts": "Der Umsatz mit K I Chips steigt auf zweiundzwanzig Komma drei Milliarden Dollar."
+        },
+        {
+          "cap": "Für das nächste Quartal erwartet der Konzern 38,7 Milliarden Dollar.",
+          "tts": "Für das nächste Quartal erwartet der Konzern achtunddreissig Komma sieben Milliarden Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 97,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Broadcom** · Umsatz Q4 zum Vorjahr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Am Donnerstag folgt die *SNB*",
+      "source": "**Federal Reserve, SNB** · Fed Mi, SNB Do",
+      "lines": [
+        {
+          "cap": "Fazit: Die Fed bleibt auf Erhöhungskurs. Am Donnerstag entscheidet die SNB.",
+          "tts": "Fazit: Die Fed bleibt auf Erhöhungskurs. Am Donnerstag entscheidet die S N B."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 2,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed** · weitere Erhöhungen 2027 (Median)"
+        }
+      ]
+    }
+  ],
+  "title": "Fed erhöht Zins auf 4,25 %, Broadcom wächst stark | Börse in der Nacht 09.12.",
+  "description": "Die US-Notenbank Fed erhöht den Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent und stellt für 2027 weitere Erhöhungen in Aussicht. Die Wall Street schliesst fast unverändert. Broadcom meldet nachbörslich 97 Prozent mehr Umsatz, am Donnerstag entscheidet die SNB.",
+  "tags": [
+    "Börse",
+    "Fed",
+    "Zinsen",
+    "Wall Street",
+    "Dow Jones",
+    "Broadcom",
+    "Nvidia",
+    "SNB"
+  ]
+}
