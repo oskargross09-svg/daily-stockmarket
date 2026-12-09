@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-09",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 165,1",
+      0.2
+    ],
+    [
+      "DAX",
+      "",
+      0.5
+    ],
+    [
+      "Dow",
+      "50 704,1",
+      -0.1
+    ],
+    [
+      "Nasdaq",
+      "24 066,7",
+      0.2
+    ],
+    [
+      "Tui",
+      "",
+      10.0
+    ],
+    [
+      "Ströer",
+      "",
+      7.5
+    ],
+    [
+      "Gold",
+      "",
+      0.6
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Fed": "Fedd",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Dow Jones": "Dau Dschouns",
+    "Amrize": "Ämreis",
+    "Galderma": "Galderma",
+    "ElringKlinger": "Elring Klinger",
+    "Broadcom": "Brodkomm",
+    "Tui": "Tui"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Zürich hält Plus vor der *Fed*",
+      "source": "**SIX** · Stand Mi, 17:19 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Börse Zürich hält vor dem US-Zinsentscheid ein leichtes Plus.",
+          "tts": "Guten Abend. Die Börse Zürich hält vor dem U S Zinsentscheid ein leichtes Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Stand Mi, 17:19 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "UBS und Amrize *gewinnen*",
+      "source": "**SIX** · Stand Mi, 17:19 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI liegt am späten Nachmittag 0,2 Prozent höher bei 15 165 Punkten.",
+          "tts": "Der S M I liegt am späten Nachmittag null Komma zwei Prozent höher, bei fünfzehntausendeinhundertfünfundsechzig Punkten."
+        },
+        {
+          "cap": "UBS und Amrize gewinnen je 1,6 Prozent.",
+          "tts": "UBS und Amrize gewinnen je eins Komma sechs Prozent."
+        },
+        {
+          "cap": "Galderma verliert 1,2 Prozent.",
+          "tts": "Galderma verliert eins Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15129.49,
+          "to": 15165.05,
+          "dec": 1,
+          "pct": 0.2,
+          "abs": 35.56
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel, Mittwoch",
+          "rows": [
+            [
+              "UBS",
+              1.59
+            ],
+            [
+              "Amrize",
+              1.59
+            ],
+            [
+              "Galderma",
+              -1.21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Tui steigt um *10 %*",
+      "source": "**Xetra** · Stand Mi, 14:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Frankfurt steigt Tui um gut 10 Prozent, dank eines hohen Dividendenvorschlags.",
+          "tts": "In Frankfurt steigt Tui um gut zehn Prozent, dank eines hohen Dividendenvorschlags."
+        },
+        {
+          "cap": "Ströer gewinnt 7,5 Prozent nach einem Übernahmeangebot zweier Finanzinvestoren.",
+          "tts": "Ströer gewinnt sieben Komma fünf Prozent, nach einem Übernahmeangebot zweier Finanzinvestoren."
+        },
+        {
+          "cap": "ElringKlinger verliert fast 16 Prozent, der Konzernchef geht per sofort.",
+          "tts": "ElringKlinger verliert fast sechzehn Prozent. Der Konzernchef geht per sofort."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 10,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Tui** · Stand Mi, 14:30 Uhr"
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Frankfurt, Mittwoch",
+          "rows": [
+            [
+              "Tui",
+              10.0
+            ],
+            [
+              "Ströer",
+              7.5
+            ],
+            [
+              "Elring.",
+              -16.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street startet *ohne Richtung*",
+      "source": "**NYSE, Nasdaq** · Eröffnung Mi, 15:40 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street startet ohne Richtung: Dow Jones minus 0,1, Nasdaq plus 0,2 Prozent.",
+          "tts": "Die Wall Street startet ohne Richtung. Dow Jones minus null Komma eins, Nasdaq plus null Komma zwei Prozent."
+        },
+        {
+          "cap": "Um 20 Uhr entscheidet die Fed. Erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte.",
+          "tts": "Um zwanzig Uhr entscheidet die Fed. Erwartet wird eine Zinserhöhung um null Komma zwei fünf Prozentpunkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street, Eröffnung",
+          "rows": [
+            [
+              "Dow",
+              -0.07
+            ],
+            [
+              "S&P 500",
+              0.02
+            ],
+            [
+              "Nasdaq",
+              0.17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Alle Augen auf die *Fed*",
+      "source": "**Fed** · Zinsentscheid Mi, 20:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die Märkte warten auf die Fed.",
+          "tts": "Fazit: Die Märkte warten auf die Fed."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed** · erwartete Erhöhung"
+        }
+      ]
+    }
+  ],
+  "title": "Zürich im Plus, Tui springt vor Fed-Entscheid | Börse am Abend 09.12.",
+  "description": "Der SMI hält am Mittwoch vor dem US-Zinsentscheid ein Plus von 0,2 Prozent, UBS und Amrize gewinnen. In Frankfurt steigt Tui nach einem hohen Dividendenvorschlag um gut 10 Prozent. Die Wall Street startet ohne Richtung, um 20 Uhr wird eine Zinserhöhung der Fed um 0,25 Prozentpunkte erwartet.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "UBS",
+    "Tui",
+    "DAX",
+    "Wall Street",
+    "Fed",
+    "Zinsen"
+  ]
+}
