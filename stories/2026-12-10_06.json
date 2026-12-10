@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-10",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    [
+      "Dow Jones",
+      "50 735,2",
+      -0.0
+    ],
+    [
+      "S&P 500",
+      "7 258,1",
+      0.0
+    ],
+    [
+      "Nasdaq Comp.",
+      "24 063,4",
+      0.2
+    ],
+    [
+      "Nikkei",
+      "",
+      1.8
+    ],
+    [
+      "SMI",
+      "15 129,2",
+      0.0
+    ],
+    [
+      "Brent",
+      "89,83 $",
+      0.1
+    ],
+    [
+      "Bitcoin",
+      "50 047 $",
+      0.1
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "Enwidia",
+    "Fed": "Fedd",
+    "Kospi": "Kospi",
+    "Micron": "Maikronn",
+    "Adobe": "Ädobi",
+    "SNB": "S N B",
+    "SMI": "S M I",
+    "MSCI": "M S C I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Asien erholt sich nach *Fed-Entscheid*",
+      "source": "**Reuters** · Stand Do, 02:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Nach dem Zinsentscheid der Fed legen die Börsen in Asien zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.8,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nikkei 225** · Stand Do"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte treiben *Tokio und Taipeh*",
+      "source": "**Reuters** · Stand Do, 02:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Tokio steigt der Nikkei um 1,8 Prozent, in Taiwan der Leitindex um 2,4 Prozent.",
+          "tts": "In Tokio steigt der Nikkei um eins Komma acht Prozent, in Taiwan der Leitindex um zwei Komma vier Prozent."
+        },
+        {
+          "cap": "Der Kospi in Seoul gewinnt zeitweise bis zu 3,5 Prozent.",
+          "tts": "Der Kospi in Seoul gewinnt zeitweise bis zu drei Komma fünf Prozent."
+        },
+        {
+          "cap": "Nvidia steigt nachbörslich um 2,7 Prozent, nach dem verspäteten Quartalsbericht.",
+          "tts": "Nvidia steigt nachbörslich um zwei Komma sieben Prozent, nach dem verspäteten Quartalsbericht."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Asien, Donnerstag früh",
+          "rows": [
+            [
+              "Taiwan",
+              2.4
+            ],
+            [
+              "Nikkei",
+              1.8
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": 2.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nvidia** · nachbörslich Mi"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street *fast unverändert*",
+      "source": "**NYSE, Nasdaq** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street schliesst nach der Zinserhöhung fast unverändert.",
+          "tts": "Die Wall Street schliesst nach der Zinserhöhung fast unverändert."
+        },
+        {
+          "cap": "Micron steigt um 11,1 Prozent, Adobe verliert 11,9 Prozent.",
+          "tts": "Micron steigt um elf Komma eins Prozent, Adobe verliert elf Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "S&P 500, Schluss Mi",
+          "rows": [
+            [
+              "Micron",
+              11.13
+            ],
+            [
+              "S&P 500",
+              0.01
+            ],
+            [
+              "Adobe",
+              -11.94
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "SNB entscheidet um *9.30 Uhr*",
+      "source": "**SNB, AWP** · Stand Mi, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Heute um 9.30 Uhr gibt die SNB ihren Zinsentscheid bekannt. Der Leitzins liegt bei null Prozent.",
+          "tts": "Heute um neun Uhr dreissig gibt die SNB ihren Zinsentscheid bekannt. Der Leitzins liegt bei null Prozent."
+        },
+        {
+          "cap": "Die Teuerung in der Schweiz sinkt im November auf 1,4 Prozent.",
+          "tts": "Die Teuerung in der Schweiz sinkt im November auf eins Komma vier Prozent."
+        },
+        {
+          "cap": "Eine Mehrheit der Beobachter erwartet keine Änderung. Der SMI schloss gestern unverändert."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.0,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**SNB** · Leitzins vor dem Entscheid"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Teuerung Schweiz** · November"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Asien steigt, die *SNB* folgt",
+      "source": "**Reuters, SNB** · Stand Do, 02:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Asien steigt nach der Fed, am Vormittag richtet sich der Blick auf die SNB.",
+          "tts": "Fazit: Asien steigt nach der Fed, am Vormittag richtet sich der Blick auf die SNB."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**MSCI Asien ex Japan** · Stand Do"
+        }
+      ]
+    }
+  ],
+  "title": "Asien steigt nach Fed-Zinserhöhung, SNB entscheidet heute | Börse am Morgen 10.12.",
+  "description": "Nach der Zinserhöhung der US-Notenbank legen die Börsen in Asien zu, angeführt von Chipwerten in Tokio, Taiwan und Seoul. Die Wall Street schloss fast unverändert. Heute um 9.30 Uhr gibt die Schweizerische Nationalbank ihren Zinsentscheid bekannt.",
+  "tags": [
+    "Börse",
+    "SNB",
+    "Nikkei",
+    "Wall Street",
+    "Fed",
+    "Nvidia",
+    "SMI",
+    "Zinsen"
+  ]
+}
