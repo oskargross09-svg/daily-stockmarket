@@ -1,0 +1,7 @@
+job: videos/2026-12-10_12.json
+run: 20261210T102401
+Fertig: https://youtu.be/d4_ydQzh0Hw
+Status: private
+VIDEO_ID=d4_ydQzh0Hw
+Veröffentlichung geplant: 2026-12-10T11:00:00Z
+rc=0
