@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-10",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow",
+      "49 148,6",
+      -3.1
+    ],
+    [
+      "S&P 500",
+      "7 046,6",
+      -2.9
+    ],
+    [
+      "Nasdaq",
+      "23 334,3",
+      -3.0
+    ],
+    [
+      "Russell 2000",
+      "2 653,0",
+      -3.0
+    ],
+    [
+      "Nvidia",
+      "",
+      -5.5
+    ],
+    [
+      "Brent",
+      "90,18 $",
+      0.5
+    ],
+    [
+      "Gold",
+      "3 703 $",
+      -3.4
+    ],
+    [
+      "Bitcoin",
+      "47 357,06 $",
+      -5.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "US": "U S",
+    "Fed": "Fedd",
+    "Nvidia": "Enn-Vidia",
+    "Broadcom": "Brodkomm",
+    "Ciena": "Siena",
+    "Costco": "Kostko"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Dow Jones fällt um *1 587* Punkte",
+      "source": "**NYSE** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der Dow Jones schliesst 3,1 Prozent tiefer und fällt wieder unter 50 000 Punkte.",
+          "tts": "Guten Abend. Der Dow Jones schliesst drei Komma eins Prozent tiefer und fällt wieder unter fünfzigtausend Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -3.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dow Jones** · Schluss Do, 49 148,6"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Breiter Ausverkauf an der *Wall Street*",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der S&P 500 verliert 2,9 Prozent auf 7 046,6 Punkte.",
+          "tts": "Der S&P 500 verliert zwei Komma neun Prozent, auf siebentausendsechsundvierzig Komma sechs Punkte."
+        },
+        {
+          "cap": "Die Nasdaq fällt 3,0 Prozent, fast 95 Prozent der Titel im S&P 500 geben nach.",
+          "tts": "Die Nasdaq fällt drei Prozent, fast fünfundneunzig Prozent der Titel im S&P 500 geben nach."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "S&P 500",
+          "sub": "Standard & Poor's 500",
+          "from": 7258.07,
+          "to": 7046.57,
+          "dec": 1,
+          "pct": -2.9,
+          "abs": -211.5
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss Wall Street",
+          "rows": [
+            [
+              "Dow",
+              -3.13
+            ],
+            [
+              "Nasdaq",
+              -3.03
+            ],
+            [
+              "S&P 500",
+              -2.91
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "*Inflation* und Zinsen belasten Techwerte",
+      "source": "**AP, Nasdaq** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die US-Inflation bleibt bei 3,7 Prozent, die Fed rechnet mit zwei weiteren Zinserhöhungen.",
+          "tts": "Die US-Inflation bleibt bei drei Komma sieben Prozent, die Fed rechnet mit zwei weiteren Zinserhöhungen."
+        },
+        {
+          "cap": "Nvidia verliert 5,5 Prozent, Ciena sogar 11,6 Prozent.",
+          "tts": "Nvidia verliert fünf Komma fünf Prozent, Ciena sogar elf Komma sechs Prozent."
+        },
+        {
+          "cap": "Broadcom steigt nach Zahlen über den Erwartungen um 2 Prozent.",
+          "tts": "Broadcom steigt nach Zahlen über den Erwartungen um zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Einzeltitel, Schluss",
+          "rows": [
+            [
+              "Broadcom",
+              2.0
+            ],
+            [
+              "Nvidia",
+              -5.5
+            ],
+            [
+              "Ciena",
+              -11.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*Costco* übertrifft die Erwartungen",
+      "source": "**Costco, Reuters** · nachbörslich Do",
+      "lines": [
+        {
+          "cap": "Costco verdient nachbörslich 5,66 Dollar je Aktie, erwartet waren 4,95 Dollar.",
+          "tts": "Costco verdient nachbörslich fünf Dollar sechsundsechzig je Aktie, erwartet waren vier Dollar fünfundneunzig."
+        },
+        {
+          "cap": "Der Umsatz beträgt 75,77 Milliarden Dollar.",
+          "tts": "Der Umsatz beträgt fünfundsiebzig Komma sieben sieben Milliarden Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 5.66,
+          "dec": 2,
+          "unit": "$",
+          "sign": false,
+          "color": "up",
+          "label": "**Costco** · Gewinn je Aktie, Quartal"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: S&P 500 fast *10 Prozent* unter Rekord",
+      "source": "**AP** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Der S&P 500 liegt nun 9,9 Prozent unter seinem Rekordhoch.",
+          "tts": "Fazit: Der S&P 500 liegt nun neun Komma neun Prozent unter seinem Rekordhoch."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -9.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**S&P 500** · Abstand zum Rekord"
+        }
+      ]
+    }
+  ],
+  "title": "Dow Jones fällt 1 587 Punkte, Nvidia verliert 5,5 % | Börse in der Nacht 10.12.",
+  "description": "Die Wall Street schliesst nach den US-Inflationsdaten und der Zinserhöhung der Fed rund 3 Prozent tiefer, der Dow Jones fällt wieder unter 50 000 Punkte. Nvidia verliert 5,5 Prozent, Broadcom steigt nach Zahlen. Nachbörslich übertrifft Costco die Gewinnerwartungen.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Dow Jones",
+    "S&P 500",
+    "Nasdaq",
+    "Nvidia",
+    "Costco",
+    "Fed"
+  ]
+}
