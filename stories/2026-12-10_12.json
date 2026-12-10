@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-10",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 018,8",
+      -0.7
+    ],
+    [
+      "DAX",
+      "25 849,3",
+      -0.5
+    ],
+    [
+      "Roche",
+      "397,60 CHF",
+      -2.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9325",
+      0.3
+    ],
+    [
+      "USD/CHF",
+      "0,8576",
+      0.5
+    ],
+    [
+      "Gold",
+      "3 768,20 $",
+      -1.7
+    ],
+    [
+      "Brent",
+      "90,45 $",
+      0.4
+    ]
+  ],
+  "say": {
+    "SNB": "S N B",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "SAP": "S A P",
+    "HSBC": "H S B C",
+    "Exane BNP Paribas": "Exane B N P Paribá",
+    "Adobe": "Ädobi",
+    "Underperform": "Anderperform",
+    "Buy": "Bai",
+    "US": "U S"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "flat",
+      "headline": "SNB lässt Leitzins bei *null Prozent*",
+      "source": "**SNB, AWP** · Entscheid Do, 9:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Die Schweizerische Nationalbank lässt den Leitzins bei null Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.0,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**SNB** · Leitzins nach dem Entscheid"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Franken wird nach dem *SNB-Entscheid* schwächer",
+      "source": "**cash.ch, SNB** · Stand Do, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Die SNB ändert den Leitzins zum sechsten Mal in Folge nicht."
+        },
+        {
+          "cap": "Der Franken schwächt sich ab. Ein Euro kostet 0,9325 Franken.",
+          "tts": "Der Franken schwächt sich ab. Ein Euro kostet null Komma neun drei zwei fünf Franken."
+        },
+        {
+          "cap": "Auch der Dollar steigt auf 0,8576 Franken.",
+          "tts": "Auch der Dollar steigt auf null Komma acht fünf sieben sechs Franken."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "EUR/CHF",
+          "sub": "Euro in Franken",
+          "from": 0.9299,
+          "to": 0.9325,
+          "dec": 4,
+          "pct": 0.3,
+          "abs": 0.0026,
+          "absDec": 4,
+          "countLine": 1
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI im Minus, *Roche* belastet",
+      "source": "**SIX** · Stand Do, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI verliert am Mittag 0,7 Prozent auf 15 018,8 Punkte.",
+          "tts": "Der SMI verliert am Mittag null Komma sieben Prozent, auf fünfzehntausendachtzehn Komma acht Punkte."
+        },
+        {
+          "cap": "Roche fällt um 2,2 Prozent. Exane BNP Paribas stuft die Aktie auf Underperform.",
+          "tts": "Roche fällt um zwei Komma zwei Prozent. Exane BNP Paribas stuft die Aktie auf Underperform."
+        },
+        {
+          "cap": "Novartis steigt nach einer Hochstufung durch HSBC."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15129.19,
+          "to": 15018.8,
+          "dec": 1,
+          "pct": -0.7,
+          "abs": -110.39
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel, Vormittag",
+          "rows": [
+            [
+              "Novartis",
+              0.28
+            ],
+            [
+              "Roche",
+              -2.17
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "DAX tiefer, *SAP* unter Druck",
+      "source": "**Xetra, dpa-AFX** · Stand Do, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX gibt 0,5 Prozent nach.",
+          "tts": "Der DAX gibt null Komma fünf Prozent nach."
+        },
+        {
+          "cap": "SAP fällt um 2,6 Prozent, nach den Zahlen von Adobe.",
+          "tts": "SAP fällt um zwei Komma sechs Prozent, nach den Zahlen von Adobe."
+        },
+        {
+          "cap": "Die US-Futures deuten tiefer, am Nachmittag folgt die US-Inflation."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Leitindizes, Mittag",
+          "rows": [
+            [
+              "SMI",
+              -0.73
+            ],
+            [
+              "DAX",
+              -0.49
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -2.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SAP** · Stand Do, 10:25 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: SNB hält still, *Franken* schwächer",
+      "source": "**SIX, SNB** · Stand Do, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die SNB hält still, der Franken wird schwächer und der SMI notiert tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Stand Do, 11:15 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "SNB lässt Leitzins bei null, Franken schwächer | Börse am Mittag 10.12.",
+  "description": "Die Schweizerische Nationalbank belässt den Leitzins zum sechsten Mal in Folge bei null Prozent, der Franken schwächt sich danach ab. Der SMI notiert am Mittag tiefer, belastet von Roche nach einer Herabstufung. Am Nachmittag folgen die US-Inflationsdaten für November.",
+  "tags": [
+    "Börse",
+    "SNB",
+    "Leitzins",
+    "Franken",
+    "SMI",
+    "Roche",
+    "DAX",
+    "Novartis"
+  ]
+}
