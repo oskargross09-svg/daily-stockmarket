@@ -1,0 +1,7 @@
+job: videos/2026-12-11_18.json
+run: 20261211T163922
+Fertig: https://youtu.be/csdSox3mxYg
+Status: private
+VIDEO_ID=csdSox3mxYg
+Veröffentlichung geplant: 2026-12-11T17:00:00Z
+rc=0
