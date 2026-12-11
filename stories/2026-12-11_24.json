@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-11",
+  "edition": "24",
+  "mood": "flat",
+  "ticker": [
+    [
+      "Dow",
+      "48 993,9",
+      -0.3
+    ],
+    [
+      "S&P 500",
+      "7 066,2",
+      0.3
+    ],
+    [
+      "Nasdaq",
+      "23 588,0",
+      1.1
+    ],
+    [
+      "Broadcom",
+      "350,80 $",
+      8.7
+    ],
+    [
+      "WTI",
+      "77,01 $",
+      -6.0
+    ],
+    [
+      "Gold",
+      "3 742,90 $",
+      -0.1
+    ],
+    [
+      "Bitcoin",
+      "46 556,04 $",
+      -1.6
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Wall Street": "Wohl Striet",
+    "Broadcom": "Brodkomm",
+    "Micron": "Maikronn",
+    "United Airlines": "Junaitid Ärlains",
+    "WTI": "W T I",
+    "US": "U S",
+    "Fed": "Fedd",
+    "Shutdown": "Schattdaun"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nasdaq erholt sich um *1,1 Prozent*",
+      "source": "**Nasdaq** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Nach dem Ausverkauf vom Donnerstag schliesst die Nasdaq 1,1 Prozent höher.",
+          "tts": "Guten Abend. Nach dem Ausverkauf vom Donnerstag schliesst die Nasdaq eins Komma eins Prozent höher."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq** · Schluss Fr, 23 588,0"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street schliesst *uneinheitlich*",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der S&P 500 steigt um 0,3 Prozent auf 7 066 Punkte, der Dow Jones verliert 0,3 Prozent.",
+          "tts": "Der S&P 500 steigt um null Komma drei Prozent auf siebentausendsechsundsechzig Punkte, der Dow Jones verliert null Komma drei Prozent."
+        },
+        {
+          "cap": "Auf Wochensicht verliert der Dow 3,5 Prozent.",
+          "tts": "Auf Wochensicht verliert der Dow drei Komma fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "S&P 500",
+          "sub": "Standard & Poor's 500",
+          "from": 7046.57,
+          "to": 7066.17,
+          "dec": 1,
+          "pct": 0.3,
+          "abs": 19.6
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wochenbilanz",
+          "rows": [
+            [
+              "Nasdaq",
+              -2.5
+            ],
+            [
+              "S&P 500",
+              -3.2
+            ],
+            [
+              "Dow",
+              -3.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte und *Airlines* gefragt",
+      "source": "**Nasdaq, NYSE** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Broadcom steigt um 8,7 Prozent, Micron um 6,6 Prozent.",
+          "tts": "Broadcom steigt um acht Komma sieben Prozent, Micron um sechs Komma sechs Prozent."
+        },
+        {
+          "cap": "Der tiefere Ölpreis hilft den Fluggesellschaften: United Airlines gewinnt 10,8 Prozent.",
+          "tts": "Der tiefere Ölpreis hilft den Fluggesellschaften: United Airlines gewinnt zehn Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Einzeltitel, Schluss",
+          "rows": [
+            [
+              "United",
+              10.8
+            ],
+            [
+              "Broadcom",
+              8.7
+            ],
+            [
+              "Micron",
+              6.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Ölpreis fällt, Senat bremst *Shutdown*",
+      "source": "**NYMEX, ABC News, AP** · Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Öl der Sorte WTI fällt um 6 Prozent auf 77,01 Dollar, nach einem Votum im US-Repräsentantenhaus zum Iran-Krieg.",
+          "tts": "Öl der Sorte WTI fällt um sechs Prozent auf siebenundsiebzig Dollar, nach einem Votum im US-Repräsentantenhaus zum Iran-Krieg."
+        },
+        {
+          "cap": "Im Senat erhält der Übergangshaushalt bis 19. März 85 zu 14 Stimmen in einer Verfahrensabstimmung.",
+          "tts": "Im Senat erhält der Übergangshaushalt bis neunzehnten März fünfundachtzig zu vierzehn Stimmen in einer Verfahrensabstimmung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": -6.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**WTI** · Schluss Fr, 77,01 $"
+        },
+        {
+          "kind": "statement",
+          "at": 1,
+          "quote": "„Wir werden die Regierung offen halten.“",
+          "who": "John Thune",
+          "role": "Mehrheitsführer im US-Senat"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Dow mit *3,5 Prozent* Wochenminus",
+      "source": "**NYSE, AP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Trotz Erholung bei Techwerten endet die Woche mit deutlichen Verlusten.",
+          "tts": "Fazit: Trotz Erholung bei Techwerten endet die Woche mit deutlichen Verlusten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -3.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dow Jones** · Woche bis Fr"
+        }
+      ]
+    }
+  ],
+  "title": "Nasdaq +1,1 %, Broadcom +8,7 %, Öl −6 % | Börse in der Nacht 11.12.",
+  "description": "Nach dem Ausverkauf vom Donnerstag schliesst die Wall Street uneinheitlich: Die Nasdaq steigt 1,1 Prozent, der Dow Jones verliert 0,3 Prozent. Chipwerte wie Broadcom und Fluggesellschaften legen zu, der Ölpreis fällt um 6 Prozent. Auf Wochensicht bleiben deutliche Verluste, im US-Senat kommt der Übergangshaushalt in einer Verfahrensabstimmung voran.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nasdaq",
+    "Dow Jones",
+    "S&P 500",
+    "Broadcom",
+    "Ölpreis",
+    "Shutdown"
+  ]
+}
