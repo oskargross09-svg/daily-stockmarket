@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-12",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    [
+      "Taiex",
+      "36 814,4",
+      -5.3
+    ],
+    [
+      "SMI",
+      "14 868,8",
+      -0.3
+    ],
+    [
+      "DAX",
+      "25 315,6",
+      -1.1
+    ],
+    [
+      "S&P 500",
+      "7 066,2",
+      0.3
+    ],
+    [
+      "Brent",
+      "84,77 $",
+      -6.0
+    ],
+    [
+      "Gold",
+      "3 717,84 $",
+      0.9
+    ],
+    [
+      "EUR/CHF",
+      "0,9301",
+      -0.2
+    ],
+    [
+      "USD/CHF",
+      "0,8640",
+      -0.2
+    ]
+  ],
+  "say": {
+    "Taiex": "Tai-Ex",
+    "TSMC": "T S M C",
+    "Nikkei": "Nickei",
+    "Kospi": "Kospi",
+    "SMI": "S M I",
+    "Fed": "Fedd",
+    "US": "U S",
+    "KI": "K I",
+    "S&P 500": "S und P fünfhundert",
+    "Tankan": "Tankan",
+    "Bank of Japan": "Bänk of Dschäpän"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Taiwans Börse verliert *10,1 Prozent*",
+      "source": "**TWSE, Focus Taiwan** · Woche bis Schluss Fr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der taiwanesische Leitindex Taiex verliert in dieser Woche 10,1 Prozent.",
+          "tts": "Guten Abend. Der taiwanesische Leitindex Taiex verliert in dieser Woche zehn Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -10.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Taiex** · Woche"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Chipwerte ziehen den *Taiex* nach unten",
+      "source": "**TWSE, Focus Taiwan** · Schluss Fr, 11.12.",
+      "lines": [
+        {
+          "cap": "Allein am Freitag fällt der Index um 5,3 Prozent auf 36 814 Punkte.",
+          "tts": "Allein am Freitag fällt der Index um fünf Komma drei Prozent auf sechsunddreissigtausend achthundertvierzehn Punkte."
+        },
+        {
+          "cap": "Der Chipkonzern TSMC verliert 4,7 Prozent.",
+          "tts": "Der Chipkonzern TSMC verliert vier Komma sieben Prozent."
+        },
+        {
+          "cap": "Belastend sind Sorgen um die Finanzierung des KI-Ausbaus in den USA."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Taiex",
+          "sub": "Taiwan Stock Exchange",
+          "from": 40963.46,
+          "to": 36814.39,
+          "dec": 1,
+          "pct": -10.1,
+          "abs": -4149.07,
+          "absDec": 0
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -4.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**TSMC** · Schluss Fr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Asien trifft es *stärker* als Europa",
+      "source": "**TWSE, JPX, NYSE, SIX** · Woche bis Schluss Fr",
+      "lines": [
+        {
+          "cap": "Der japanische Nikkei verliert in der Woche 4,0 Prozent, der S&P 500 3,2 Prozent.",
+          "tts": "Der japanische Nikkei verliert in der Woche vier Prozent, der S&P 500 drei Komma zwei Prozent."
+        },
+        {
+          "cap": "Der SMI schliesst die Woche 2,0 Prozent tiefer.",
+          "tts": "Der SMI schliesst die Woche zwei Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wochenbilanz",
+          "rows": [
+            [
+              "Taiex",
+              -10.13
+            ],
+            [
+              "Nikkei",
+              -3.97
+            ],
+            [
+              "S&P 500",
+              -3.16
+            ],
+            [
+              "SMI",
+              -2.02
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fed erhöht den Leitzins auf *4,25 %*",
+      "source": "**Federal Reserve, CME Group** · Entscheid Mi, 9.12.",
+      "lines": [
+        {
+          "cap": "Die US-Notenbank Fed hebt den Leitzins diese Woche um 0,25 Punkte auf 4,00 bis 4,25 Prozent an.",
+          "tts": "Die US Notenbank Fed hebt den Leitzins diese Woche um null Komma zwei fünf Punkte auf vier bis vier Komma zwei fünf Prozent an."
+        },
+        {
+          "cap": "Im Mittel erwarten die Fed-Mitglieder 2027 zwei weitere Erhöhungen.",
+          "tts": "Im Mittel erwarten die Fed Mitglieder zweitausendsiebenundzwanzig zwei weitere Erhöhungen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 4.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed** · Leitzins, Obergrenze"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Asien verliert am *stärksten*",
+      "source": "**JPX, TWSE** · Woche bis Schluss Fr",
+      "lines": [
+        {
+          "cap": "Fazit: Asiens Technologiebörsen tragen die Hauptlast der Woche, am Montag folgt der Tankan-Bericht der Bank of Japan.",
+          "tts": "Fazit: Asiens Technologiebörsen tragen die Hauptlast der Woche, am Montag folgt der Tankan Bericht der Bank of Japan."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -4.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nikkei 225** · Woche"
+        }
+      ]
+    }
+  ],
+  "title": "Taiwans Börse −10,1 % in der Woche, Fed erhöht Zinsen | Börse am Abend 12.12.",
+  "description": "Der taiwanesische Leitindex Taiex verliert in der Woche bis Freitag 10,1 Prozent – Sorgen um die Finanzierung des KI-Ausbaus treffen Asiens Chipbörsen am stärksten. Die US-Notenbank Fed hat den Leitzins auf 4,00 bis 4,25 Prozent angehoben und signalisiert weitere Erhöhungen 2027.",
+  "tags": [
+    "Börse",
+    "Taiex",
+    "TSMC",
+    "Nikkei",
+    "SMI",
+    "Fed",
+    "Wochenbilanz"
+  ]
+}
