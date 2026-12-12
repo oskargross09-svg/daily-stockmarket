@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "14 868,8",
+      -0.3
+    ],
+    [
+      "DAX",
+      "25 315,6",
+      -1.1
+    ],
+    [
+      "Dow",
+      "48 993,9",
+      -0.3
+    ],
+    [
+      "Nasdaq",
+      "23 588,0",
+      1.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9301",
+      -0.2
+    ],
+    [
+      "USD/CHF",
+      "0,8640",
+      -0.2
+    ],
+    [
+      "Bitcoin",
+      "47 587,74 $",
+      1.4
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "EZB": "E Zet B",
+    "US": "U S",
+    "KI": "K I",
+    "Ascend": "Ässend",
+    "Oracle": "Orakel",
+    "Micron": "Maikronn",
+    "Merck Finck": "Merck Fink",
+    "Bank of Japan": "Bänk of Dschäpän",
+    "SIX": "Six"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Ascend geht am Montag an die *SIX*",
+      "source": "**AWP, investrends** · 7. und 11.12.2026",
+      "lines": [
+        {
+          "cap": "Guten Tag. Der Luzerner Sportwerbevermarkter Ascend geht am Montag an die Schweizer Börse SIX."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 432,
+          "dec": 0,
+          "unit": " Mio",
+          "sign": false,
+          "color": "ink",
+          "label": "**Ascend** · Börsenwert in Franken"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Ausgabepreis am *unteren Ende*",
+      "source": "**AWP, cash.ch** · 11.12.2026, 08:00 Uhr",
+      "lines": [
+        {
+          "cap": "Eine Aktie kostet 2,00 Franken, am unteren Ende der gesenkten Preisspanne.",
+          "tts": "Eine Aktie kostet zwei Franken, am unteren Ende der gesenkten Preisspanne."
+        },
+        {
+          "cap": "Platziert werden 50 Millionen Aktien, davon 8 Millionen neue.",
+          "tts": "Platziert werden fünfzig Millionen Aktien, davon acht Millionen neue."
+        },
+        {
+          "cap": "Im Geschäftsjahr 2025/26 setzt Ascend 43,8 Millionen Franken um.",
+          "tts": "Im Geschäftsjahr zweitausendfünfundzwanzig sechsundzwanzig setzt Ascend dreiundvierzig Komma acht Millionen Franken um."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 2.0,
+          "dec": 2,
+          "unit": " CHF",
+          "sign": false,
+          "color": "ink",
+          "label": "**Ausgabepreis** · Spanne 2,00–2,50 CHF"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": 43.8,
+          "dec": 1,
+          "unit": " Mio",
+          "sign": false,
+          "color": "ink",
+          "label": "**Umsatz** · Geschäftsjahr 2025/26, CHF"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Oracle eröffnet die *KI-Zahlenwoche*",
+      "source": "**Oracle, Micron, Nasdaq** · Termine Mo 14.12., Do 17.12.",
+      "lines": [
+        {
+          "cap": "Oracle legt am Montag nach US-Börsenschluss seine Quartalszahlen vor."
+        },
+        {
+          "cap": "Am Donnerstag folgt der Speicherchip-Hersteller Micron."
+        },
+        {
+          "cap": "Am Freitag schliesst die Nasdaq 1,1 Prozent höher, gestützt von Chipwerten.",
+          "tts": "Am Freitag schliesst die Nasdaq eins Komma eins Prozent höher, gestützt von Chipwerten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street, Fr",
+          "rows": [
+            [
+              "Dow",
+              -0.31
+            ],
+            [
+              "S&P 500",
+              0.28
+            ],
+            [
+              "Nasdaq",
+              1.09
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "EZB und Bank of Japan *entscheiden*",
+      "source": "**cash.ch, Merck Finck** · Termine Do 17.12., Fr 18.12.",
+      "lines": [
+        {
+          "cap": "Am Donnerstag entscheidet die EZB über die Zinsen, am Freitag die Bank of Japan."
+        },
+        {
+          "cap": "Robert Greil, Chefstratege von Merck Finck, hält eine Erhöhung um 25 Basispunkte für klar.",
+          "tts": "Robert Greil, Chefstratege von Merck Finck, hält eine Erhöhung um fünfundzwanzig Basispunkte für klar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "quote": "„Wir halten … eine weitere Leitzinserhöhung um 25 Basispunkte für klar.“",
+          "who": "Robert Greil",
+          "role": "Chefstratege, Merck Finck"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Montag mit *Ascend* und Oracle",
+      "source": "**SIX, AWP** · Woche bis Schluss Fr, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Nach einem Wochenminus des SMI von 2,0 Prozent bringt der Montag den Börsengang von Ascend und Zahlen von Oracle.",
+          "tts": "Fazit: Nach einem Wochenminus des SMI von zwei Prozent bringt der Montag den Börsengang von Ascend und Zahlen von Oracle."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -2.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Woche"
+        }
+      ]
+    }
+  ],
+  "title": "Ascend an der SIX, Oracle-Zahlen, EZB: Die neue Woche | Börse am Mittag 12.12.",
+  "description": "Am Montag geht der Luzerner Sportwerbevermarkter Ascend zu 2,00 Franken je Aktie an die SIX, bewertet mit 432 Millionen Franken. Am selben Abend legt Oracle Zahlen vor und eröffnet eine Woche, in der die Debatte um eine KI-Blase und die Zinsentscheide von EZB und Bank of Japan im Fokus stehen.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "Ascend",
+    "Börsengang",
+    "Oracle",
+    "EZB",
+    "Wochenausblick"
+  ]
+}
