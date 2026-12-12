@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-12",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["Dow", "48 993,9", -0.3],
+    ["S&P 500", "7 066,2", 0.3],
+    ["Nasdaq", "23 588,0", 1.1],
+    ["SMI", "14 868,8", -0.3],
+    ["Brent", "84,77 $", -6.0],
+    ["Gold", "3 717,84 $", 0.9],
+    ["EUR/CHF", "0,9301", -0.2],
+    ["Bitcoin", "48 165,02 $", 2.67]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "EZB": "E Z B",
+    "US": "U S",
+    "Bank of England": "Bänk of England",
+    "Bank of Japan": "Bänk of Dschäpän",
+    "Shutdown": "Schattdaun"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Trump unterzeichnet *Übergangshaushalt*",
+      "source": "**Investing.com, Seeking Alpha** · Sa, 12.12.",
+      "lines": [
+        {"cap": "Guten Abend. US-Präsident Donald Trump unterzeichnet am Samstag den Übergangshaushalt – ein Shutdown ist abgewendet.",
+         "tts": "Guten Abend. US Präsident Donald Trump unterzeichnet am Samstag den Übergangshaushalt. Ein Shutdown ist abgewendet."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 97, "dec": 0, "unit": "Tage", "sign": false, "color": "ink", "label": "**Finanzierung** · bis 19. März"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Behörden bis *19. März* finanziert",
+      "source": "**political.org, IBTimes** · Fr, 11.12. und Sa, 12.12.",
+      "lines": [
+        {"cap": "Der Senat verabschiedet das Gesetz am Freitag, wenige Stunden vor Fristablauf."},
+        {"cap": "Die meisten Bundesbehörden sind damit bis zum 19. März finanziert.",
+         "tts": "Die meisten Bundesbehörden sind damit bis zum neunzehnten März finanziert."}
+      ],
+      "objects": [
+        {"kind": "statement", "at": 0, "quote": "„Es wird keinen Shutdown geben.“", "who": "Donald Trump", "role": "US-Präsident"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Drei Notenbanken vor *Zinserhöhung*",
+      "source": "**Reuters-Umfragen** · Termine Do 17.12., Fr 18.12.",
+      "lines": [
+        {"cap": "Alle 73 von Reuters befragten Ökonomen erwarten, dass die EZB am Donnerstag den Einlagesatz auf 2,75 Prozent anhebt.",
+         "tts": "Alle dreiundsiebzig von Reuters befragten Ökonomen erwarten, dass die EZB am Donnerstag den Einlagesatz auf zwei Komma sieben fünf Prozent anhebt."},
+        {"cap": "Auch bei der Bank of England und der Bank of Japan rechnet eine Mehrheit mit höheren Zinsen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 2.75, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**EZB** · Einlagesatz, erwartet"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin steigt über *48 000 Dollar*",
+      "source": "**finanzen.net** · Sa, 17:11 Uhr",
+      "lines": [
+        {"cap": "Bitcoin steigt am Samstag um 2,7 Prozent auf 48 165 Dollar.",
+         "tts": "Bitcoin steigt am Samstag um zwei Komma sieben Prozent auf achtundvierzigtausend hundertfünfundsechzig Dollar."},
+        {"cap": "Ether legt 1,7 Prozent zu.",
+         "tts": "Ether legt eins Komma sieben Prozent zu."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Bitcoin", "sub": "BTC in US-Dollar", "from": 46914.31, "to": 48165.02, "dec": 2, "pct": 2.7, "abs": 1250.71, "unit": "$", "absUnit": "$", "absDec": 0}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Zinsentscheide prägen die *Woche*",
+      "source": "**EZB, BoE, BoJ** · Termine Do und Fr",
+      "lines": [
+        {"cap": "Fazit: Der Shutdown ist vom Tisch, nun richtet sich der Blick auf die Zinsentscheide in Europa und Japan."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Zinsentscheide** · Do und Fr"}
+      ]
+    }
+  ],
+  "title": "Trump unterzeichnet Übergangshaushalt, Zinswoche voraus | Börse in der Nacht 12.12.",
+  "description": "US-Präsident Donald Trump hat den Übergangshaushalt unterzeichnet und damit einen Shutdown abgewendet; die meisten Behörden sind bis 19. März finanziert. In der kommenden Woche entscheiden EZB, Bank of England und Bank of Japan über die Zinsen – Ökonomen erwarten Erhöhungen. Bitcoin steigt am Samstag über 48 000 Dollar.",
+  "tags": ["Börse", "Shutdown", "Trump", "EZB", "Zinsen", "Bitcoin", "Wochenausblick"]
+}
