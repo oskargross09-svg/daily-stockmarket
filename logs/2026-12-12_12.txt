@@ -1,0 +1,7 @@
+job: videos/2026-12-12_12.json
+run: 20261212T102346
+Fertig: https://youtu.be/VuDmCc19tlc
+Status: private
+VIDEO_ID=VuDmCc19tlc
+Veröffentlichung geplant: 2026-12-12T11:00:00Z
+rc=0
