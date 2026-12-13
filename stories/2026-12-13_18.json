@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["DAX", "25 315,6", -1.1],
+    ["SMI", "14 868,8", -0.3],
+    ["Dow", "48 993,9", -0.3],
+    ["S&P 500", "7 066,2", 0.3],
+    ["Gold", "3 717,84 $", 0.9],
+    ["Brent", "84,77 $", -6.0],
+    ["EUR/CHF", "0,9301", -0.2]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SAP": "S A P",
+    "MTU": "M T U",
+    "Fed": "Fedd",
+    "KI": "K I",
+    "QC Partners": "Kju Zeh Partners"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "DAX mit *2,3 Prozent* Wochenminus",
+      "source": "**Xetra, dpa-AFX** · Schluss Fr, 11.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Der DAX verliert in der vergangenen Woche 2,3 Prozent.",
+         "tts": "Guten Abend. Der Dax verliert in der vergangenen Woche zwei Komma drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -2.3, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**DAX** · Wochenbilanz, Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nur *8 von 40* DAX-Werten im Plus",
+      "source": "**Xetra, aktiencheck.de** · Schluss Fr, 11.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Der Leitindex schliesst am Freitag bei 25 315,6 Punkten.",
+         "tts": "Der Leitindex schliesst am Freitag bei fünfundzwanzigtausend dreihundertfünfzehn Komma sechs Punkten."},
+        {"cap": "Eine Woche zuvor steht er bei 25 917,1 Punkten.",
+         "tts": "Eine Woche zuvor steht er bei fünfundzwanzigtausend neunhundertsiebzehn Komma eins Punkten."},
+        {"cap": "Nur 8 der 40 Werte legen in der Woche zu.",
+         "tts": "Nur acht der vierzig Werte legen in der Woche zu."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex, Woche", "from": 25917.05, "to": 25315.60, "dec": 1, "pct": -2.3, "abs": -601.45, "countLine": 0}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "MTU vorn, *SAP* unter Druck",
+      "source": "**aktiencheck.de** · Wochenbilanz KW 50, Schluss Fr",
+      "lines": [
+        {"cap": "Bester Wert der Woche ist MTU mit plus 4,5 Prozent.",
+         "tts": "Bester Wert der Woche ist M T U mit plus vier Komma fünf Prozent."},
+        {"cap": "SAP verliert 4,2 Prozent, Brenntag 5,0 Prozent.",
+         "tts": "S A P verliert vier Komma zwei Prozent, Brenntag fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "DAX-Titel in der Woche", "rows": [["MTU", 4.46], ["Continental", 1.82], ["SAP", -4.16], ["Brenntag", -4.97]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Fed erhöht Leitzins auf *4,25 Prozent*",
+      "source": "**Federal Reserve, AP** · Zinsentscheid Mi, 9.12.",
+      "lines": [
+        {"cap": "Die US-Notenbank hebt den Leitzins auf 4 bis 4,25 Prozent an.",
+         "tts": "Die US-Notenbank hebt den Leitzins auf vier bis vier Komma zwei fünf Prozent an."},
+        {"cap": "Dazu belasten Sorgen um die Schulden vieler KI-Firmen.",
+         "tts": "Dazu belasten Sorgen um die Schulden vieler K I Firmen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 4.25, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**Fed** · Leitzins, obere Spanne"},
+        {"kind": "statement", "at": 1, "quote": "„Ängste um die hohen Fremdkapital-Finanzierungen vieler KI-Unternehmen dominieren den Markt.“", "who": "Thomas Altmann", "role": "Portfoliomanager, QC Partners"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Fed plant *weitere Erhöhungen*",
+      "source": "**Federal Reserve** · Projektionen vom 9.12.",
+      "lines": [
+        {"cap": "Fazit: Die Fed-Mitglieder erwarten 2027 im Schnitt zwei weitere Zinserhöhungen.",
+         "tts": "Fazit: Die Fedd-Mitglieder erwarten zweitausendsiebenundzwanzig im Schnitt zwei weitere Zinserhöhungen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2, "dec": 0, "unit": "×", "sign": false, "color": "down", "label": "**Fed** · Erhöhungen 2027, erwartet"}
+      ]
+    }
+  ],
+  "title": "DAX verliert 2,3 Prozent in einer Woche, Fed erhöht Zinsen | Börse am Abend 13.12.",
+  "description": "Der DAX schliesst die Woche 2,3 Prozent tiefer bei 25 315,6 Punkten, nur 8 der 40 Werte legen zu. MTU gewinnt, SAP und Brenntag verlieren. Belastend wirken die Zinserhöhung der US-Notenbank auf 4 bis 4,25 Prozent und Sorgen um die Verschuldung von KI-Firmen.",
+  "tags": ["Börse", "DAX", "Wochenbilanz", "Fed", "Leitzins", "SAP", "MTU"]
+}
