@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-13",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow",
+      "48 993,9",
+      -0.3
+    ],
+    [
+      "S&P 500",
+      "7 066,2",
+      0.3
+    ],
+    [
+      "SMI",
+      "14 868,8",
+      -0.3
+    ],
+    [
+      "DAX",
+      "25 315,6",
+      -1.1
+    ],
+    [
+      "Brent",
+      "84,77 $",
+      -6.0
+    ],
+    [
+      "Gold",
+      "3 717,84 $",
+      0.9
+    ],
+    [
+      "EUR/CHF",
+      "0,9301",
+      -0.2
+    ],
+    [
+      "Bitcoin",
+      "47 915,56 $",
+      -0.28
+    ]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Fed": "Fedd",
+    "Bitcoin": "Bittkoin",
+    "Bank of Japan": "Bänk of Dschäpän",
+    "Oracle": "Orakel",
+    "Micron": "Maikron"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Bitcoin vor Ende der *Verlustserie*",
+      "source": "**CoinDesk, Coinbase** · Stand So, 13.12.",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Bitcoin kann heute eine Serie von neun Verlustwochen in Folge beenden."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 9,
+          "dec": 0,
+          "unit": "Wochen",
+          "sign": false,
+          "color": "down",
+          "label": "**Bitcoin** · Verluste in Folge"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin über dem *Wochenstart*",
+      "source": "**gold.de, Coinbase** · So, 05:16 Uhr",
+      "lines": [
+        {
+          "cap": "Am Sonntagmorgen kostet ein Bitcoin rund 47 900 Dollar.",
+          "tts": "Am Sonntagmorgen kostet ein Bitcoin rund siebenundvierzigtausend neunhundert Dollar."
+        },
+        {
+          "cap": "Das sind 3,3 Prozent mehr als zum Wochenstart bei 46 390 Dollar.",
+          "tts": "Das sind drei Komma drei Prozent mehr als zum Wochenstart bei sechsundvierzigtausend dreihundertneunzig Dollar."
+        },
+        {
+          "cap": "In den neun Verlustwochen fällt Bitcoin um rund 46 Prozent.",
+          "tts": "In den neun Verlustwochen fällt Bitcoin um rund sechsundvierzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Bitcoin",
+          "sub": "BTC in US-Dollar, seit Wochenstart",
+          "from": 46390.51,
+          "to": 47915.56,
+          "dec": 2,
+          "pct": 3.3,
+          "abs": 1525.05,
+          "unit": "$",
+          "absUnit": "$",
+          "absDec": 0
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street mit *Wochenminus*",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones verliert in der vergangenen Woche 3,5 Prozent, der Nasdaq Composite 2,5 Prozent.",
+          "tts": "Der Dow Jones verliert in der vergangenen Woche drei Komma fünf Prozent, der Nasdaq Composite zwei Komma fünf Prozent."
+        },
+        {
+          "cap": "In der Woche erhöht die Fed ihren Leitzins um einen Viertelprozentpunkt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wochenbilanz USA",
+          "rows": [
+            [
+              "Dow Jones",
+              -3.5
+            ],
+            [
+              "S&P 500",
+              -3.2
+            ],
+            [
+              "Nasdaq Comp.",
+              -2.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Bank of Japan vor *Zinsschritt*",
+      "source": "**Reuters-Umfrage** · Termine Mo, 14.12., bis Fr, 18.12.",
+      "lines": [
+        {
+          "cap": "Am Montagabend legt Oracle Quartalszahlen vor, am Donnerstag folgt Micron."
+        },
+        {
+          "cap": "Am Freitag erwarten alle 70 von Reuters befragten Ökonomen, dass die Bank of Japan ihren Leitzins auf 1,5 Prozent anhebt.",
+          "tts": "Am Freitag erwarten alle siebzig von Reuters befragten Ökonomen, dass die Bank of Japan ihren Leitzins auf eins Komma fünf Prozent anhebt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 1.5,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Bank of Japan** · Leitzins, erwartet"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Wochenschluss in der *Nacht*",
+      "source": "**CoinDesk, Coinbase** · Wochenschluss 01:00 Uhr MEZ",
+      "lines": [
+        {
+          "cap": "Fazit: Schliesst Bitcoin in der Nacht über 46 390 Dollar, endet die Verlustserie.",
+          "tts": "Fazit: Schliesst Bitcoin in der Nacht über sechsundvierzigtausend dreihundertneunzig Dollar, endet die Verlustserie."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 46390,
+          "dec": 0,
+          "unit": "$",
+          "sign": false,
+          "color": "ink",
+          "label": "**Bitcoin** · Wochenstart"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin vor Ende der Verlustserie, Wall Street mit Wochenminus | Börse am Morgen 13.12.",
+  "description": "Bitcoin liegt am Sonntagmorgen über dem Wochenstart von 46 390 Dollar und kann eine Serie von neun Verlustwochen beenden. An der Wall Street verlieren Dow Jones und S&P 500 in der vergangenen Woche über drei Prozent. In der neuen Woche stehen Oracle, Micron und der Zinsentscheid der Bank of Japan an.",
+  "tags": [
+    "Börse",
+    "Bitcoin",
+    "Krypto",
+    "Dow Jones",
+    "S&P 500",
+    "Bank of Japan",
+    "Wochenausblick"
+  ]
+}
