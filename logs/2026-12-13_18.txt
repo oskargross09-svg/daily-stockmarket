@@ -1,0 +1,7 @@
+job: videos/2026-12-13_18.json
+run: 20261213T163811
+Fertig: https://youtu.be/ZTGoW9-3KYw
+Status: private
+VIDEO_ID=ZTGoW9-3KYw
+Veröffentlichung geplant: 2026-12-13T17:00:00Z
+rc=0
