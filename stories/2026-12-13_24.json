@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["Dow", "48 993,9", -0.3],
+    ["S&P 500", "7 066,2", 0.3],
+    ["Nasdaq", "23 588,0", 1.1],
+    ["SMI", "14 868,8", -0.3],
+    ["DAX", "25 315,6", -1.1],
+    ["Gold", "3 717,84 $", 0.9],
+    ["Brent", "84,77 $", -6.0],
+    ["Bitcoin", "47 932,75 $", 0.70]
+  ],
+  "say": {
+    "G20": "G zwanzig",
+    "Xi Jinping": "Schi Dschinping",
+    "Oracle": "Orakl",
+    "Anthropic": "Änthropik",
+    "Nasdaq": "Nasdäk",
+    "EZB": "E Z B",
+    "US": "U S"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "G20-Gipfel startet in *Miami*",
+      "source": "**G20-Präsidentschaft USA** · Gipfel Mo, 14.12., und Di, 15.12.",
+      "lines": [
+        {"cap": "Guten Abend. In Miami beginnt am Montag der zweitägige G20-Gipfel."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2, "dec": 0, "unit": "Tage", "sign": false, "color": "ink", "label": "**G20** · Gipfel Mo und Di"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Xi kommt, *Putin* bleibt fern",
+      "source": "**Yahoo News, Longbridge** · Stand Sa, 12.12.",
+      "lines": [
+        {"cap": "Gastgeber ist US-Präsident Donald Trump in seinem Resort Trump National Doral."},
+        {"cap": "Chinas Präsident Xi Jinping hat seine Teilnahme bestätigt."},
+        {"cap": "Russland schickt Aussenminister Sergei Lawrow statt Präsident Wladimir Putin."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 21, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**G20** · Mitglieder inkl. EU und AU"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Oracle legt am Montag *Zahlen* vor",
+      "source": "**Longbridge, aktiencheck.de** · Termin Mo, 14.12., nach US-Börsenschluss",
+      "lines": [
+        {"cap": "Oracle berichtet am Montag nach US-Börsenschluss über das Quartal bis Ende November."},
+        {"cap": "Analysten erwarten 21,3 Milliarden Dollar Umsatz und 1,89 Dollar Gewinn je Aktie.",
+         "tts": "Analysten erwarten einundzwanzig Komma drei Milliarden Dollar Umsatz und eins Komma acht neun Dollar Gewinn je Aktie."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 1.89, "dec": 2, "unit": "$", "sign": false, "color": "ink", "label": "**Oracle** · Gewinn je Aktie, Konsens"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Anthropic: *303 Mio.* Aktien frei",
+      "source": "**FinanceFeeds, Nasdaq** · Haltefrist-Ende Di, 15.12.",
+      "lines": [
+        {"cap": "Am Dienstag endet bei Anthropic die erste Haltefrist nach dem Börsengang."},
+        {"cap": "Bis zu 303 Millionen Aktien früherer Investoren werden handelbar.",
+         "tts": "Bis zu dreihundertdrei Millionen Aktien früherer Investoren werden handelbar."},
+        {"cap": "Am 21. Dezember kommt die Aktie in den Nasdaq 100.",
+         "tts": "Am einundzwanzigsten Dezember kommt die Aktie in den Nasdaq hundert."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 303, "dec": 0, "unit": "Mio.", "sign": false, "color": "ink", "label": "**Anthropic** · Aktien frei ab Di"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Am Freitag folgt der *Verfall*",
+      "source": "**EZB, Eurex** · Termine Do, 17.12., und Fr, 18.12.",
+      "lines": [
+        {"cap": "Fazit: Nach Gipfel und Firmenzahlen entscheidet am Donnerstag die EZB, am Freitag folgt der grosse Verfall."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.75, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**EZB** · Einlagesatz, erwartet"}
+      ]
+    }
+  ],
+  "title": "G20-Gipfel in Miami, Oracle-Zahlen und Anthropic-Haltefrist | Börse in der Nacht 13.12.",
+  "description": "In Miami beginnt am Montag der G20-Gipfel unter US-Präsident Donald Trump, Chinas Präsident Xi Jinping nimmt teil. Oracle legt am Montagabend Quartalszahlen vor, bei Anthropic werden ab Dienstag bis zu 303 Millionen Aktien handelbar. Am Donnerstag entscheidet die EZB über den Leitzins.",
+  "tags": ["Börse", "G20", "Oracle", "Anthropic", "EZB", "Wochenausblick", "Wall Street"]
+}
