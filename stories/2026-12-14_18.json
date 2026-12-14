@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 855,7", -0.1],
+    ["DAX", "25 453,1", 0.5],
+    ["Dow", "48 969,0", -0.1],
+    ["Boeing", "152,10 $", -4.9],
+    ["Bayer", "", 5.5],
+    ["EUR/CHF", "0,9307", 0.1],
+    ["Gold", "3 696,14 $", -0.9],
+    ["Brent", "85,73 $", 1.1]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "EZB": "E Z B",
+    "Dow Jones": "Dau Dschouns",
+    "Boeing": "Boing",
+    "Barclays": "Barkleys",
+    "Sika": "Sika"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "DAX zieht an, *Bayer* führt",
+      "source": "**Xetra** · Stand Mo, 17:18 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Der DAX legt bis zum Handelsschluss ein halbes Prozent zu, Bayer führt die Gewinner an.",
+         "tts": "Guten Abend. Der DAX legt bis zum Handelsschluss ein halbes Prozent zu, Bayer führt die Gewinner an."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Stand Mo, 17:18 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bayer steigt um *über 5 Prozent*",
+      "source": "**Xetra, dpa-AFX** · Stand Mo, 17:18 Uhr",
+      "lines": [
+        {"cap": "Der DAX steht kurz vor Schluss bei 25 453 Punkten.",
+         "tts": "Der DAX steht kurz vor Schluss bei fünfundzwanzigtausendvierhundertdreiundfünfzig Punkten."},
+        {"cap": "Bayer gewinnt über 5 Prozent, weil ein Konkurrenzmedikament in einer Studie scheitert.",
+         "tts": "Bayer gewinnt über fünf Prozent, weil ein Konkurrenzmedikament in einer Studie scheitert."},
+        {"cap": "BMW und Volkswagen steigen nach positiven Einschätzungen von Barclays."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25315.60, "to": 25453.08, "dec": 1, "pct": 0.5, "abs": 137.48, "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI knapp im Minus, *Sika* gefragt",
+      "source": "**SIX** · Stand Mo, 17:19 Uhr",
+      "lines": [
+        {"cap": "Der SMI notiert kurz vor Schluss praktisch unverändert bei 14 856 Punkten.",
+         "tts": "Der S M I notiert kurz vor Schluss praktisch unverändert bei vierzehntausendachthundertsechsundfünfzig Punkten."},
+        {"cap": "Sika gewinnt rund 3 Prozent, Roche und Novartis verlieren über 1 Prozent.",
+         "tts": "Sika gewinnt rund drei Prozent, Roche und Novartis verlieren über ein Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14868.78, "to": 14855.69, "dec": 1, "pct": -0.1, "abs": -13.09, "countDelay": 1.0},
+        {"kind": "bars", "at": 1, "title": "SMI-Titel am Nachmittag", "rows": [["Sika", 3.02], ["Novartis", -1.13], ["Roche", -1.45]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street ruhig, *Boeing* fällt",
+      "source": "**NYSE** · Stand Mo, 15:58 Uhr",
+      "lines": [
+        {"cap": "In New York startet der Dow Jones kaum verändert in die Woche."},
+        {"cap": "Boeing verliert fast 5 Prozent: Eine Abdichtung am Triebwerk der 777X besteht einen Test nicht.",
+         "tts": "Boeing verliert fast fünf Prozent. Eine Abdichtung am Triebwerk der sieben sieben sieben X besteht einen Test nicht."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -4.9, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Boeing** · Stand Mo, 15:58 Uhr"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Warten auf die *EZB*",
+      "source": "**Stoxx, EZB** · Stand Mo, 15:10 Uhr",
+      "lines": [
+        {"cap": "Fazit: Europas Börsen halten sich vor dem Zinsentscheid der EZB am Donnerstag leicht im Plus.",
+         "tts": "Fazit: Europas Börsen halten sich vor dem Zinsentscheid der E Z B am Donnerstag leicht im Plus."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Euro Stoxx 50** · Stand Mo, 15:10 Uhr"}
+      ]
+    }
+  ],
+  "title": "Bayer zieht DAX hoch, Boeing fällt an der Wall Street | Börse am Abend 14.12.",
+  "description": "Der DAX legt bis zum Handelsschluss rund ein halbes Prozent zu, angeführt von Bayer, BMW und Volkswagen. Der SMI notiert praktisch unverändert, Sika ist gefragt, Roche und Novartis geben nach. In New York verliert Boeing nach einem gescheiterten Triebwerkstest bei der 777X fast 5 Prozent.",
+  "tags": ["Börse", "DAX", "SMI", "Bayer", "Boeing", "Sika", "Wall Street", "Börse am Abend"]
+}
