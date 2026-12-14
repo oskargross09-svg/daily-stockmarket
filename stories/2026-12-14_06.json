@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-14",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Nikkei", "58 771,7", 2.1],
+    ["Kospi", "5 166,1", 2.0],
+    ["Hang Seng", "22 327,9", 0.5],
+    ["Dow", "48 993,9", -0.3],
+    ["S&P 500", "7 066,2", 0.3],
+    ["Nasdaq", "23 588,0", 1.1],
+    ["Brent", "85,50 $", 0.8]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SoftBank": "Softbänk",
+    "Lasertec": "Läisertek",
+    "Kospi": "Kospi",
+    "Bank of Japan": "Bänk of Dschäpän",
+    "Oracle": "Orakel",
+    "US": "U S",
+    "S&P 500": "S und P fünfhundert",
+    "Tankan": "Tankan"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nikkei steigt um *2,1 Prozent*",
+      "source": "**Börse Tokio** · Stand Mo, 03:35 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Asiens Börsen starten mit Gewinnen in die Woche, der Nikkei steigt um 2,1 Prozent.",
+         "tts": "Guten Morgen. Asiens Börsen starten mit Gewinnen in die Woche, der Nikkei steigt um zwei Komma eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei 225** · Mittagspause Mo"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte ziehen *Tokio* nach oben",
+      "source": "**Börse Tokio, Korea Exchange, HKEX** · Stand Mo, 03:35 Uhr",
+      "lines": [
+        {"cap": "Der Nikkei 225 steht zur Mittagspause bei 58 771,7 Punkten.",
+         "tts": "Der Nikkei zwei zwei fünf steht zur Mittagspause bei achtundfünfzigtausendsiebenhunderteinundsiebzig Punkten."},
+        {"cap": "Gefragt sind Chip- und KI-Werte wie SoftBank und Lasertec.",
+         "tts": "Gefragt sind Chip- und K I-Werte wie SoftBank und Lasertec."},
+        {"cap": "Der Kospi in Seoul gewinnt 2,0 Prozent, der Hang Seng 0,5 Prozent.",
+         "tts": "Der Kospi in Seoul gewinnt zwei Prozent, der Hang Seng null Komma fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien am Montag", "rows": [["Nikkei", 2.10], ["Kospi", 2.01], ["Hang Seng", 0.45], ["Shanghai", 0.30]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Tankan-Index steigt auf *27* Punkte",
+      "source": "**Bank of Japan** · Tankan Q4, Mo, 00:50 Uhr",
+      "lines": [
+        {"cap": "Die Stimmung der grossen Industriefirmen in Japan steigt im Tankan der Bank of Japan auf 27 Punkte, nach 24.",
+         "tts": "Die Stimmung der grossen Industriefirmen in Japan steigt im Tankan der Bank of Japan auf siebenundzwanzig Punkte, nach vierundzwanzig."},
+        {"cap": "Am Freitag entscheidet die Notenbank über den Leitzins."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 27, "dec": 0, "unit": "", "sign": false, "color": "up", "label": "**Tankan** · Grossindustrie Q4"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "US-Futures im Plus, Oracle am *Abend*",
+      "source": "**CME, Oracle** · Stand Mo, 04:00 Uhr · Zahlen Mo, 22:05 Uhr",
+      "lines": [
+        {"cap": "Die US-Terminkontrakte auf den S&P 500 steigen um 0,4 Prozent.",
+         "tts": "Die U S-Terminkontrakte auf den S&P 500 steigen um null Komma vier Prozent."},
+        {"cap": "Am Abend um 22.05 Uhr legt Oracle Quartalszahlen vor.",
+         "tts": "Am Abend um zweiundzwanzig Uhr fünf legt Oracle Quartalszahlen vor."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 0.4, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**S&P 500 Futures** · Mo früh"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Asien startet *erholt*",
+      "source": "**ICE, Börse Tokio** · Stand Mo, 04:00 Uhr",
+      "lines": [
+        {"cap": "Fazit: Asien erholt sich, Brent-Öl steigt leicht auf 85,50 Dollar.",
+         "tts": "Fazit: Asien erholt sich, Brent-Öl steigt leicht auf fünfundachtzig Dollar fünfzig."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Brent** · Mo früh"}
+      ]
+    }
+  ],
+  "title": "Nikkei steigt 2,1 %, Chipwerte erholt – Oracle am Abend | Börse am Morgen 14.12.",
+  "description": "Asiens Börsen starten fester in die Woche: Der Nikkei steigt um 2,1 Prozent, der Kospi um 2,0 Prozent, getragen von Chip- und KI-Werten. Die Tankan-Umfrage der Bank of Japan zeigt eine bessere Stimmung der Grossindustrie. Am Abend legt Oracle Quartalszahlen vor.",
+  "tags": ["Börse", "Nikkei", "Asien", "Tankan", "Oracle", "Wall Street", "Börse am Morgen"]
+}
