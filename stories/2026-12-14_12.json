@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 884,6", 0.1],
+    ["DAX", "25 425", 0.4],
+    ["Puma", "", -12.1],
+    ["EUR/CHF", "0,9307", 0.1],
+    ["USD/CHF", "0,8647", 0.4],
+    ["Gold", "3 690,01 $", -1.1],
+    ["Brent", "85,38 $", 0.7],
+    ["Bitcoin", "46 962,31 $", -1.9]
+  ],
+  "say": {
+    "Puma": "Puma",
+    "Sika": "Sika",
+    "Deutsche Bank": "Deutsche Bank",
+    "Novartis": "Novartis",
+    "EZB": "E Z B",
+    "Mercedes": "Mercedes"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Puma-Aktie bricht um *12 Prozent* ein",
+      "source": "**Xetra, Dow Jones** · Mo, 09:52 Uhr",
+      "lines": [
+        {"cap": "Guten Mittag. Die Puma-Aktie bricht nach einer Gewinnwarnung zum Handelsstart um 12 Prozent ein.",
+         "tts": "Guten Mittag. Die Puma-Aktie bricht nach einer Gewinnwarnung zum Handelsstart um zwölf Prozent ein."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -12.1, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Puma** · Handelsstart Mo"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Puma muss Forderung *abschreiben*",
+      "source": "**Puma, Reuters** · Mitteilung Fr, nach Börsenschluss",
+      "lines": [
+        {"cap": "Ein Lizenzpartner in Nordamerika kann seine Rechnungen nicht bezahlen."},
+        {"cap": "Puma schreibt deshalb 30 Millionen Euro ab, der operative Verlust fällt grösser aus als geplant.",
+         "tts": "Puma schreibt deshalb dreissig Millionen Euro ab, der operative Verlust fällt grösser aus als geplant."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 30, "dec": 0, "unit": "Mio. €", "sign": false, "color": "down", "label": "**Puma** · Abschreibung"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI leicht fester, *Sika* gefragt",
+      "source": "**SIX** · Stand Mo, 11:02 Uhr",
+      "lines": [
+        {"cap": "Der SMI steht kurz nach 11 Uhr bei 14 884,6 Punkten, 0,1 Prozent im Plus.",
+         "tts": "Der S M I steht kurz nach elf Uhr bei vierzehntausendachthundertvierundachtzig Punkten, null Komma eins Prozent im Plus."},
+        {"cap": "Sika steigt nach einer Kaufempfehlung der Deutschen Bank um über 2 Prozent.",
+         "tts": "Sika steigt nach einer Kaufempfehlung der Deutschen Bank um über zwei Prozent."},
+        {"cap": "Novartis und Roche geben leicht nach."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14868.78, "to": 14884.57, "dec": 1, "pct": 0.1, "abs": 15.79, "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt, *Autowerte* gefragt",
+      "source": "**Xetra** · Stand Mo, 10:47 Uhr",
+      "lines": [
+        {"cap": "Der DAX gewinnt am Vormittag 0,4 Prozent auf 25 425 Punkte.",
+         "tts": "Der DAX gewinnt am Vormittag null Komma vier Prozent auf fünfundzwanzigtausendvierhundertfünfundzwanzig Punkte."},
+        {"cap": "Volkswagen und Mercedes-Benz legen deutlich zu, die US-Terminkontrakte notieren im Plus.",
+         "tts": "Volkswagen und Mercedes-Benz legen deutlich zu, die U S-Terminkontrakte notieren im Plus."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Leitindizes am Mittag", "rows": [["DAX", 0.43], ["SMI", 0.11]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Blick auf die *EZB*",
+      "source": "**EZB** · Zinsentscheid Do, 17.12.",
+      "lines": [
+        {"cap": "Fazit: Leichte Gewinne vor dem Zinsentscheid der EZB, am Donnerstag wird eine Erhöhung auf 2,75 Prozent erwartet.",
+         "tts": "Fazit: Leichte Gewinne vor dem Zinsentscheid der E Z B, am Donnerstag wird eine Erhöhung auf zwei Komma sieben fünf Prozent erwartet."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.75, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**EZB-Leitzins** · erwartet Do"}
+      ]
+    }
+  ],
+  "title": "Puma bricht ein, SMI und DAX leicht fester vor EZB | Börse am Mittag 14.12.",
+  "description": "Die Puma-Aktie fällt nach einer Gewinnwarnung zum Handelsstart um 12 Prozent, weil ein Lizenzpartner in Nordamerika nicht zahlen kann. SMI und DAX notieren am Mittag leicht im Plus, Sika ist nach einer Kaufempfehlung gefragt. Am Donnerstag wird eine Zinserhöhung der EZB auf 2,75 Prozent erwartet.",
+  "tags": ["Börse", "SMI", "DAX", "Puma", "Sika", "EZB", "Börse am Mittag"]
+}
