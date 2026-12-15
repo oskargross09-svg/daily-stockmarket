@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-15",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow",
+      "47 713,5",
+      -1.6
+    ],
+    [
+      "S&P 500",
+      "6 893,5",
+      -1.3
+    ],
+    [
+      "Nasdaq",
+      "23 106,4",
+      -0.9
+    ],
+    [
+      "Nvidia",
+      "119,22 $",
+      -3.6
+    ],
+    [
+      "Oracle",
+      "108,32 $",
+      9.9
+    ],
+    [
+      "Gold",
+      "3 706,45 $",
+      1.1
+    ],
+    [
+      "USD/CHF",
+      "0,8674",
+      0.1
+    ]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Dow Jones": "Dau Dschouns",
+    "Nasdaq": "Nasdäk",
+    "Nvidia": "En-Widia",
+    "American Express": "Ämerikän Express",
+    "Fed": "Fedd",
+    "New York": "Nju Jork",
+    "John Williams": "Dschon Williams",
+    "HEICO": "Haiko"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Dow Jones verliert *786 Punkte*",
+      "source": "**NYSE** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der Dow Jones schliesst 1,6 Prozent tiefer, alle 30 Werte liegen im Minus.",
+          "tts": "Guten Abend. Der Dow Jones schliesst eins Komma sechs Prozent tiefer, alle dreissig Werte liegen im Minus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dow Jones** · Schluss Di"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Dow und Nasdaq im *Jahresminus*",
+      "source": "**NYSE, Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow fällt auf 47 714 Punkte, tiefer als zu Jahresbeginn.",
+          "tts": "Der Dow fällt auf siebenundvierzigtausendsiebenhundertvierzehn Punkte, tiefer als zu Jahresbeginn."
+        },
+        {
+          "cap": "Der S&P 500 verliert 1,3 Prozent, der Nasdaq 0,9 Prozent.",
+          "tts": "Der S&P 500 verliert eins Komma drei Prozent, der Nasdaq null Komma neun Prozent."
+        },
+        {
+          "cap": "Nvidia fällt 3,6 Prozent, Reuters meldet gestoppte Lieferungen nach China.",
+          "tts": "Nvidia fällt drei Komma sechs Prozent, Reuters meldet gestoppte Lieferungen nach China."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average",
+          "from": 48499.55,
+          "to": 47713.51,
+          "dec": 1,
+          "pct": -1.62,
+          "abs": -786.04,
+          "countDelay": 1.0
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "US-Indizes am Dienstag",
+          "rows": [
+            [
+              "Dow",
+              -1.62
+            ],
+            [
+              "S&P 500",
+              -1.3
+            ],
+            [
+              "Nasdaq",
+              -0.87
+            ]
+          ]
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "Grösste Verlierer im Dow",
+          "rows": [
+            [
+              "Nvidia",
+              -3.56
+            ],
+            [
+              "American Express",
+              -3.51
+            ],
+            [
+              "Honeywell",
+              -3.07
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Fed New York: Inflation *zu hoch*",
+      "source": "**Fed New York, US-Arbeitsministerium** · Di, 15.12.",
+      "lines": [
+        {
+          "cap": "John Williams, Präsident der Fed von New York, erwartet 2027 weitere Zinserhöhungen.",
+          "tts": "John Williams, Präsident der Fed von New York, erwartet zwanzig siebenundzwanzig weitere Zinserhöhungen."
+        },
+        {
+          "cap": "Die Erzeugerpreise ohne Energie und Lebensmittel steigen im November um 0,4 Prozent, erwartet waren 0,2.",
+          "tts": "Die Erzeugerpreise ohne Energie und Lebensmittel steigen im November um null Komma vier Prozent, erwartet waren null Komma zwei."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Die Inflation ist viel zu hoch.“",
+          "who": "John Williams",
+          "role": "Präsident Fed New York"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Kern-Erzeugerpreise** · Nov."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "HEICO steigert Gewinn um *33 Prozent*",
+      "source": "**HEICO** · Quartalszahlen Di, nachbörslich",
+      "lines": [
+        {
+          "cap": "Nachbörslich meldet HEICO 21 Prozent mehr Quartalsumsatz, 1,46 Milliarden Dollar.",
+          "tts": "Nachbörslich meldet HEICO einundzwanzig Prozent mehr Quartalsumsatz, eins Komma vier sechs Milliarden Dollar."
+        },
+        {
+          "cap": "Der Gewinn des Luftfahrtzulieferers steigt um 33 Prozent.",
+          "tts": "Der Gewinn des Luftfahrt-Zulieferers steigt um dreiunddreissig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 33,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**HEICO** · Gewinn im Quartal"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Anleger suchen *Gold*",
+      "source": "**investingLive** · Stand Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Zinssorgen belasten Aktien, Gold steigt 1,1 Prozent.",
+          "tts": "Fazit: Zinssorgen belasten Aktien, Gold steigt eins Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Gold** · Stand Di, 22:00 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Dow verliert 786 Punkte, Fed-Vertreter warnt vor Inflation | Börse in der Nacht 15.12.",
+  "description": "Der Dow Jones schliesst 1,6 Prozent tiefer, alle 30 Werte liegen im Minus; Dow und Nasdaq rutschen ins Jahresminus. Auslöser sind überraschend stark steigende Kern-Erzeugerpreise und die Aussage von New-York-Fed-Präsident John Williams, weitere Zinserhöhungen seien wahrscheinlich. Nach Börsenschluss meldet HEICO 33 Prozent mehr Gewinn.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Dow Jones",
+    "S&P 500",
+    "Fed",
+    "Nvidia",
+    "Gold",
+    "Börse in der Nacht"
+  ]
+}
