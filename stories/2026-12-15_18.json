@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-15",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "14 734,8", -0.7],
+    ["DAX", "25 167,6", -0.8],
+    ["Heidelberg Mat.", "168 €", -7.6],
+    ["Holcim", "71,56", -5.2],
+    ["Oracle", "106,38 $", 7.9],
+    ["Gold", "3 703,29 $", 1.1],
+    ["Brent", "83,63 $", -1.0],
+    ["Bitcoin", "44 929,93 $", -2.9]
+  ],
+  "say": {
+    "Heidelberg Materials": "Heidelberg Matierials",
+    "Jefferies": "Dschefferies",
+    "Oracle": "Orakel",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "DAX": "Dax",
+    "SMI": "S M I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Baustoffwerte unter *Druck*",
+      "source": "**Xetra, dpa-AFX** · Stand Di, 16:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Heidelberg Materials verliert am Nachmittag 7,6 Prozent und ist Schlusslicht im DAX.",
+          "tts": "Guten Abend. Heidelberg Materials verliert am Nachmittag sieben Komma sechs Prozent und ist Schlusslicht im DAX."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -7.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Heidelberg Mat.** · Di, 16:30 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Vorsichtige Töne belasten *Holcim*",
+      "source": "**SIX, Xetra, dpa-AFX** · Stand Di, 15:41 Uhr",
+      "lines": [
+        {
+          "cap": "Heidelberg Materials äussert sich in einem Gespräch mit Analysten vorsichtig."
+        },
+        {
+          "cap": "Holcim fällt um 5,2 Prozent, Jefferies senkt die Gewinnschätzungen leicht.",
+          "tts": "Holcim fällt um fünf Komma zwei Prozent, Jefferies senkt die Gewinnschätzungen leicht."
+        },
+        {
+          "cap": "Auch Partners Group und Logitech verlieren deutlich."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Grösste Verlierer",
+          "rows": [
+            ["Heidelberg", -7.6],
+            ["Holcim", -5.24],
+            ["Partners Group", -5.08],
+            ["Logitech", -4.29]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI und DAX im *Minus*",
+      "source": "**SIX, Xetra** · Stand Di, 15:41 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steht am Nachmittag 0,7 Prozent tiefer bei 14 735 Punkten.",
+          "tts": "Der SMI steht am Nachmittag null Komma sieben Prozent tiefer bei vierzehntausendsiebenhundertfünfunddreissig Punkten."
+        },
+        {
+          "cap": "Der DAX verliert 0,8 Prozent auf 25 168 Punkte.",
+          "tts": "Der DAX verliert null Komma acht Prozent auf fünfundzwanzigtausendeinhundertachtundsechzig Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14834.26,
+          "to": 14734.77,
+          "dec": 1,
+          "pct": -0.67,
+          "abs": -99.49,
+          "countDelay": 1.0
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25358.32,
+          "to": 25167.57,
+          "dec": 1,
+          "pct": -0.75,
+          "abs": -190.75,
+          "countDelay": 1.0
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street startet *uneinheitlich*",
+      "source": "**Nasdaq, NYSE** · Stand Di, 15:48 Uhr",
+      "lines": [
+        {
+          "cap": "An der Wall Street steigt der Nasdaq nach Handelsbeginn um 0,6 Prozent.",
+          "tts": "An der Wall Street steigt der Nasdaq nach Handelsbeginn um null Komma sechs Prozent."
+        },
+        {
+          "cap": "Der Dow Jones liegt 0,2 Prozent tiefer.",
+          "tts": "Der Dow Jones liegt null Komma zwei Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Eröffnung",
+          "rows": [
+            ["Nasdaq", 0.59],
+            ["S&P 500", 0.15],
+            ["Dow Jones", -0.22]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Oracle stützt die *Tech-Werte*",
+      "source": "**NYSE** · Stand Di, 15:48 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa verliert, in New York steigt Oracle nach Quartalszahlen über den Erwartungen um 7,9 Prozent.",
+          "tts": "Fazit: Europa verliert, in New York steigt Oracle nach Quartalszahlen über den Erwartungen um sieben Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 7.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Oracle** · Di, 15:48 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Holcim und Heidelberg Materials unter Druck, Oracle hebt Nasdaq | Börse am Abend 15.12.",
+  "description": "Baustoffwerte belasten die Börsen in Zürich und Frankfurt: Heidelberg Materials verliert nach vorsichtigen Aussagen 7,6 Prozent, Holcim 5,2 Prozent. SMI und DAX liegen am Nachmittag deutlich im Minus. An der Wall Street steigt Oracle nach Quartalszahlen über den Erwartungen um 7,9 Prozent und stützt den Nasdaq.",
+  "tags": ["Börse", "SMI", "DAX", "Holcim", "Heidelberg Materials", "Oracle", "Wall Street", "Börse am Abend"]
+}
