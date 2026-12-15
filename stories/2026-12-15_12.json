@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-15",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "14 812,2",
+      -0.1
+    ],
+    [
+      "DAX",
+      "25 269",
+      -0.4
+    ],
+    [
+      "Partners Group",
+      "554,60",
+      -5.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9306",
+      -0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8673",
+      0.0
+    ],
+    [
+      "Gold",
+      "3 699,79 $",
+      1.0
+    ],
+    [
+      "Brent",
+      "84,29 $",
+      -0.6
+    ],
+    [
+      "Bitcoin",
+      "44 741,51 $",
+      -4.4
+    ]
+  ],
+  "say": {
+    "Grizzly Research": "Grisli Riesörtsch",
+    "atNorth": "ätt Norss",
+    "Amrize": "Ämreis",
+    "Oracle": "Orakel",
+    "ZEW": "Z E W",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "UBS": "U B S",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Partners Group fällt auf *Neun-Jahres-Tief*",
+      "source": "**SIX, cash.ch** · Stand Di, 11:04 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Die Aktie von Partners Group fällt um 5,4 Prozent und erreicht den tiefsten Stand seit 2017.",
+          "tts": "Guten Mittag. Die Aktie von Partners Group fällt um fünf Komma vier Prozent und erreicht den tiefsten Stand seit zweitausendsiebzehn."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -5.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Partners Group** · Stand Di, 11:04 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Leerverkäufer greift *Partners Group* an",
+      "source": "**SIX, cash.ch, finanzen.ch** · Stand Di, 11:04 Uhr",
+      "lines": [
+        {
+          "cap": "Der Leerverkäufer Grizzly Research wirft dem Unternehmen widersprüchliche Angaben zu einem Firmenverkauf vor."
+        },
+        {
+          "cap": "Partners Group erklärt, der Fonds habe das 2,5-Fache des Kapitals zurückerhalten.",
+          "tts": "Partners Group erklärt, der Fonds habe das zweieinhalbfache des Kapitals zurückerhalten."
+        },
+        {
+          "cap": "Seit Januar beträgt das Minus 45 Prozent.",
+          "tts": "Seit Januar beträgt das Minus fünfundvierzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Partners Group",
+          "sub": "Aktie, SIX",
+          "from": 586.2,
+          "to": 554.6,
+          "dec": 2,
+          "pct": -5.4,
+          "abs": -31.6,
+          "absDec": 2
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": -45,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Partners Group** · seit Jahresbeginn"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI leicht tiefer, *Amrize* gefragt",
+      "source": "**SIX, cash.ch, finanzen.ch** · Stand Di, 11:04 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steht kurz nach 11 Uhr 0,1 Prozent tiefer bei 14 812 Punkten.",
+          "tts": "Der SMI steht kurz nach elf Uhr null Komma eins Prozent tiefer bei vierzehntausendachthundertzwölf Punkten."
+        },
+        {
+          "cap": "Amrize steigt nach einer Kaufempfehlung der UBS um über 2 Prozent.",
+          "tts": "Amrize steigt nach einer Kaufempfehlung der UBS um über zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14834.26,
+          "to": 14812.2,
+          "dec": 1,
+          "pct": -0.1,
+          "abs": -22.06,
+          "countDelay": 1.0
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel am Vormittag",
+          "rows": [
+            [
+              "Amrize",
+              2.13
+            ],
+            [
+              "Holcim",
+              -2.78
+            ],
+            [
+              "Partners Group",
+              -5.39
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "ZEW-Erwartungen fallen auf *24 Punkte*",
+      "source": "**ZEW, Xetra** · Di, 11:00 Uhr / Stand 10:06 Uhr",
+      "lines": [
+        {
+          "cap": "Die ZEW-Konjunkturerwartungen für Deutschland sinken im Dezember auf 24,0 Punkte.",
+          "tts": "Die ZEW Konjunkturerwartungen für Deutschland sinken im Dezember auf vierundzwanzig Punkte."
+        },
+        {
+          "cap": "Der DAX verliert 0,4 Prozent auf 25 269 Punkte.",
+          "tts": "Der DAX verliert null Komma vier Prozent auf fünfundzwanzigtausendzweihundertneunundsechzig Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 24.0,
+          "dec": 1,
+          "unit": "",
+          "sign": false,
+          "color": "down",
+          "label": "**ZEW-Erwartungen** · Dez, Vormonat 35,6"
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25358.32,
+          "to": 25269,
+          "dec": 1,
+          "pct": -0.4,
+          "abs": -89.32,
+          "countDelay": 1.0
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: US-Futures im *Plus*",
+      "source": "**CME, Yahoo Finance** · Stand Di, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die US-Futures steigen nach Oracle-Zahlen, am Nachmittag folgen die US-Erzeugerpreise.",
+          "tts": "Fazit: Die U S Futures steigen nach Oracle-Zahlen, am Nachmittag folgen die U S Erzeugerpreise."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**S&P 500-Futures** · Stand Di, 10:30 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Partners Group fällt nach Shortseller-Kritik, ZEW sinkt | Börse am Mittag 15.12.",
+  "description": "Die Aktie von Partners Group fällt um 5,4 Prozent auf den tiefsten Stand seit 2017, nachdem der Leerverkäufer Grizzly Research dem Vermögensverwalter widersprüchliche Angaben vorwirft. SMI und DAX notieren am Mittag leicht tiefer, die ZEW-Konjunkturerwartungen für Deutschland sinken auf 24,0 Punkte. Die US-Futures steigen nach starken Oracle-Zahlen, am Nachmittag folgen die US-Erzeugerpreise.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Partners Group",
+    "ZEW",
+    "Amrize",
+    "Oracle",
+    "Börse am Mittag"
+  ]
+}
