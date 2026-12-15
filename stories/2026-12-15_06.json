@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-15",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "Kospi",
+      "4 966,3",
+      -3.3
+    ],
+    [
+      "Hang Seng",
+      "22 082,6",
+      -1.1
+    ],
+    [
+      "Nikkei",
+      "58 300,7",
+      -0.7
+    ],
+    [
+      "Dow",
+      "48 499,6",
+      -1.0
+    ],
+    [
+      "SMI",
+      "14 834,3",
+      -0.2
+    ],
+    [
+      "EUR/USD",
+      "1,0740",
+      0.0
+    ],
+    [
+      "Brent",
+      "84,48 $",
+      -0.4
+    ],
+    [
+      "Gold",
+      "3 682 $",
+      0.0
+    ]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Dow Jones": "Dau Dschouns",
+    "Nasdaq": "Nasdäk",
+    "Nvidia": "En-Vidia",
+    "Kospi": "Kospi",
+    "Hang Seng": "Hang Seng",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "ZEW": "Z E W",
+    "KI": "K I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Asien folgt der Wall Street nach *unten*",
+      "source": "**Börse Seoul, AFP** · Stand Di, 03:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Die Börsen in Asien folgen der Wall Street nach unten, Seoul verliert über 3 Prozent.",
+          "tts": "Guten Morgen. Die Börsen in Asien folgen der Wall Street nach unten, Seoul verliert über drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -3.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Kospi** · Stand Di, 03:30 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Kospi fällt unter *5 000* Punkte",
+      "source": "**Börsen Seoul, Tokio, Hongkong, AFP** · Stand Di, 03:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Seoul fällt der Kospi um 3,3 Prozent auf 4966 Punkte.",
+          "tts": "In Seoul fällt der Kospi um drei Komma drei Prozent auf viertausendneunhundertsechsundsechzig Punkte."
+        },
+        {
+          "cap": "Der Hang Seng in Hongkong gibt 1,1 Prozent nach, der Nikkei in Tokio 0,7 Prozent.",
+          "tts": "Der Hang Seng in Hongkong gibt eins Komma eins Prozent nach, der Nikkei in Tokio null Komma sieben Prozent."
+        },
+        {
+          "cap": "Anleger zweifeln an den hohen KI-Ausgaben.",
+          "tts": "Anleger zweifeln an den hohen K I Ausgaben."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Asien heute früh",
+          "rows": [
+            [
+              "Kospi",
+              -3.3
+            ],
+            [
+              "Hang Seng",
+              -1.1
+            ],
+            [
+              "Nikkei",
+              -0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nvidia zieht die Wall Street ins *Minus*",
+      "source": "**NYSE, Nasdaq, Reuters** · Schluss Mo, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones schliesst am Montag 1,0 Prozent tiefer.",
+          "tts": "Der Dow Jones schliesst am Montag ein Prozent tiefer."
+        },
+        {
+          "cap": "S&P 500 und Nasdaq verlieren je 1,2 Prozent.",
+          "tts": "S&P 500 und Nasdaq verlieren je eins Komma zwei Prozent."
+        },
+        {
+          "cap": "Nvidia fällt um 3,1 Prozent.",
+          "tts": "Nvidia fällt um drei Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street Mo",
+          "rows": [
+            [
+              "Dow",
+              -1.01
+            ],
+            [
+              "S&P 500",
+              -1.15
+            ],
+            [
+              "Nasdaq",
+              -1.18
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": -3.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nvidia** · Schluss Mo"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "US-Futures heute früh *leicht im Plus*",
+      "source": "**Reuters, SIX, Xetra** · Stand Di, 03:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq-Futures steigen heute früh um 0,5 Prozent.",
+          "tts": "Die Nasdaq Futures steigen heute früh um null Komma fünf Prozent."
+        },
+        {
+          "cap": "Der SMI schloss am Montag 0,2 Prozent tiefer, der DAX 0,2 Prozent höher.",
+          "tts": "Der SMI schloss am Montag null Komma zwei Prozent tiefer, der DAX null Komma zwei Prozent höher."
+        },
+        {
+          "cap": "Um 11 Uhr folgt der ZEW-Konjunkturindex aus Deutschland.",
+          "tts": "Um elf Uhr folgt der ZEW Konjunkturindex aus Deutschland."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq-Futures** · Stand Di, 03:00 Uhr"
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14868.78,
+          "to": 14834.26,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -34.52,
+          "countDelay": 1.0
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: *KI-Zweifel* lasten auf Asien",
+      "source": "**MSCI, Reuters** · Stand Di, 03:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: KI-Zweifel drücken Asien auf den tiefsten Stand seit dem 25. November.",
+          "tts": "Fazit: K I Zweifel drücken Asien auf den tiefsten Stand seit dem fünfundzwanzigsten November."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**MSCI Asien-Pazifik** · ohne Japan"
+        }
+      ]
+    }
+  ],
+  "title": "Asien folgt der Wall Street nach unten, Kospi fällt 3,3 % | Börse am Morgen 15.12.",
+  "description": "Die Börsen in Asien geben am Dienstagmorgen nach, der Kospi in Seoul fällt um 3,3 Prozent unter 5000 Punkte. Zuvor hat die Wall Street rund 1 Prozent verloren, Nvidia fiel um 3,1 Prozent. Die Zweifel an den hohen KI-Ausgaben bleiben das bestimmende Thema.",
+  "tags": [
+    "Börse",
+    "Kospi",
+    "Nikkei",
+    "Wall Street",
+    "Nvidia",
+    "SMI",
+    "KI",
+    "Börse am Morgen"
+  ]
+}
