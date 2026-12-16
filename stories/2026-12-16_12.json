@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-16",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "14 670,2",
+      -0.6
+    ],
+    [
+      "DAX",
+      "24 935,4",
+      -0.8
+    ],
+    [
+      "Richemont",
+      "163,75",
+      -2.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9335",
+      0.0
+    ],
+    [
+      "USD/CHF",
+      "0,8704",
+      0.3
+    ],
+    [
+      "Gold",
+      "3 660,34 $",
+      -1.0
+    ],
+    [
+      "Brent",
+      "83,78 $",
+      0.6
+    ],
+    [
+      "Bitcoin",
+      "43 805,28 $",
+      -2.4
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "EZB": "E Z B",
+    "Nasdaq": "Nasdäk",
+    "Xinhua": "Schinchua",
+    "Richemont": "Rischmong",
+    "Citigroup": "Sitigruup",
+    "US-": "U S "
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "SMI und DAX *weiter im Minus*",
+      "source": "**SIX, cash.ch** · Stand Mi, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Der SMI notiert am Mittag 0,6 Prozent tiefer bei 14 670 Punkten.",
+          "tts": "Guten Tag. Der SMI notiert am Mittag null Komma sechs Prozent tiefer bei vierzehntausendsechshundertsiebzig Punkten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Stand Mi, 11:03 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Richemont tiefer, *Roche* im Plus",
+      "source": "**SIX, cash.ch** · Stand Mi, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Richemont verliert 2,4 Prozent und gehört zu den grössten Verlierern im SMI.",
+          "tts": "Richemont verliert zwei Komma vier Prozent und gehört zu den grössten Verlierern im SMI."
+        },
+        {
+          "cap": "Auch Nestlé und Novartis geben nach, Händler sprechen von Gewinnmitnahmen."
+        },
+        {
+          "cap": "Roche steigt dagegen leicht, Citigroup erhöht das Kursziel auf 475 Franken.",
+          "tts": "Roche steigt dagegen leicht, Citigroup erhöht das Kursziel auf vierhundertfünfundsiebzig Franken."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Richemont",
+          "sub": "Kurs in Franken",
+          "from": 167.85,
+          "to": 163.75,
+          "dec": 2,
+          "pct": -2.4,
+          "abs": -4.1,
+          "countDelay": 1.0,
+          "absUnit": "CHF"
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel am Mittag",
+          "rows": [
+            [
+              "Richemont",
+              -2.44
+            ],
+            [
+              "Nestlé",
+              -0.79
+            ],
+            [
+              "Novartis",
+              -0.72
+            ],
+            [
+              "Roche",
+              0.23
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "DAX fällt unter *25 000 Punkte*",
+      "source": "**Xetra, cash.ch** · Stand Mi, 11:03 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX fällt unter die Marke von 25 000 Punkten und verliert 0,8 Prozent.",
+          "tts": "Der DAX fällt unter die Marke von fünfundzwanzigtausend Punkten und verliert null Komma acht Prozent."
+        },
+        {
+          "cap": "Zinssorgen belasten, am Donnerstag entscheidet die EZB."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25141.77,
+          "to": 24935.38,
+          "dec": 1,
+          "pct": -0.8,
+          "abs": -206.39,
+          "countDelay": 1.0
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "US-Futures deuten auf *Erholung*",
+      "source": "**Yahoo Finance** · vorbörslich Mi, 10:36 Uhr",
+      "lines": [
+        {
+          "cap": "Die US-Futures deuten auf Erholung, Nasdaq-Futures plus 1,1 Prozent.",
+          "tts": "Die US-Futures deuten auf Erholung, Nasdaq Futures plus eins Komma eins Prozent."
+        },
+        {
+          "cap": "Die chinesische Staatsagentur Xinhua meldet eine Chip-Zusammenarbeit zwischen den USA und China.",
+          "tts": "Die chinesische Staatsagentur Xinhua meldet eine Chip-Zusammenarbeit zwischen den U S A und China."
+        },
+        {
+          "cap": "Um 14:30 Uhr folgen die US-Detailhandelsumsätze für November.",
+          "tts": "Um vierzehn Uhr dreissig folgen die US-Detailhandelsumsätze für November."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "US-Futures vorbörslich",
+          "rows": [
+            [
+              "Dow",
+              0.4
+            ],
+            [
+              "S&P 500",
+              0.8
+            ],
+            [
+              "Nasdaq 100",
+              1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Europa tiefer, *USA hoffen*",
+      "source": "**Yahoo Finance** · vorbörslich Mi, 10:36 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa im Minus, New York hofft auf eine Gegenbewegung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq-100-Futures** · vorbörslich Mi"
+        }
+      ]
+    }
+  ],
+  "title": "SMI und DAX weiter im Minus, US-Futures höher | Börse am Mittag 16.12.",
+  "description": "Die Schweizer Börse setzt die Verluste fort: Der SMI notiert am Mittag 0,6 Prozent tiefer, Richemont verliert 2,4 Prozent, Roche steigt nach einem höheren Kursziel. Der DAX fällt unter 25 000 Punkte, während die US-Futures nach Berichten über eine Chip-Zusammenarbeit zwischen den USA und China höher notieren. Am Nachmittag folgen die US-Detailhandelsumsätze.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Richemont",
+    "Roche",
+    "Nasdaq",
+    "US-Futures",
+    "Börse am Mittag"
+  ]
+}
