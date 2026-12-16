@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-16",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    ["Nikkei", "56 962,4", -2.1],
+    ["Hang Seng", "", -1.4],
+    ["Kospi", "4 994,9", -0.3],
+    ["Dow", "47 713,5", -1.6],
+    ["SMI", "14 753,2", -0.5],
+    ["USD/CHF", "0,8677", 0.1],
+    ["Gold", "3 703,84 $", 1.0],
+    ["Brent", "83,27 $", -1.4]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Dow Jones": "Dau Dschouns",
+    "Nasdaq": "Nasdäk",
+    "Kospi": "Kospi",
+    "Hang Seng": "Hang Seng",
+    "SMI": "S M I",
+    "Fed": "Fedd",
+    "US-": "U S "
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Tokio startet *über 2 Prozent* tiefer",
+      "source": "**Kyodo** · Stand Mi, 01:15 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Die Börse in Tokio startet mit Verlusten, der Nikkei fällt zu Handelsbeginn um 2,1 Prozent.",
+         "tts": "Guten Morgen. Die Börse in Tokio startet mit Verlusten, der Nikkei fällt zu Handelsbeginn um zwei Komma eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -2.1, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nikkei** · Handelsbeginn Mi"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Seoul macht Verluste *fast wett*",
+      "source": "**Kyodo, Korea Times, Börse Hongkong** · Stand Mi, 03:20 Uhr",
+      "lines": [
+        {"cap": "Auch Hongkong eröffnet tiefer, der Hang Seng verliert zum Start 1,4 Prozent.",
+         "tts": "Auch Hongkong eröffnet tiefer, der Hang Seng verliert zum Start eins Komma vier Prozent."},
+        {"cap": "Der Kospi in Seoul beginnt 2,5 Prozent im Minus.",
+         "tts": "Der Kospi in Seoul beginnt zwei Komma fünf Prozent im Minus."},
+        {"cap": "Bis zum Vormittag verringert er den Verlust auf 0,3 Prozent.",
+         "tts": "Bis zum Vormittag verringert er den Verlust auf null Komma drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien zum Handelsbeginn", "rows": [["Nikkei", -2.12], ["Kospi", -2.53], ["Hang Seng", -1.44]]},
+        {"kind": "quote", "at": 2, "name": "Kospi", "sub": "Seoul, 11:20 Ortszeit", "from": 5010.04, "to": 4994.89, "dec": 1, "pct": -0.3, "abs": -15.15, "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street schliesst *deutlich tiefer*",
+      "source": "**NYSE, Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Wall Street schliesst am Dienstag deutlich tiefer, der Dow Jones verliert 1,6 Prozent.",
+         "tts": "Die Wall Street schliesst am Dienstag deutlich tiefer, der Dow Jones verliert eins Komma sechs Prozent."},
+        {"cap": "Der S&P 500 gibt 1,3 Prozent nach, der Nasdaq 0,9 Prozent.",
+         "tts": "Der S&P 500 gibt eins Komma drei Prozent nach, der Nasdaq null Komma neun Prozent."},
+        {"cap": "Höhere Erzeugerpreise schüren Sorgen vor weiteren Zinserhöhungen der Fed."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Wall Street Di", "rows": [["Dow", -1.62], ["S&P 500", -1.30], ["Nasdaq", -0.87]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Heute im Blick: *US-Detailhandel*",
+      "source": "**SIX, finanzen.ch** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {"cap": "Der SMI schloss am Dienstag 0,5 Prozent tiefer bei 14 753 Punkten.",
+         "tts": "Der SMI schloss am Dienstag null Komma fünf Prozent tiefer bei vierzehntausendsiebenhundertdreiundfünfzig Punkten."},
+        {"cap": "Um 14:30 Uhr folgen die US-Detailhandelsumsätze für November.",
+         "tts": "Um vierzehn Uhr dreissig folgen die U S Detailhandelsumsätze für November."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14834.26, "to": 14753.22, "dec": 1, "pct": -0.5, "abs": -81.04, "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: *Zinssorgen* belasten Asien",
+      "source": "**Korea Times** · Stand Mi, 03:20 Uhr",
+      "lines": [
+        {"cap": "Fazit: Zinssorgen belasten Asien, nur Seoul macht die Verluste fast wett."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.3, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Kospi** · Stand Mi, 03:20 Uhr"}
+      ]
+    }
+  ],
+  "title": "Tokio startet über 2 % tiefer, Seoul erholt sich | Börse am Morgen 16.12.",
+  "description": "Nach den Verlusten an der Wall Street eröffnen die Börsen in Asien tiefer: Der Nikkei fällt zum Start um 2,1 Prozent, der Hang Seng um 1,4 Prozent. Der Kospi in Seoul verringert sein Minus bis zum Vormittag auf 0,3 Prozent. Höhere US-Erzeugerpreise schüren Sorgen vor weiteren Zinserhöhungen der Fed.",
+  "tags": ["Börse", "Nikkei", "Kospi", "Hang Seng", "Wall Street", "SMI", "Fed", "Börse am Morgen"]
+}
