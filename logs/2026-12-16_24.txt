@@ -1,0 +1,7 @@
+job: videos/2026-12-16_24.json
+run: 20261216T222459
+Fertig: https://youtu.be/P8lu-kGEDb4
+Status: private
+VIDEO_ID=P8lu-kGEDb4
+Veröffentlichung geplant: 2026-12-16T23:00:00Z
+rc=0
