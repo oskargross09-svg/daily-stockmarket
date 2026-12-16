@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-16",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    [
+      "Dow Jones",
+      "47 916,4",
+      0.4
+    ],
+    [
+      "S&P 500",
+      "6 974,1",
+      1.2
+    ],
+    [
+      "Nasdaq",
+      "23 448,5",
+      1.5
+    ],
+    [
+      "EUR/CHF",
+      "0,9314",
+      -0.2
+    ],
+    [
+      "USD/CHF",
+      "0,8731",
+      0.7
+    ],
+    [
+      "Gold",
+      "3 642,16 $",
+      -1.4
+    ],
+    [
+      "Brent",
+      "86,23 $",
+      3.7
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "AMD": "A M D",
+    "Micron": "Maikron",
+    "Nvidia": "Enwidia",
+    "EZB": "E Z B",
+    "EU": "E U"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Wall Street schliesst *höher*",
+      "source": "**NYSE, AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der S&P 500 schliesst 1,2 Prozent höher – das grösste Plus seit Ende November.",
+          "tts": "Guten Abend. Der S&P 500 schliesst eins Komma zwei Prozent höher. Das grösste Plus seit Ende November."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**S&P 500** · Schluss Mi, 16.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte treiben die *Nasdaq*",
+      "source": "**Nasdaq, NYSE, AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq steigt 1,5 Prozent auf 23 448 Punkte, der Dow Jones 0,4 Prozent.",
+          "tts": "Die Nasdaq steigt eins Komma fünf Prozent auf dreiundzwanzigtausendvierhundertachtundvierzig Punkte, der Dow Jones null Komma vier Prozent."
+        },
+        {
+          "cap": "AMD gewinnt 9,3 Prozent, Micron 7,9 Prozent, Nvidia 3,4 Prozent.",
+          "tts": "AMD gewinnt neun Komma drei Prozent, Micron sieben Komma neun Prozent, Nvidia drei Komma vier Prozent."
+        },
+        {
+          "cap": "Auslöser sind Berichte über mehr US-Chipexporte nach China.",
+          "tts": "Auslöser sind Berichte über mehr U S Chipexporte nach China."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 23106.43,
+          "to": 23448.5,
+          "dec": 1,
+          "pct": 1.5,
+          "abs": 342.07,
+          "countDelay": 1.0
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Chipwerte",
+          "rows": [
+            [
+              "AMD",
+              9.3
+            ],
+            [
+              "Micron",
+              7.88
+            ],
+            [
+              "Nvidia",
+              3.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Hausbauer *Lennar* verfehlt Erwartungen",
+      "source": "**Lennar, TipRanks** · Mi, 22:30 Uhr",
+      "lines": [
+        {
+          "cap": "Nachbörslich legt der US-Hausbauer Lennar Zahlen vor: Der bereinigte Gewinn liegt bei 79 Cent je Aktie.",
+          "tts": "Nachbörslich legt der U S Hausbauer Lennar Zahlen vor: Der bereinigte Gewinn liegt bei neunundsiebzig Cent je Aktie."
+        },
+        {
+          "cap": "Deutlich weniger als erwartet, die Auslieferungen sinken um 16 Prozent.",
+          "tts": "Deutlich weniger als erwartet, die Auslieferungen sinken um sechzehn Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.79,
+          "dec": 2,
+          "unit": "$",
+          "color": "ink",
+          "label": "**Lennar** · Gewinn je Aktie, bereinigt"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -16,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Lennar** · Auslieferungen Q4"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "EU-Indien-Abkommen *unterzeichnet*",
+      "source": "**dpa-AFX** · Mi, 17:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die EU und Indien unterzeichnen ihr Freihandelsabkommen.",
+          "tts": "Die EU und Indien unterzeichnen ihr Freihandelsabkommen."
+        },
+        {
+          "cap": "Es schafft einen Markt mit rund zwei Milliarden Menschen und baut einen grossen Teil der Zölle ab."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 2,
+          "dec": 0,
+          "unit": "Mrd.",
+          "color": "ink",
+          "label": "**Menschen** · Freihandelsraum EU–Indien"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Chips heben *Wall Street*",
+      "source": "**NYSE, Nasdaq** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Chipwerte heben die Wall Street, am Donnerstag folgen der EZB-Zinsentscheid und die Zahlen von Micron.",
+          "tts": "Fazit: Chipwerte heben die Wall Street. Am Donnerstag folgen der EZB Zinsentscheid und die Zahlen von Micron."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nasdaq** · Schluss Mi, 16.12."
+        }
+      ]
+    }
+  ],
+  "title": "Chipwerte heben Wall Street, Lennar enttäuscht | Börse in der Nacht 16.12.",
+  "description": "Der S&P 500 schliesst 1,2 Prozent höher, die Nasdaq gewinnt 1,5 Prozent – getragen von AMD, Micron und Nvidia nach Berichten über mehr Chipexporte nach China. Nachbörslich verfehlt der Hausbauer Lennar die Erwartungen. Die EU und Indien unterzeichnen ihr Freihandelsabkommen; am Donnerstag folgen EZB-Zinsentscheid und Micron-Zahlen.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nasdaq",
+    "S&P 500",
+    "AMD",
+    "Micron",
+    "Lennar",
+    "EZB"
+  ]
+}
