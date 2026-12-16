@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "14 643,1", -0.7],
+    ["DAX", "24 814,0", -1.3],
+    ["Dow Jones", "47 704,5", 0.0],
+    ["Nasdaq 100", "25 855,1", 0.5],
+    ["EUR/CHF", "0,9319", -0.2],
+    ["Gold", "3 617,35 $", -2.1],
+    ["Brent", "85,58 $", 2.7]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "EZB": "E Z B",
+    "Nasdaq": "Nasdäk",
+    "Xinhua": "Schinchua",
+    "Richemont": "Rischmong",
+    "Nvidia": "Enwidia"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "SMI schliesst *0,7 %* tiefer",
+      "source": "**SIX, cash.ch** · Mi, 17:25 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der SMI schliesst 0,7 Prozent tiefer bei 14 643 Punkten.",
+          "tts": "Guten Abend. Der SMI schliesst null Komma sieben Prozent tiefer bei vierzehntausendsechshundertdreiundvierzig Punkten."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.7, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**SMI** · Mi, 17:25 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "DAX verliert *1,3 Prozent*",
+      "source": "**Xetra, SIX, cash.ch** · Mi, 17:25 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX fällt noch deutlicher: minus 1,3 Prozent auf 24 814 Punkte.",
+          "tts": "Der DAX fällt noch deutlicher: minus eins Komma drei Prozent auf vierundzwanzigtausendachthundertvierzehn Punkte."
+        },
+        {
+          "cap": "Im SMI gehört Richemont mit gut drei Prozent Minus zu den schwächsten Titeln.",
+          "tts": "Im SMI gehört Richemont mit gut drei Prozent Minus zu den schwächsten Titeln."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25141.77, "to": 24813.98, "dec": 1, "pct": -1.3, "abs": -327.79, "countDelay": 1.0},
+        {"kind": "bars", "at": 1, "title": "Tagesbilanz Europa", "rows": [["SMI", -0.75], ["DAX", -1.30], ["Richemont", -3.28]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street: *Chipwerte* gefragt",
+      "source": "**NYSE, Nasdaq, cash.ch** · Eröffnung Mi, 15:35 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street eröffnet uneinheitlich: Der Nasdaq 100 startet 1,5 Prozent höher, der Dow Jones 0,3 Prozent tiefer.",
+          "tts": "Die Wall Street eröffnet uneinheitlich: Der Nasdaq hundert startet eins Komma fünf Prozent höher, der Dow Jones null Komma drei Prozent tiefer."
+        },
+        {
+          "cap": "Chipwerte sind gefragt, Nvidia steigt 2,7 Prozent.",
+          "tts": "Chipwerte sind gefragt, Nvidia steigt zwei Komma sieben Prozent."
+        },
+        {
+          "cap": "Hintergrund ist eine Xinhua-Meldung zu mehr Chip-Exporten nach China.",
+          "tts": "Hintergrund ist eine Xinhua Meldung zu mehr Chip-Exporten nach China."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Eröffnung Wall Street", "rows": [["Dow Jones", -0.3], ["S&P 500", 0.5], ["Nasdaq 100", 1.5]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Gold fällt, *Öl* steigt",
+      "source": "**cash.ch** · Mi, 17:40 Uhr",
+      "lines": [
+        {
+          "cap": "Gold verbilligt sich um 2,1 Prozent auf 3 617 Dollar je Unze.",
+          "tts": "Gold verbilligt sich um zwei Komma eins Prozent auf dreitausendsechshundertsiebzehn Dollar je Unze."
+        },
+        {
+          "cap": "Öl der Sorte Brent steigt dagegen 2,7 Prozent auf 85,58 Dollar.",
+          "tts": "Öl der Sorte Brent steigt dagegen zwei Komma sieben Prozent auf fünfundachtzig Dollar achtundfünfzig."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Gold", "sub": "Feinunze in Dollar", "from": 3695.31, "to": 3617.35, "dec": 2, "pct": -2.1, "abs": -77.96, "unit": "$", "absUnit": "$", "countDelay": 1.0},
+        {"kind": "quote", "at": 1, "name": "Brent", "sub": "Fass in Dollar", "from": 83.31, "to": 85.58, "dec": 2, "pct": 2.7, "abs": 2.27, "unit": "$", "absUnit": "$", "countDelay": 1.0}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Europa tiefer, *EZB* im Blick",
+      "source": "**Xetra, cash.ch** · Mi, 17:25 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa schliesst im Minus, am Donnerstag entscheidet die EZB über die Zinsen."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -1.3, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**DAX** · Mi, 17:25 Uhr"}
+      ]
+    }
+  ],
+  "title": "SMI und DAX schliessen tiefer, Chipwerte stützen Nasdaq | Börse am Abend 16.12.",
+  "description": "Der SMI schliesst 0,7 Prozent tiefer, der DAX verliert 1,3 Prozent; Richemont gehört zu den schwächsten Titeln. An der Wall Street steigen Chipwerte nach einer Xinhua-Meldung zu Chip-Exporten nach China, der Dow Jones startet tiefer. Gold fällt um 2,1 Prozent, Öl steigt – am Donnerstag entscheidet die EZB.",
+  "tags": ["Börse", "SMI", "DAX", "Wall Street", "Nasdaq", "Gold", "EZB", "Börse am Abend"]
+}
