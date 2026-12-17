@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-17",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Nikkei", "", 2.6],
+    ["Kospi", "", 1.7],
+    ["SMI", "14 643,6", -0.7],
+    ["DAX", "24 823,4", -1.3],
+    ["EUR/CHF", "0,9313", -0.2],
+    ["USD/CHF", "0,8730", 0.7],
+    ["Gold", "3 681,85 $", 1.2],
+    ["Brent", "87,70 $", 1.7]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "EZB": "E Z B",
+    "Kioxia": "Kioksia",
+    "Advantest": "Ädväntest",
+    "Micron": "Maikron",
+    "Richemont": "Rischmong",
+    "Galderma": "Galdärma",
+    "Bank of England": "Bänk of Ingländ"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Tokio steigt *2,6 Prozent*",
+      "source": "**investingLive, Trading Economics** · Do, Handelsverlauf",
+      "lines": [
+        {"cap": "Guten Morgen. Der Nikkei in Tokio steigt im Handelsverlauf 2,6 Prozent.",
+         "tts": "Guten Morgen. Der Nikkei in Tokio steigt im Handelsverlauf zwei Komma sechs Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei 225** · Do, 17.12., Handelsverlauf"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte treiben *Asien* an",
+      "source": "**investingLive, Trading Economics** · Do, Handelsverlauf",
+      "lines": [
+        {"cap": "Nach der Erholung der Nasdaq ziehen Chipwerte an: Kioxia gewinnt über 10 Prozent, Advantest 7 Prozent.",
+         "tts": "Nach der Erholung der Nasdaq ziehen Chipwerte an. Kioxia gewinnt über zehn Prozent, Advantest sieben Prozent."},
+        {"cap": "Der Kospi in Seoul steigt 1,7 Prozent, Hongkong liegt leicht im Minus.",
+         "tts": "Der Kospi in Seoul steigt eins Komma sieben Prozent, Hongkong liegt leicht im Minus."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien heute früh", "rows": [["Nikkei", 2.6], ["Kospi", 1.7], ["Topix", 1.5]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI und DAX schliessen *tiefer*",
+      "source": "**SIX, Xetra** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {"cap": "Gestern schliesst der SMI 0,7 Prozent tiefer, der DAX verliert 1,3 Prozent.",
+         "tts": "Gestern schliesst der SMI null Komma sieben Prozent tiefer, der DAX verliert eins Komma drei Prozent."},
+        {"cap": "Im SMI fällt Richemont 3,0 Prozent, Galderma 2,6 Prozent.",
+         "tts": "Im SMI fällt Richemont drei Prozent, Galderma zwei Komma sechs Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Leitindizes", "rows": [["SMI", -0.74], ["DAX", -1.27]]},
+        {"kind": "bars", "at": 1, "title": "Verlierer im SMI", "rows": [["Richemont", -3.0], ["Galderma", -2.6]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "EZB vor *Zinserhöhung*",
+      "source": "**Reuters-Umfrage, Dow Jones** · Stand Mi",
+      "lines": [
+        {"cap": "Heute um 14.15 Uhr entscheidet die EZB über die Zinsen.",
+         "tts": "Heute um vierzehn Uhr fünfzehn entscheidet die EZB über die Zinsen."},
+        {"cap": "Ökonomen erwarten eine Erhöhung des Einlagensatzes auf 2,75 Prozent.",
+         "tts": "Ökonomen erwarten eine Erhöhung des Einlagensatzes auf zwei Komma fünfundsiebzig Prozent."},
+        {"cap": "Schon um 13 Uhr entscheidet die Bank of England.",
+         "tts": "Schon um dreizehn Uhr entscheidet die Bank of England."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 2.75, "dec": 2, "unit": "%", "color": "ink", "label": "**EZB** · erwarteter Einlagensatz"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Asien fest, Europa *wartet*",
+      "source": "**investingLive, Trading Economics** · Do, Handelsverlauf",
+      "lines": [
+        {"cap": "Fazit: Asien folgt den US-Chipwerten nach oben, Europa wartet auf die Zinsentscheide; am Abend legt Micron Zahlen vor.",
+         "tts": "Fazit: Asien folgt den U S Chipwerten nach oben. Europa wartet auf die Zinsentscheide, und am Abend legt Micron Zahlen vor."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei 225** · Do, Handelsverlauf"}
+      ]
+    }
+  ],
+  "title": "Chipwerte heben Tokio, EZB vor Zinserhöhung | Börse am Morgen 17.12.",
+  "description": "Der Nikkei steigt im Handelsverlauf 2,6 Prozent, getragen von Chipwerten nach der Tech-Erholung an der Wall Street. SMI und DAX hatten am Mittwoch tiefer geschlossen. Heute entscheiden die Bank of England und die EZB über die Zinsen – Ökonomen erwarten eine Anhebung des EZB-Einlagensatzes auf 2,75 Prozent.",
+  "tags": ["Börse", "Nikkei", "SMI", "DAX", "EZB", "Zinsen", "Chipwerte", "Micron"]
+}
