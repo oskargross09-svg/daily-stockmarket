@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-17",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "14 625,4",
+      -0.1
+    ],
+    [
+      "DAX",
+      "25 126",
+      1.2
+    ],
+    [
+      "Nasdaq",
+      "23 881,1",
+      1.9
+    ],
+    [
+      "EUR/CHF",
+      "0,9302",
+      -0.3
+    ],
+    [
+      "Gold",
+      "3 678 $",
+      0.7
+    ],
+    [
+      "Brent",
+      "88,35 $",
+      2.5
+    ],
+    [
+      "Bitcoin",
+      "39 598 CHF",
+      3.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "EZB": "E Z B",
+    "Micron": "Maikron",
+    "Logitech": "Lodschitek",
+    "Nestlé": "Nestle",
+    "Dow Jones": "Dau Dschouns",
+    "Christine Lagarde": "Kristin Lagard"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "EZB hebt Zins auf *2,75 Prozent*",
+      "source": "**EZB** · Zinsentscheid Do, 14:15 Uhr",
+      "lines": [
+        {
+          "cap": "Die EZB erhöht den Einlagenzins zum dritten Mal in diesem Jahr, auf 2,75 Prozent.",
+          "tts": "Die EZB erhöht den Einlagenzins zum dritten Mal in diesem Jahr, auf zwei Komma fünfundsiebzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 2.75,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**EZB** · Einlagenzins ab 23.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX hält sich über *25 000* Punkten",
+      "source": "**Xetra** · Do, 16:24 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX liegt am späten Nachmittag trotz Zinserhöhung 1,2 Prozent höher, bei 25 126 Punkten.",
+          "tts": "Der DAX liegt am späten Nachmittag trotz Zinserhöhung eins Komma zwei Prozent höher, bei fünfundzwanzigtausendeinhundertsechsundzwanzig Punkten."
+        },
+        {
+          "cap": "Infineon und Siemens Energy gewinnen je über 6 Prozent, die Deutsche Börse verliert fast 3 Prozent.",
+          "tts": "Infineon und Siemens Energy gewinnen je über sechs Prozent, die Deutsche Börse verliert fast drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 24823.37,
+          "to": 25126.0,
+          "dec": 1,
+          "pct": 1.2,
+          "abs": 302.63
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "DAX-Bilanz",
+          "rows": [
+            [
+              "Infineon",
+              6.3
+            ],
+            [
+              "Siemens Energy",
+              6.1
+            ],
+            [
+              "Bayer",
+              -2.3
+            ],
+            [
+              "Dt. Börse",
+              -2.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI von *Nestlé* gebremst",
+      "source": "**SIX, finanzen.ch** · Do, 15:40 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI liegt am Nachmittag knapp im Minus. Logitech und ABB steigen fast 3 Prozent.",
+          "tts": "Der SMI liegt am Nachmittag knapp im Minus. Logitech und A B B steigen fast drei Prozent."
+        },
+        {
+          "cap": "Galderma verliert 3,6 Prozent, Nestlé 2,2 Prozent.",
+          "tts": "Galderma verliert drei Komma sechs Prozent, Nestlé zwei Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "SMI-Bilanz",
+          "rows": [
+            [
+              "Logitech",
+              2.75
+            ],
+            [
+              "ABB",
+              2.7
+            ],
+            [
+              "Nestlé",
+              -2.15
+            ],
+            [
+              "Galderma",
+              -3.64
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street startet mit *Chipwerten* fester",
+      "source": "**NYSE, Nasdaq, Reuters** · Eröffnung Do, 15:30 Uhr",
+      "lines": [
+        {
+          "cap": "In New York setzt sich die Erholung der Chipwerte fort. Der Nasdaq steigt zum Start 1,9 Prozent.",
+          "tts": "In New York setzt sich die Erholung der Chipwerte fort. Der Nasdaq steigt zum Start eins Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "Nasdaq",
+              1.85
+            ],
+            [
+              "S&P 500",
+              1.17
+            ],
+            [
+              "Dow Jones",
+              0.65
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Zinsschritt *verdaut*",
+      "source": "**Xetra, SIX** · Do, Nachmittag",
+      "lines": [
+        {
+          "cap": "Fazit: Die Börsen verdauen den Zinsschritt, nach US-Börsenschluss legt Micron Zahlen vor.",
+          "tts": "Fazit: Die Börsen verdauen den Zinsschritt. Nach U S Börsenschluss legt Micron Zahlen vor."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Do, 16:24 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "EZB erhöht Zinsen, DAX hält 25 000 | Börse am Abend 17.12.",
+  "description": "Die EZB hebt den Einlagenzins zum dritten Mal in diesem Jahr auf 2,75 Prozent und erhöht ihre Inflationsprognose für 2027 auf 3,1 Prozent. Der DAX hält sich dank Chipwerten über 25 000 Punkten, der SMI wird von Nestlé und Galderma gebremst. Die Wall Street eröffnet fester, nach Börsenschluss legt Micron Zahlen vor.",
+  "tags": [
+    "Börse",
+    "EZB",
+    "Leitzins",
+    "DAX",
+    "SMI",
+    "Wall Street",
+    "Micron",
+    "Nestlé"
+  ]
+}
