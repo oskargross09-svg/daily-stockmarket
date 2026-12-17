@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "48 973,8", 2.2],
+    ["S&P 500", "7 196,6", 3.2],
+    ["Nasdaq", "24 420,2", 4.1],
+    ["EUR/CHF", "0,9299", -0.1],
+    ["USD/CHF", "0,8669", -0.6],
+    ["Bitcoin", "39 918 CHF", 4.2]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Nvidia": "Enwidia",
+    "Micron": "Maikron",
+    "Howard Lutnick": "Hauard Latnik",
+    "H200": "H zweihundert",
+    "US": "U S"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nasdaq schliesst *4,1 Prozent* höher",
+      "source": "**Nasdaq, Reuters** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Nasdaq schliesst 4,1 Prozent höher, angetrieben von Chipwerten.",
+          "tts": "Guten Abend. Die Nasdaq schliesst vier Komma eins Prozent höher, angetrieben von Chipwerten."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq** · Schluss Do, 17.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Dow gewinnt über *1000 Punkte*",
+      "source": "**NYSE, Nasdaq** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones steigt 2,2 Prozent auf 48 974 Punkte, der S&P 500 3,2 Prozent.",
+          "tts": "Der Dow Jones steigt zwei Komma zwei Prozent auf achtundvierzigtausendneunhundertvierundsiebzig Punkte, der S&P 500 drei Komma zwei Prozent."
+        },
+        {
+          "cap": "Nvidia gewinnt fast 12 Prozent.",
+          "tts": "Nvidia gewinnt fast zwölf Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial", "from": 47915.62, "to": 48973.79, "dec": 1, "pct": 2.2, "abs": 1058.17, "countDelay": 1.0},
+        {"kind": "kennzahl", "at": 1, "value": 11.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nvidia** · Schluss Do"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Lutnick verteidigt *Chip-Exporte*",
+      "source": "**Reuters** · Senatsanhörung Do",
+      "lines": [
+        {
+          "cap": "US-Handelsminister Howard Lutnick verteidigt im Senat die Exportkontrollen für Chips nach China.",
+          "tts": "U S Handelsminister Howard Lutnick verteidigt im Senat die Exportkontrollen für Chips nach China."
+        },
+        {
+          "cap": "Nvidia hat laut Lutnick rund 127 000 H200-Chips mit Genehmigung an chinesische Firmen verkauft.",
+          "tts": "Nvidia hat laut Lutnick rund hundertsiebenundzwanzigtausend H200 Chips mit Genehmigung an chinesische Firmen verkauft."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 127000, "dec": 0, "unit": "", "color": "ink", "label": "**H200-Chips** · nach China verkauft"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Micron mit Rekord, Aktie *fällt*",
+      "source": "**Micron, Reuters** · Do, 22:15 Uhr",
+      "lines": [
+        {
+          "cap": "Nachbörslich meldet Micron einen Rekordumsatz von 63,6 Milliarden Dollar, mehr als erwartet.",
+          "tts": "Nachbörslich meldet Micron einen Rekordumsatz von dreiundsechzig Komma sechs Milliarden Dollar, mehr als erwartet."
+        },
+        {
+          "cap": "Trotzdem verliert die Aktie über 4 Prozent.",
+          "tts": "Trotzdem verliert die Aktie über vier Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 63.6, "dec": 1, "unit": "Mrd. $", "color": "ink", "label": "**Micron** · Umsatz Q1"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Chips tragen *Wall Street*",
+      "source": "**NYSE** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Chipwerte tragen die Wall Street, Micron dämpft nachbörslich die Stimmung.",
+          "tts": "Fazit: Chipwerte tragen die Wall Street. Micron dämpft nachbörslich die Stimmung."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**S&P 500** · Schluss Do, 17.12."}
+      ]
+    }
+  ],
+  "title": "Chip-Rally an der Wall Street, Micron fällt nachbörslich | Börse in der Nacht 17.12.",
+  "description": "Die Nasdaq schliesst 4,1 Prozent höher, der Dow Jones gewinnt über 1000 Punkte – angeführt von Nvidia nach der Senatsanhörung von US-Handelsminister Howard Lutnick zu Chip-Exporten nach China. Nachbörslich meldet Micron einen Rekordumsatz von 63,6 Milliarden Dollar, die Aktie fällt trotzdem.",
+  "tags": ["Börse", "Wall Street", "Nasdaq", "Dow Jones", "Nvidia", "Micron", "Chipwerte"]
+}
