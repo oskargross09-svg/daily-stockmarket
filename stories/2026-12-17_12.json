@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-17",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "14 670,2",
+      0.2
+    ],
+    [
+      "DAX",
+      "",
+      1.2
+    ],
+    [
+      "Nasdaq-Fut.",
+      "",
+      1.6
+    ],
+    [
+      "EUR/CHF",
+      "0,9300",
+      -0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8689",
+      -0.4
+    ],
+    [
+      "Gold",
+      "3 685 $",
+      0.9
+    ],
+    [
+      "Brent",
+      "87,59 $",
+      1.3
+    ],
+    [
+      "Bitcoin",
+      "39 213 CHF",
+      2.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "EZB": "E Z B",
+    "Micron": "Maikron",
+    "Logitech": "Lodschitek",
+    "Nestlé": "Nestle",
+    "Bank of England": "Bänk of Ingländ"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Chipwerte heben den DAX *1,2 Prozent*",
+      "source": "**Xetra, finanzen.ch** · Do, Vormittag",
+      "lines": [
+        {
+          "cap": "Der DAX steigt am Vormittag 1,2 Prozent, getragen von der Erholung der Chipwerte.",
+          "tts": "Der DAX steigt am Vormittag eins Komma zwei Prozent, getragen von der Erholung der Chipwerte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Do, Vormittag"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI leicht im *Plus*",
+      "source": "**SIX, cash.ch** · Do, 11:08 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI legt bis kurz nach 11 Uhr 0,2 Prozent auf 14 670 Punkte zu.",
+          "tts": "Der SMI legt bis kurz nach elf Uhr null Komma zwei Prozent auf vierzehntausendsechshundertsiebzig Punkte zu."
+        },
+        {
+          "cap": "Nestlé verliert 1,3 Prozent und bremst den Leitindex.",
+          "tts": "Nestlé verliert eins Komma drei Prozent und bremst den Leitindex."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14643.61,
+          "to": 14670.19,
+          "dec": 1,
+          "pct": 0.2,
+          "abs": 26.58
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Technologiewerte *gesucht*",
+      "source": "**SIX, cash.ch** · Do, 11:08 Uhr",
+      "lines": [
+        {
+          "cap": "VAT steigt 3,8 Prozent, ABB 3,3 Prozent, Logitech 2,4 Prozent.",
+          "tts": "Vau A T steigt drei Komma acht Prozent, A B B drei Komma drei Prozent, Logitech zwei Komma vier Prozent."
+        },
+        {
+          "cap": "In Frankfurt gewinnt Infineon 5,2 Prozent.",
+          "tts": "In Frankfurt gewinnt Infineon fünf Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Gewinner und Verlierer",
+          "rows": [
+            [
+              "VAT",
+              3.79
+            ],
+            [
+              "ABB",
+              3.28
+            ],
+            [
+              "Logitech",
+              2.39
+            ],
+            [
+              "Nestlé",
+              -1.33
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Nachmittag: *Zinsentscheide*",
+      "source": "**Yahoo Finance, cash.ch** · Do, Vormittag",
+      "lines": [
+        {
+          "cap": "Die US-Futures steigen, jene auf den Nasdaq-100 um 1,6 Prozent.",
+          "tts": "Die U S Futures steigen, jene auf den Nasdaq hundert um eins Komma sechs Prozent."
+        },
+        {
+          "cap": "Um 13 Uhr entscheidet die Bank of England, um 14.15 Uhr die EZB.",
+          "tts": "Um dreizehn Uhr entscheidet die Bank of England, um vierzehn Uhr fünfzehn die EZB."
+        },
+        {
+          "cap": "Für die EZB erwarten Ökonomen eine Zinserhöhung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "US-Futures",
+          "rows": [
+            [
+              "Nasdaq 100",
+              1.55
+            ],
+            [
+              "S&P 500",
+              0.97
+            ],
+            [
+              "Dow",
+              0.45
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Chips vorne, Zinsen *im Blick*",
+      "source": "**SIX, Xetra** · Do, Vormittag",
+      "lines": [
+        {
+          "cap": "Fazit: Chipwerte stützen Europa, nach US-Börsenschluss legt Micron Zahlen vor.",
+          "tts": "Fazit: Chipwerte stützen Europa. Nach U S Börsenschluss legt Micron Zahlen vor."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Do, Vormittag"
+        }
+      ]
+    }
+  ],
+  "title": "Chipwerte heben den DAX, EZB entscheidet | Börse am Mittag 17.12.",
+  "description": "Der DAX steigt am Vormittag 1,2 Prozent, der SMI 0,2 Prozent – Technologiewerte wie VAT, ABB und Logitech sind gesucht, Nestlé bremst. Am Nachmittag entscheiden Bank of England und EZB über die Zinsen; nach US-Börsenschluss legt Micron Zahlen vor.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "EZB",
+    "Chipwerte",
+    "ABB",
+    "Nestlé",
+    "Micron"
+  ]
+}
