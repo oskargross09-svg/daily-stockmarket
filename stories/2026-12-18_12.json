@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-18",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 734,2", 0.5],
+    ["DAX", "25 300,6", 0.5],
+    ["S&P-Fut.", "", -0.1],
+    ["EUR/CHF", "0,9302", 0.0],
+    ["USD/CHF", "0,8679", 0.1],
+    ["Gold", "3 646 $", -1.1],
+    ["Brent", "89,08 $", -0.4],
+    ["Bitcoin", "38 341 CHF", -0.9]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Logitech": "Lodschitek",
+    "Cicor": "Zikor",
+    "VHE": "V H E",
+    "Nike": "Naiki",
+    "S&P 500": "S und P fünfhundert",
+    "Michigan": "Mischigen",
+    "Wall Street": "Wol Striet"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI und DAX am Verfallstag *im Plus*",
+      "source": "**SIX, Xetra** · Stand Fr, 11:08 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Am grossen Verfallstag liegen SMI und DAX am Mittag je 0,5 Prozent im Plus.",
+          "tts": "Guten Tag. Am grossen Verfallstag liegen SMI und DAX am Mittag je null Komma fünf Prozent im Plus."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Mittag Fr, 18.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Partners Group und *Logitech* vorne",
+      "source": "**SIX, cash.ch** · Stand Fr, 11:08 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steht bei 14 734 Punkten, 66 Punkte über dem Vortag.",
+          "tts": "Der SMI steht bei vierzehntausendsiebenhundertvierunddreissig Punkten, sechsundsechzig Punkte über dem Vortag."
+        },
+        {
+          "cap": "Partners Group gewinnt 1,4 Prozent, Logitech 1,2 Prozent.",
+          "tts": "Partners Group gewinnt eins Komma vier Prozent, Logitech eins Komma zwei Prozent."
+        },
+        {
+          "cap": "Der DAX steigt auf 25 301 Punkte.",
+          "tts": "Der DAX steigt auf fünfundzwanzigtausenddreihundertundeins Punkte."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14667.93, "to": 14734.15, "dec": 1, "pct": 0.45, "abs": 66.22},
+        {"kind": "bars", "at": 1, "title": "Gewinner im SMI", "rows": [["Partners Group", 1.4], ["Logitech", 1.2]]},
+        {"kind": "quote", "at": 2, "name": "DAX", "sub": "Xetra", "from": 25175.51, "to": 25300.55, "dec": 1, "pct": 0.5, "abs": 125.04}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Cicor steigt nach *Übernahme*",
+      "source": "**SIX, finanzen.ch** · Stand Fr, 11:19 Uhr",
+      "lines": [
+        {
+          "cap": "Cicor übernimmt die niederländische VHE Group, die Aktie steigt 6,2 Prozent.",
+          "tts": "Cicor übernimmt die niederländische VHE Group. Die Aktie steigt sechs Komma zwei Prozent."
+        },
+        {
+          "cap": "In Deutschland gewinnt Adidas 1,2 Prozent – nach schwachen Zahlen von Nike.",
+          "tts": "In Deutschland gewinnt Adidas eins Komma zwei Prozent, nach schwachen Zahlen von Nike."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 6.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Cicor** · Mittag Fr"},
+        {"kind": "kennzahl", "at": 1, "value": 1.2, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Adidas** · Xetra, Mittag Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Nachmittag: *Verfall* in den USA",
+      "source": "**cash.ch, Dow Jones** · Stand Fr, 11:23 Uhr",
+      "lines": [
+        {
+          "cap": "Die US-Futures notieren leicht tiefer, der S&P 500 minus 0,1 Prozent.",
+          "tts": "Die US-Futures notieren leicht tiefer. Der S&P 500 minus null Komma eins Prozent."
+        },
+        {
+          "cap": "Um 16 Uhr folgt die Verbraucherstimmung der Uni Michigan.",
+          "tts": "Um sechzehn Uhr folgt die Verbraucherstimmung der Uni Michigan."
+        },
+        {
+          "cap": "Danach verfallen auch in den USA Optionen und Futures.",
+          "tts": "Danach verfallen auch in den USA Optionen und Futures."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -0.1, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**S&P-500-Future** · 11:23 Uhr"},
+        {"kind": "kennzahl", "at": 1, "value": 16, "dec": 0, "unit": " Uhr", "color": "ink", "label": "**Uni Michigan** · Verbraucherstimmung"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Europa fest, *Wall Street* wartet",
+      "source": "**Xetra** · Stand Fr, 11:08 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa hält sich am Verfallstag im Plus, Wall Street wartet ab.",
+          "tts": "Fazit: Europa hält sich am Verfallstag im Plus. Wall Street wartet ab."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Mittag Fr, 18.12."}
+      ]
+    }
+  ],
+  "title": "SMI und DAX am Verfallstag im Plus, Cicor steigt | Börse am Mittag 18.12.",
+  "description": "Am grossen Verfallstag liegen SMI und DAX am Mittag je 0,5 Prozent im Plus, angeführt von Partners Group und Logitech. Cicor steigt nach der Übernahme der VHE Group. Die US-Futures notieren leicht tiefer; am Nachmittag folgen die Verbraucherstimmung der Uni Michigan und der Verfall in den USA.",
+  "tags": ["Börse", "SMI", "DAX", "Hexensabbat", "Verfallstag", "Cicor", "Partners Group", "Wall Street"]
+}
