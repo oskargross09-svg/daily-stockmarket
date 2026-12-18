@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-18",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "14 822,9",
+      1.1
+    ],
+    [
+      "DAX",
+      "25 461,5",
+      1.1
+    ],
+    [
+      "Dow",
+      "49 759,2",
+      1.5
+    ],
+    [
+      "S&P 500",
+      "7 298,9",
+      1.6
+    ],
+    [
+      "EUR/CHF",
+      "0,9283",
+      -0.2
+    ],
+    [
+      "Gold",
+      "3 650 $",
+      -1.0
+    ],
+    [
+      "Brent",
+      "89,84 $",
+      0.5
+    ]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Logitech": "Lodschitek",
+    "Infineon": "Infineon",
+    "S&P 500": "S und P fünfhundert",
+    "Dow Jones": "Dau Dschouns",
+    "Micron": "Maikron",
+    "Wall Street": "Wol Striet",
+    "Nestlé": "Nesle",
+    "Fresenius": "Frezenius"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI kurz vor Schluss *1,1 %* höher",
+      "source": "**SIX** · Stand Fr, 17:23 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Am grossen Verfallstag baut der SMI seine Gewinne aus und liegt kurz vor Handelsschluss 1,1 Prozent im Plus.",
+          "tts": "Guten Abend. Am grossen Verfallstag baut der SMI seine Gewinne aus und liegt kurz vor Handelsschluss eins Komma eins Prozent im Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Stand Fr, 17:23 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Logitech führt den *SMI* an",
+      "source": "**SIX, cash.ch** · Stand Fr, 17:23 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steht bei 14 823 Punkten, 155 Punkte über dem Vortag.",
+          "tts": "Der SMI steht bei vierzehntausendachthundertdreiundzwanzig Punkten, hundertfünfundfünfzig Punkte über dem Vortag."
+        },
+        {
+          "cap": "Logitech ist am Nachmittag der stärkste Wert im SMI, vor Partners Group.",
+          "tts": "Logitech ist am Nachmittag der stärkste Wert im SMI, vor Partners Group."
+        },
+        {
+          "cap": "Schwergewichte wie Nestlé und Novartis bleiben nahe beim Vortag.",
+          "tts": "Schwergewichte wie Nestlé und Novartis bleiben nahe beim Vortag."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14667.93,
+          "to": 14822.85,
+          "dec": 1,
+          "pct": 1.06,
+          "abs": 154.92
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt über *25 400* Punkte",
+      "source": "**Xetra, finanzen.ch** · Stand Fr, 17:23 Uhr · Einzelwerte 15:41 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX gewinnt 1,1 Prozent auf 25 462 Punkte.",
+          "tts": "Der DAX gewinnt eins Komma eins Prozent auf fünfundzwanzigtausendvierhundertzweiundsechzig Punkte."
+        },
+        {
+          "cap": "Am Nachmittag gewinnt Infineon 2,8 Prozent, Fresenius Medical Care 2,6 Prozent.",
+          "tts": "Am Nachmittag gewinnt Infineon zwei Komma acht Prozent, Fresenius Medical Care zwei Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Xetra",
+          "from": 25175.51,
+          "to": 25461.5,
+          "dec": 1,
+          "pct": 1.14,
+          "abs": 285.99
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Gewinner im DAX",
+          "rows": [
+            [
+              "Infineon",
+              2.8
+            ],
+            [
+              "Fres. Med. Care",
+              2.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street legt nach der *Eröffnung* zu",
+      "source": "**NYSE, cash.ch** · Stand Fr, 17:38 Uhr",
+      "lines": [
+        {
+          "cap": "In New York steigen Dow Jones und S&P 500 am frühen Abend je rund 1,5 Prozent.",
+          "tts": "In New York steigen Dow Jones und S&P 500 am frühen Abend je rund eins Komma fünf Prozent."
+        },
+        {
+          "cap": "Der Chiphersteller Micron verliert nach seinem Ausblick über 9 Prozent.",
+          "tts": "Der Chiphersteller Micron verliert nach seinem Ausblick über neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "Dow",
+              1.54
+            ],
+            [
+              "S&P 500",
+              1.57
+            ],
+            [
+              "Nasdaq 100",
+              0.87
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -9.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Micron** · Stand 17:38 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Verfall verläuft *ruhig*",
+      "source": "**SIX, Xetra** · Stand Fr, 17:23 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Der Verfall verläuft ruhig, SMI und DAX steuern mit Gewinnen aufs Wochenende zu.",
+          "tts": "Fazit: Der Verfall verläuft ruhig. S M I und DAX steuern mit Gewinnen aufs Wochenende zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Stand Fr, 17:23 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "SMI und DAX am Verfallstag 1,1 % höher, Micron fällt | Börse am Abend 18.12.",
+  "description": "Am grossen Verfallstag liegen SMI und DAX kurz vor Handelsschluss je 1,1 Prozent im Plus, getragen von Logitech und Infineon. An der Wall Street legen Dow Jones und S&P 500 nach der Eröffnung deutlich zu, der Chiphersteller Micron verliert nach seinem Ausblick über 9 Prozent.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Hexensabbat",
+    "Verfallstag",
+    "Logitech",
+    "Wall Street",
+    "Micron"
+  ]
+}
