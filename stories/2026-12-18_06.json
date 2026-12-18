@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-18",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 667,9", 0.2],
+    ["DAX", "25 175,5", 1.4],
+    ["Dow", "48 973,8", 2.2],
+    ["Nasdaq", "24 420,2", 4.1],
+    ["Nikkei", "60 352,2", 1.0],
+    ["EUR/CHF", "0,9300", -0.1],
+    ["Gold", "3 706 $", 1.5]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Bank of Japan": "Bänk of Dschäpän",
+    "Micron": "Maikron",
+    "Eurex": "Eurex",
+    "EZB": "E Z B",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Hang Seng": "Häng Seng"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Japan erhöht Leitzins auf *1,5 Prozent*",
+      "source": "**Bank of Japan, Reuters** · Fr, 18.12.",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Die Bank of Japan erhöht den Leitzins auf 1,5 Prozent – so hoch wie seit 31 Jahren nicht mehr.",
+          "tts": "Guten Morgen. Die Bank of Japan erhöht den Leitzins auf eins Komma fünf Prozent. So hoch wie seit einunddreissig Jahren nicht mehr."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.5, "dec": 1, "unit": "%", "color": "ink", "label": "**Bank of Japan** · Leitzins ab 21.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Nikkei steigt nach *Zinsentscheid*",
+      "source": "**Börse Tokio, Hongkong** · Stand Fr, 03:44 Uhr",
+      "lines": [
+        {
+          "cap": "Der Entscheid fällt mit 7 zu 2 Stimmen, es ist die dritte Erhöhung in diesem Jahr.",
+          "tts": "Der Entscheid fällt mit sieben zu zwei Stimmen. Es ist die dritte Erhöhung in diesem Jahr."
+        },
+        {
+          "cap": "Der Nikkei steigt bis zur Mittagspause um 1,0 Prozent auf 60 352 Punkte, der Hang Seng um 0,8 Prozent.",
+          "tts": "Der Nikkei steigt bis zur Mittagspause um ein Prozent, auf sechzigtausenddreihundertzweiundfünfzig Punkte. Der Hang Seng um null Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 3, "dec": 0, "unit": "", "color": "ink", "label": "**Zinserhöhungen** · Bank of Japan 2026"},
+        {"kind": "bars", "at": 1, "title": "Asien heute früh", "rows": [["Nikkei", 0.98], ["Hang Seng", 0.82], ["Topix", 0.67]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte treiben *Wall Street*",
+      "source": "**NYSE, Nasdaq** · Schluss Do, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "An der Wall Street schliesst die Nasdaq gestern 4,1 Prozent höher, der Dow Jones 2,2 Prozent.",
+          "tts": "An der Wall Street schliesst die Nasdaq gestern vier Komma eins Prozent höher, der Dow Jones zwei Komma zwei Prozent."
+        },
+        {
+          "cap": "Micron verliert nachbörslich rund 5 Prozent.",
+          "tts": "Micron verliert nachbörslich rund fünf Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Wall Street", "rows": [["Dow", 2.21], ["S&P 500", 3.19], ["Nasdaq", 4.1]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt nach *EZB-Zinsschritt*",
+      "source": "**Xetra, SIX** · Schluss Do, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Die EZB erhöht den Leitzins gestern um 0,25 Punkte auf 2,75 Prozent.",
+          "tts": "Die EZB erhöht den Leitzins gestern um null Komma zwei fünf Punkte, auf zwei Komma sieben fünf Prozent."
+        },
+        {
+          "cap": "Der DAX schliesst 1,4 Prozent höher, der SMI 0,2 Prozent.",
+          "tts": "Der DAX schliesst eins Komma vier Prozent höher, der SMI null Komma zwei Prozent."
+        },
+        {
+          "cap": "Heute ist an der Eurex grosser Verfall.",
+          "tts": "Heute ist an der Eurex grosser Verfall."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 2.75, "dec": 2, "unit": "%", "color": "ink", "label": "**EZB** · Leitzins"},
+        {"kind": "quote", "at": 1, "name": "DAX", "sub": "Xetra · Schluss Do", "from": 24823.37, "to": 25175.51, "dec": 1, "pct": 1.4, "abs": 352.14, "countDelay": 0.9}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Zinsen steigen, *Börsen* auch",
+      "source": "**Börse Tokio** · Stand Fr, 03:44 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die Notenbanken erhöhen die Zinsen, die Börsen bleiben trotzdem im Plus.",
+          "tts": "Fazit: Die Notenbanken erhöhen die Zinsen. Die Börsen bleiben trotzdem im Plus."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.0, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei** · Mittag Fr, 18.12."}
+      ]
+    }
+  ],
+  "title": "Japan erhöht Leitzins auf 31-Jahres-Hoch, Nikkei im Plus | Börse am Morgen 18.12.",
+  "description": "Die Bank of Japan erhöht den Leitzins auf 1,5 Prozent, den höchsten Stand seit 31 Jahren; der Nikkei steigt trotzdem. Am Vortag hob die EZB ihren Leitzins auf 2,75 Prozent an, der DAX schloss 1,4 Prozent höher. Heute ist an der Eurex grosser Verfall.",
+  "tags": ["Börse", "Bank of Japan", "Nikkei", "EZB", "DAX", "SMI", "Wall Street", "Leitzins"]
+}
