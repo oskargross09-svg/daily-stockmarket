@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-19",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "49 574,6", 1.2],
+    ["S&P 500", "7 301,3", 1.5],
+    ["Nasdaq 100", "27 826,8", 1.5],
+    ["SMI", "14 810,3", 1.0],
+    ["DAX", "25 464,9", 1.2],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "89,99 $", 0.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Dow": "Dau",
+    "S&P 500": "S und P fünfhundert",
+    "Nike": "Naiki",
+    "Cisco": "Sisko",
+    "Microsoft": "Maikrosoft",
+    "Citi": "Sitti",
+    "Wall Street": "Wol Striet",
+    "US": "U S"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Cisco schliesst auf *Rekordhoch*",
+      "source": "**NYSE, aktiencheck** · Schluss Fr, 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Die Aktie von Cisco schliesst am Freitag 4,6 Prozent höher auf einem Rekordhoch.",
+         "tts": "Guten Abend. Die Aktie von Cisco schliesst am Freitag vier Komma sechs Prozent höher auf einem Rekordhoch."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Cisco** · Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Cisco über *130 Dollar*",
+      "source": "**Nasdaq, NYSE** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Cisco kostet zum Schluss 130,97 Dollar, der bisherige Rekord lag im Juni bei 130 Dollar.",
+         "tts": "Cisco kostet zum Schluss hundertdreissig Dollar siebenundneunzig, der bisherige Rekord lag im Juni bei hundertdreissig Dollar."},
+        {"cap": "Microsoft steigt 3,0 Prozent auf 452,15 Dollar, obwohl die Citi das Kursziel senkt.",
+         "tts": "Microsoft steigt drei Prozent auf vierhundertzweiundfünfzig Dollar fünfzehn, obwohl die Citi das Kursziel senkt."},
+        {"cap": "Nike ist mit minus 6,7 Prozent der grösste Verlierer im Dow.",
+         "tts": "Nike ist mit minus sechs Komma sieben Prozent der grösste Verlierer im Dow."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Dow · Freitag", "rows": [["Cisco", 4.59], ["Microsoft", 2.95], ["Nike", -6.65]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Dow gewinnt *1,2 %* am Verfallstag",
+      "source": "**NYSE, AWP** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Dow Jones schliesst 1,2 Prozent höher bei 49 574,6 Punkten.",
+         "tts": "Der Dow Jones schliesst eins Komma zwei Prozent höher bei neunundvierzigtausendfünfhundertvierundsiebzig Punkten."},
+        {"cap": "Am grossen Verfallstag laufen Optionen und Terminkontrakte auf wichtige Indizes aus.",
+         "tts": "Am grossen Verfallstag laufen Optionen und Terminkontrakte auf wichtige Indizes aus."},
+        {"cap": "Auf Wochensicht legt der Dow 1,2 Prozent zu.",
+         "tts": "Auf Wochensicht legt der Dow eins Komma zwei Prozent zu."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial Average", "from": 48973.79, "to": 49574.63, "dec": 1, "pct": 1.23, "abs": 600.84}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Techwerte *vorn*",
+      "source": "**Nasdaq, AWP** · Woche bis Schluss Fr",
+      "lines": [
+        {"cap": "Fazit: Der Nasdaq 100 beendet die Woche mit einem Plus von 5,8 Prozent.",
+         "tts": "Fazit: Der Nasdaq hundert beendet die Woche mit einem Plus von fünf Komma acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq 100** · Woche bis Schluss Fr"}
+      ]
+    }
+  ],
+  "title": "Cisco schliesst auf Rekordhoch | Börse am Abend 19.12.",
+  "description": "Die Cisco-Aktie steigt am Freitag 4,6 Prozent auf ein Rekordhoch von 130,97 Dollar. Der Dow Jones gewinnt am grossen Verfallstag 1,2 Prozent, Nike verliert 6,7 Prozent. Der Nasdaq 100 beendet die Woche 5,8 Prozent höher.",
+  "tags": ["Börse", "Wall Street", "Dow Jones", "Cisco", "Nike", "Nasdaq 100", "Wochenbilanz"]
+}
