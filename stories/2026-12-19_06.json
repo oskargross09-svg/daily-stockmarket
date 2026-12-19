@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-19",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 810,3", 1.0],
+    ["DAX", "25 464,9", 1.2],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["USD/CHF", "0,8682", 0.1],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "89,99 $", 0.4],
+    ["Bitcoin", "46 968,93 $", 5.6]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "MTU": "M T U",
+    "PCE": "P C E",
+    "US": "U S",
+    "Ether": "Iether"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Bitcoin steigt über Nacht *5,6 %*",
+      "source": "**Coinbase, BTC-Echo** · Stand Sa, 03:08 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Bitcoin steigt über Nacht 5,6 Prozent und nähert sich 47 000 Dollar.",
+         "tts": "Guten Morgen. Bitcoin steigt über Nacht fünf Komma sechs Prozent und nähert sich siebenundvierzigtausend Dollar."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Bitcoin** · 24 Stunden, Sa 03:08 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Ether legt *10 %* zu",
+      "source": "**Coinbase** · Stand Sa, 03:08 Uhr",
+      "lines": [
+        {"cap": "Bitcoin kostet in der Nacht auf Samstag 46 969 Dollar.",
+         "tts": "Bitcoin kostet in der Nacht auf Samstag sechsundvierzigtausendneunhundertneunundsechzig Dollar."},
+        {"cap": "Ether gewinnt binnen 24 Stunden 10,1 Prozent.",
+         "tts": "Ether gewinnt binnen vierundzwanzig Stunden zehn Komma eins Prozent."},
+        {"cap": "Der dünne Handel am Freitagabend kann Ausschläge verstärken.",
+         "tts": "Der dünne Handel am Freitagabend kann Ausschläge verstärken."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Krypto · 24 Std.", "rows": [["Bitcoin", 5.61], ["Ether", 10.07]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Alle 20 *SMI-Titel* im Plus",
+      "source": "**SIX, Xetra** · Schluss Fr, 17:30 Uhr",
+      "lines": [
+        {"cap": "Der SMI schliesst am Freitag 1,0 Prozent höher bei 14 810 Punkten.",
+         "tts": "Der SMI schliesst am Freitag eins Komma null Prozent höher, bei vierzehntausendachthundertzehn Punkten."},
+        {"cap": "Logitech führt mit 3,9 Prozent Plus an.",
+         "tts": "Logitech führt mit drei Komma neun Prozent Plus an."},
+        {"cap": "Der DAX gewinnt 1,2 Prozent, MTU fällt 8,8 Prozent.",
+         "tts": "Der DAX gewinnt eins Komma zwei Prozent, MTU fällt acht Komma acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14667.93, "to": 14810.32, "dec": 1, "pct": 0.97, "abs": 142.39},
+        {"kind": "quote", "at": 2, "name": "DAX", "sub": "Xetra", "from": 25175.51, "to": 25464.88, "dec": 1, "pct": 1.15, "abs": 289.37}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Kurze Woche vor *Weihnachten*",
+      "source": "**Deutsche Börse, dpa-AFX** · Wochenausblick Fr",
+      "lines": [
+        {"cap": "In Frankfurt wird kommende Woche nur bis Mittwoch gehandelt.",
+         "tts": "In Frankfurt wird kommende Woche nur bis Mittwoch gehandelt."},
+        {"cap": "Zur Wochenmitte folgen US-Inflationsdaten, vor allem der Preisindex PCE.",
+         "tts": "Zur Wochenmitte folgen US Inflationsdaten, vor allem der Preisindex PCE."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 3, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Xetra** · Handelstage bis Weihnachten"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: SMI mit *Wochenminus*",
+      "source": "**SIX, Xetra** · Woche bis Schluss Fr",
+      "lines": [
+        {"cap": "Fazit: Auf Wochensicht verliert der SMI 0,4 Prozent, der DAX gewinnt 0,6 Prozent.",
+         "tts": "Fazit: Auf Wochensicht verliert der SMI null Komma vier Prozent, der DAX gewinnt null Komma sechs Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.4, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**SMI** · Woche bis Schluss Fr"}
+      ]
+    }
+  ],
+  "title": "Bitcoin steigt 5,6 %, SMI mit Wochenminus | Börse am Morgen 19.12.",
+  "description": "Bitcoin legt über Nacht 5,6 Prozent auf rund 47 000 Dollar zu, Ether gewinnt 10 Prozent. Der SMI schliesst den Verfallstag 1,0 Prozent höher, verliert auf Wochensicht aber 0,4 Prozent; der DAX beendet die Woche 0,6 Prozent im Plus. Vor Weihnachten wird in Frankfurt nur bis Mittwoch gehandelt.",
+  "tags": ["Börse", "SMI", "DAX", "Bitcoin", "Ether", "Krypto", "Weihnachtswoche", "Wochenbilanz"]
+}
