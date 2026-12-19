@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-19",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "14 810,3", 1.0],
+    ["DAX", "25 464,9", 1.2],
+    ["Dow", "49 574,6", 1.2],
+    ["Holcim", "70,56 CHF", 0.6],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "89,99 $", 0.4]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "SIX": "Six",
+    "SNB": "S N B",
+    "UBS": "U B S",
+    "CFA": "C F A",
+    "Holcim": "Holzim"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Holcim verliert *8 %* in einer Woche",
+      "source": "**SIX, cash.ch** · Woche bis Schluss Fr, 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Tag. Die Aktie von Holcim verliert in der vergangenen Woche 8,0 Prozent.",
+         "tts": "Guten Tag. Die Aktie von Holcim verliert in der vergangenen Woche acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -8.0, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Holcim** · Woche bis Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Holcim fällt unter *71 Franken*",
+      "source": "**SIX, cash.ch** · Schluss Fr, 18.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Holcim schliesst am Freitag bei 70,56 Franken, 6,16 Franken unter dem Vorwochenschluss.",
+         "tts": "Holcim schliesst am Freitag bei siebzig Franken sechsundfünfzig, sechs Franken sechzehn unter dem Vorwochenschluss."},
+        {"cap": "Allein am Dienstag fällt die Aktie 4,6 Prozent.",
+         "tts": "Allein am Dienstag fällt die Aktie vier Komma sechs Prozent."},
+        {"cap": "Laut Händlern schichten Anleger zudem in Amrize um, nach einer Hochstufung durch die UBS.",
+         "tts": "Laut Händlern schichten Anleger zudem in Amrise um, nach einer Hochstufung durch die UBS."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Holcim", "sub": "SIX · Woche", "from": 76.72, "to": 70.56, "dec": 2, "pct": -8.03, "abs": -6.16, "unit": "CHF", "absUnit": "CHF", "absDec": 2}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Heidelberg Materials *zieht mit*",
+      "source": "**Xetra, dpa-AFX** · Woche bis Schluss Fr",
+      "lines": [
+        {"cap": "Auslöser ist Heidelberg Materials: Der Zementkonzern äussert sich am Dienstag vorsichtig vor Analysten.",
+         "tts": "Auslöser ist Heidelberg Materials: Der Zementkonzern äussert sich am Dienstag vorsichtig vor Analysten."},
+        {"cap": "Die Aktie verliert auf Wochensicht 12,9 Prozent.",
+         "tts": "Die Aktie verliert auf Wochensicht zwölf Komma neun Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Zement · Woche", "rows": [["Heidelb.", -12.85], ["Holcim", -8.03]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SIX handelt nur *3 Tage*",
+      "source": "**SIX, cash.ch** · Wochenvorschau 21.–25.12.",
+      "lines": [
+        {"cap": "Die Schweizer Börse ist am 24. und 25. Dezember geschlossen.",
+         "tts": "Die Schweizer Börse ist am vierundzwanzigsten und fünfundzwanzigsten Dezember geschlossen."},
+        {"cap": "Am Dienstag legt die SNB die Zahlungsbilanz vor, am Mittwoch folgt der UBS-CFA-Index.",
+         "tts": "Am Dienstag legt die SNB die Zahlungsbilanz vor, am Mittwoch folgt der UBS CFA Index."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 3, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**SIX** · Handelstage bis Weihnachten"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Zementwerte unter *Druck*",
+      "source": "**Xetra, SIX** · Woche bis Schluss Fr",
+      "lines": [
+        {"cap": "Fazit: Vorsichtige Töne aus Heidelberg belasten die ganze Zementbranche.",
+         "tts": "Fazit: Vorsichtige Töne aus Heidelberg belasten die ganze Zementbranche."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -12.9, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Heidelberg Materials** · Woche bis Fr"}
+      ]
+    }
+  ],
+  "title": "Holcim verliert 8 % in einer Woche | Börse am Mittag 19.12.",
+  "description": "Die Holcim-Aktie verliert in der vergangenen Woche 8,0 Prozent und schliesst bei 70,56 Franken. Auslöser sind vorsichtige Aussagen von Heidelberg Materials, deren Aktie 12,9 Prozent einbüsst. In der Weihnachtswoche handelt die SIX nur von Montag bis Mittwoch.",
+  "tags": ["Börse", "Holcim", "Heidelberg Materials", "SMI", "Zement", "Weihnachtswoche", "Wochenbilanz"]
+}
