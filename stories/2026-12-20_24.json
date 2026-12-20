@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Anthropic", "155,07 $", 12.8],
+    ["Nasdaq Comp.", "24 888,2", 1.9],
+    ["Dow Jones", "49 574,6", 1.2],
+    ["SMI", "14 810,3", 1.0],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "90,02 $", 0.4],
+    ["Bitcoin", "46 596 $", -0.9]
+  ],
+  "say": {
+    "Anthropic": "Änthropik",
+    "Nasdaq": "Nasdäk",
+    "General Motors": "Dschenerel Motors",
+    "Kimberly-Clark": "Kimberli Klark",
+    "Medline": "Medlein",
+    "CoreWeave": "Kor Wiev",
+    "DexCom": "Dex Kom",
+    "Microchip": "Maikrotschip",
+    "New York": "Nju Jork"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Anthropic ab Montag im *Nasdaq 100*",
+      "source": "**Nasdaq, CNBC** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Anthropic steigt vor der Aufnahme in den Nasdaq 100 um 12,8 Prozent.",
+         "tts": "Guten Abend. Anthropic steigt vor der Aufnahme in den Nasdaq hundert um zwölf Komma acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 12.8, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Anthropic** · Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Börsenwert erstmals über *2 Billionen*",
+      "source": "**Nasdaq, CNBC** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Aktie schliesst am Freitag auf einem Rekordhoch von 155,07 Dollar.",
+         "tts": "Die Aktie schliesst am Freitag auf einem Rekordhoch von hundertfünfundfünfzig Dollar und sieben Cent."},
+        {"cap": "Der Börsenwert des KI-Unternehmens liegt damit erstmals über 2 Billionen Dollar.",
+         "tts": "Der Börsenwert des K I-Unternehmens liegt damit erstmals über zwei Billionen Dollar."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 155.07, "dec": 2, "unit": "$", "sign": false, "color": "up", "label": "**Anthropic** · Schluss Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*87 %* über dem Ausgabepreis",
+      "source": "**Anthropic, Nasdaq** · Prospekt 19.11., Schluss Fr, 18.12.",
+      "lines": [
+        {"cap": "Beim Börsengang im November kostete die Aktie 83 Dollar.",
+         "tts": "Beim Börsengang im November kostete die Aktie dreiundachtzig Dollar."},
+        {"cap": "Der Schlusskurs liegt damit 87 Prozent über dem Ausgabepreis.",
+         "tts": "Der Schlusskurs liegt damit siebenundachtzig Prozent über dem Ausgabepreis."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Anthropic", "sub": "seit Börsengang", "from": 83.0, "to": 155.07, "dec": 2, "pct": 86.8, "abs": 72.07, "unit": "$", "absUnit": "$", "countLine": 1}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fünf Wechsel im *Nasdaq 100*",
+      "source": "**Nasdaq** · Mitteilung vom 11.12., gültig ab 21.12.",
+      "lines": [
+        {"cap": "Neu im Index sind auch General Motors, Hilton, Kimberly-Clark und Medline."},
+        {"cap": "Weichen müssen unter anderem CoreWeave, DexCom und Microchip."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 5, "dec": 0, "unit": "neu", "sign": false, "color": "ink", "label": "**Nasdaq 100** · ab Mo, 21.12."}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Indexwechsel zum *Wochenstart*",
+      "source": "**Nasdaq, NYSE** · Handelskalender 2026",
+      "lines": [
+        {"cap": "Fazit: Die neue Zusammensetzung gilt ab Montag, an Heiligabend schliesst New York schon um 19 Uhr.",
+         "tts": "Fazit: Die neue Zusammensetzung gilt ab Montag, an Heiligabend schliesst New York schon um neunzehn Uhr."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 19, "dec": 0, "unit": "Uhr", "sign": false, "color": "ink", "label": "**NYSE** · Schluss Do, 24.12."}
+      ]
+    }
+  ],
+  "title": "Anthropic ab Montag im Nasdaq 100, Wert über 2 Billionen | Börse in der Nacht 20.12.",
+  "description": "Anthropic wird am Montag, 21. Dezember, in den Nasdaq 100 aufgenommen. Die Aktie schliesst am Freitag 12,8 Prozent höher auf einem Rekordhoch von 155,07 Dollar, der Börsenwert liegt erstmals über 2 Billionen Dollar. Neu im Index sind auch General Motors, Hilton, Kimberly-Clark und Medline.",
+  "tags": ["Börse", "Anthropic", "Nasdaq 100", "Wall Street", "Börsengang", "Indexwechsel", "Weihnachtswoche"]
+}
