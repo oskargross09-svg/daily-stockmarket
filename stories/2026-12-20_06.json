@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-20",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "49 574,6", 1.2],
+    ["Nasdaq Comp.", "24 888,2", 1.9],
+    ["SMI", "14 810,3", 1.0],
+    ["DAX", "25 464,9", 1.2],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "90,02 $", 0.4],
+    ["Bitcoin", "47 147,16 $", 3.2]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Wall Street": "Wol Striet",
+    "Micron": "Maikron",
+    "Logitech": "Lodschitek",
+    "Xetra": "Xetra"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Nasdaq mit *5,5 %* Wochenplus",
+      "source": "**Nasdaq** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Der Nasdaq Composite gewinnt in der vergangenen Woche 5,5 Prozent.",
+         "tts": "Guten Morgen. Der Nasdaq Composite gewinnt in der vergangenen Woche fünf Komma fünf Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq Comp.** · Woche bis Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Techwerte treiben die *Wall Street*",
+      "source": "**NYSE, Nasdaq** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Der S&P 500 steigt in der Woche 3,4 Prozent, der Dow Jones 1,2 Prozent.",
+         "tts": "Der S&P 500 steigt in der Woche drei Komma vier Prozent, der Dow Jones eins Komma zwei Prozent."},
+        {"cap": "Technologiewerte legen am stärksten zu, Micron fällt trotz guter Zahlen."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Wochenbilanz USA", "rows": [["Nasdaq", 5.51], ["S&P 500", 3.38], ["Dow", 1.19]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "SMI mit *Wochenminus*",
+      "source": "**SIX, AWP** · Schluss Fr, 18.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Der SMI verliert in der Woche 0,4 Prozent und schliesst bei 14 810,3 Punkten.",
+         "tts": "Der S M I verliert in der Woche null Komma vier Prozent und schliesst bei vierzehntausendachthundertzehn Punkten."},
+        {"cap": "Holcim ist mit minus 8,0 Prozent der grösste Wochenverlierer, Logitech gewinnt 3,4 Prozent.",
+         "tts": "Holcim ist mit minus acht Prozent der grösste Wochenverlierer, Logitech gewinnt drei Komma vier Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI · Woche", "rows": [["Logitech", 3.36], ["SMI", -0.39], ["Holcim", -8.03]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Kurze Handelswoche vor *Weihnachten*",
+      "source": "**Deutsche Börse, NYSE** · Handelskalender 2026",
+      "lines": [
+        {"cap": "Xetra handelt bis Weihnachten nur an drei Tagen, am 24. und 25. Dezember bleibt die Börse zu.",
+         "tts": "Xetra handelt bis Weihnachten nur an drei Tagen, am vierundzwanzigsten und fünfundzwanzigsten Dezember bleibt die Börse zu."},
+        {"cap": "Die Wall Street schliesst an Heiligabend um 19 Uhr Schweizer Zeit und pausiert am Weihnachtstag.",
+         "tts": "Die Wall Street schliesst an Heiligabend um neunzehn Uhr Schweizer Zeit und pausiert am Weihnachtstag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3, "dec": 0, "unit": "Tage", "sign": false, "color": "ink", "label": "**Xetra** · bis Weihnachten"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Wall Street vorn, *Zürich* zurück",
+      "source": "**NYSE, SIX** · Schluss Fr, 18.12.",
+      "lines": [
+        {"cap": "Fazit: Techwerte ziehen die Wall Street nach oben, der SMI beendet die Woche leicht im Minus.",
+         "tts": "Fazit: Techwerte ziehen die Wall Street nach oben, der S M I beendet die Woche leicht im Minus."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3.4, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**S&P 500** · Woche bis Fr"}
+      ]
+    }
+  ],
+  "title": "Nasdaq +5,5 % in der Woche, SMI leicht im Minus | Börse am Morgen 20.12.",
+  "description": "Technologiewerte bescheren der Wall Street eine starke Woche: Der Nasdaq Composite gewinnt 5,5 Prozent, der S&P 500 3,4 Prozent. Der SMI schliesst die Woche 0,4 Prozent tiefer, Holcim verliert 8 Prozent. Vor Weihnachten folgt eine verkürzte Handelswoche.",
+  "tags": ["Börse", "Wochenbilanz", "Nasdaq", "S&P 500", "SMI", "Holcim", "Weihnachten"]
+}
