@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-20",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    ["SMI", "14 810,3", 1.0],
+    ["DAX", "25 464,9", 1.2],
+    ["Dow Jones", "49 574,6", 1.2],
+    ["Nasdaq Comp.", "24 888,2", 1.9],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "90,02 $", 0.4],
+    ["Bitcoin", "46 596 $", -0.9]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Wall Street": "Wol Striet",
+    "BEA": "B E A",
+    "PCE": "P C E",
+    "EZB": "E Z B",
+    "CoinGecko": "Koin Gecko",
+    "Bitcoin": "Bitkoin"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "flat",
+      "headline": "EZB-Zinsen steigen ab *Mittwoch*",
+      "source": "**Bundesbank, EZB** · Beschluss vom 17.12.",
+      "lines": [
+        {"cap": "Guten Tag. Ab Mittwoch gilt in der Eurozone ein Einlagensatz von 2,75 Prozent.",
+         "tts": "Guten Tag. Ab Mittwoch gilt in der Eurozone ein Einlagensatz von zwei Komma fünfundsiebzig Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.75, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**EZB** · Einlagensatz ab 23.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Dritte Zinserhöhung der *EZB* im Jahr",
+      "source": "**Bundesbank** · EZB-Ratsbeschluss, 17.12.2026",
+      "lines": [
+        {"cap": "Die EZB hebt ihre drei Leitzinsen um je 0,25 Prozentpunkte an.",
+         "tts": "Die EZB hebt ihre drei Leitzinsen um je null Komma zwei fünf Prozentpunkte an."},
+        {"cap": "Der Hauptrefinanzierungssatz steigt auf 2,90 Prozent, gültig ab dem 23. Dezember.",
+         "tts": "Der Hauptrefinanzierungssatz steigt auf zwei Komma neunzig Prozent, gültig ab dem dreiundzwanzigsten Dezember."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 2.90, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**EZB** · Hauptrefinanzierungssatz"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "US-Inflation am *Mittwoch* im Fokus",
+      "source": "**BEA** · Termin 23.12., 14:30 Uhr",
+      "lines": [
+        {"cap": "In den USA veröffentlicht die Statistikbehörde BEA am Mittwoch um 14:30 Uhr den PCE-Preisindex für November.",
+         "tts": "In den USA veröffentlicht die Statistikbehörde BEA am Mittwoch um vierzehn Uhr dreissig den PCE-Preisindex für November."},
+        {"cap": "Im Oktober liegt die Teuerung nach diesem Mass bei 3,8 Prozent.",
+         "tts": "Im Oktober liegt die Teuerung nach diesem Mass bei drei Komma acht Prozent."},
+        {"cap": "Zur gleichen Zeit folgt die dritte Schätzung des Wachstums im dritten Quartal."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 3.8, "dec": 1, "unit": "%", "sign": false, "color": "ink", "label": "**US-PCE** · Oktober, Jahresrate"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin *unter* 47 000 Dollar",
+      "source": "**CoinGecko** · So, 20.12., 07:47 Uhr",
+      "lines": [
+        {"cap": "Bitcoin notiert am Sonntagmorgen bei 46 596 Dollar, 0,9 Prozent tiefer als vor 24 Stunden.",
+         "tts": "Bitcoin notiert am Sonntagmorgen bei sechsundvierzigtausendfünfhundertsechsundneunzig Dollar, null Komma neun Prozent tiefer als vor vierundzwanzig Stunden."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -0.9, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Bitcoin** · 24 Stunden"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Zinsen bleiben *Thema*",
+      "source": "**Bundesbank** · EZB-Projektionen Dezember 2026",
+      "lines": [
+        {"cap": "Fazit: Die EZB rechnet für 2027 mit 3,1 Prozent Inflation, Zinsen bleiben damit das Thema der Weihnachtswoche.",
+         "tts": "Fazit: Die EZB rechnet für zwanzig siebenundzwanzig mit drei Komma eins Prozent Inflation, Zinsen bleiben damit das Thema der Weihnachtswoche."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3.1, "dec": 1, "unit": "%", "sign": false, "color": "ink", "label": "**EZB** · Inflationsprognose 2027"}
+      ]
+    }
+  ],
+  "title": "EZB-Zinsen steigen ab Mittwoch, US-Inflation im Fokus | Börse am Mittag 20.12.",
+  "description": "Ab dem 23. Dezember gilt in der Eurozone ein Einlagensatz von 2,75 Prozent, nach der dritten Zinserhöhung der EZB in diesem Jahr. Am selben Tag veröffentlichen die USA den PCE-Preisindex für November. Bitcoin notiert am Sonntag unter 47 000 Dollar.",
+  "tags": ["Börse", "EZB", "Leitzins", "Inflation", "PCE", "Bitcoin", "Weihnachtswoche"]
+}
