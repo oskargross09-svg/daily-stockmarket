@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["DAX", "25 464,9", 1.1],
+    ["SMI", "14 810,3", 1.0],
+    ["Dow Jones", "49 574,6", 1.2],
+    ["Nasdaq Comp.", "24 888,2", 1.9],
+    ["EUR/CHF", "0,9276", -0.3],
+    ["Gold", "3 653,82 $", -0.9],
+    ["Brent", "90,02 $", 0.4],
+    ["Bitcoin", "46 596 $", -0.9]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Wall Street": "Wol Striet",
+    "MTU Aero Engines": "M T U Äro Endschins",
+    "MTU": "M T U",
+    "Melrose": "Melrous",
+    "GKN": "G K N",
+    "Aerospace": "Ärospeis",
+    "Infineon": "Infineon",
+    "Advent": "Ädvent",
+    "Bain": "Bein",
+    "Xetra": "Xetra"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "DAX mit *0,6 %* Wochenplus",
+      "source": "**Xetra, dpa-AFX** · Schluss Fr, 18.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Der DAX beendet die Woche vor Weihnachten mit einem Plus von 0,6 Prozent.",
+         "tts": "Guten Abend. Der DAX beendet die Woche vor Weihnachten mit einem Plus von null Komma sechs Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Woche bis Fr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX schliesst über *25 400* Punkten",
+      "source": "**Xetra, finanzen.ch** · Schluss Fr, 18.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Am Freitag schliesst der DAX 1,1 Prozent höher bei 25 464,9 Punkten.",
+         "tts": "Am Freitag schliesst der DAX eins Komma eins Prozent höher bei fünfundzwanzigtausendvierhundertvierundsechzig Punkten."},
+        {"cap": "Rückenwind kommt von der Wall Street, der Verfall an den Terminbörsen belastet nicht."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25175.51, "to": 25464.88, "dec": 1, "pct": 1.1, "abs": 289.37}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "MTU *−8,8 %* nach Interesse an Melrose",
+      "source": "**Xetra, Reuters** · Schluss Fr, 18.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "MTU Aero Engines verliert 8,8 Prozent und ist Schlusslicht im DAX.",
+         "tts": "MTU Aero Engines verliert acht Komma acht Prozent und ist Schlusslicht im DAX."},
+        {"cap": "MTU prüft ein Angebot für den britischen Konzern Melrose, Eigentümer von GKN Aerospace."},
+        {"cap": "Bester DAX-Wert ist Infineon mit einem Plus von 4,3 Prozent.",
+         "tts": "Bester DAX-Wert ist Infineon mit einem Plus von vier Komma drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "DAX · Freitag", "rows": [["Infineon", 4.3], ["MTU", -8.8]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "MTU hat Zeit bis zum *15. Januar*",
+      "source": "**Reuters** · 18.12.2026, britische Übernahmeregeln",
+      "lines": [
+        {"cap": "Die Finanzinvestoren Advent und Bain bieten bereits 8,79 Milliarden Pfund für Melrose.",
+         "tts": "Die Finanzinvestoren Advent und Bain bieten bereits acht Komma sieben neun Milliarden Pfund für Melrose."},
+        {"cap": "Nach britischem Recht muss MTU bis zum 15. Januar ein festes Angebot vorlegen oder verzichten.",
+         "tts": "Nach britischem Recht muss MTU bis zum fünfzehnten Januar ein festes Angebot vorlegen oder verzichten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 8.79, "dec": 2, "unit": "Mrd.", "sign": false, "color": "ink", "label": "**Advent, Bain** · Pfund für Melrose"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: DAX *leicht* im Plus",
+      "source": "**Xetra** · Handelskalender 2026",
+      "lines": [
+        {"cap": "Fazit: Der DAX schliesst die Woche leicht im Plus, bis Weihnachten bleiben drei Handelstage.",
+         "tts": "Fazit: Der DAX schliesst die Woche leicht im Plus, bis Weihnachten bleiben drei Handelstage."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3, "dec": 0, "unit": "Tage", "sign": false, "color": "ink", "label": "**Xetra** · Handelstage"}
+      ]
+    }
+  ],
+  "title": "DAX mit Wochenplus, MTU fällt nach Melrose-Interesse | Börse am Abend 20.12.",
+  "description": "Der DAX beendet die Woche vor Weihnachten 0,6 Prozent höher und schliesst am Freitag bei 25 464,9 Punkten. MTU Aero Engines verliert 8,8 Prozent, nachdem das Unternehmen ein Angebot für den britischen Konzern Melrose prüft. Bis Weihnachten bleiben an der Frankfurter Börse drei Handelstage.",
+  "tags": ["Börse", "DAX", "MTU Aero Engines", "Melrose", "Infineon", "Wochenbilanz", "Weihnachtswoche"]
+}
