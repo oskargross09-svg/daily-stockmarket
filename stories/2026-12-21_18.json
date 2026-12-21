@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 793,3", -0.1],
+    ["DAX", "25 713,9", 1.0],
+    ["Dow Jones", "49 789,7", 0.4],
+    ["Nasdaq", "25 112,7", 0.9],
+    ["EUR/CHF", "0,9265", -0.1],
+    ["USD/CHF", "0,8655", -0.4],
+    ["Gold", "3 641,40 $", -0.4],
+    ["Brent", "89,84 $", 0.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Wall Street": "Wol Striet",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Alphabet": "Alfabet",
+    "Nvidia": "Envidia",
+    "MTU": "M T U",
+    "Daimler Truck": "Daimler Trak",
+    "Holcim": "Holzim"
+  },
+  "scenes": [
+    {
+      "type": "hook", "dir": "up",
+      "headline": "Wall Street startet *fester*",
+      "source": "**Nasdaq, Reuters** · Mo, 21.12., 15:47 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Die Wall Street startet fester, der Nasdaq steigt zur Eröffnung 0,9 Prozent.",
+         "tts": "Guten Abend. Die Wall Street startet fester, der Nasdaq steigt zur Eröffnung null Komma neun Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.9, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq** · Eröffnung Mo"}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "Alphabet springt *4,7 %* höher",
+      "source": "**Nasdaq, Reuters** · Mo, 21.12., 15:47 Uhr",
+      "lines": [
+        {"cap": "Alphabet springt zum Start 4,7 Prozent nach oben.",
+         "tts": "Alphabet springt zum Start vier Komma sieben Prozent nach oben."},
+        {"cap": "Der Konzern erhält einen Cloud-Auftrag der US-Armee.",
+         "tts": "Der Konzern erhält einen Cloud Auftrag der U S Armee."},
+        {"cap": "Nvidia gewinnt 2 Prozent, Tesla 1,9 Prozent.",
+         "tts": "Nvidia gewinnt zwei Prozent, Tesla eins Komma neun Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Alphabet** · Eröffnung Mo"},
+        {"kind": "bars", "at": 2, "title": "US-Tech", "rows": [["Alphabet", 4.7], ["Nvidia", 2.0], ["Tesla", 1.9], ["Meta", 1.7]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "DAX steigt um *1,0 %*",
+      "source": "**Xetra** · Mo, 21.12., 15:42 Uhr",
+      "lines": [
+        {"cap": "In Frankfurt steigt der DAX am Nachmittag um 1,0 Prozent auf 25 714 Punkte.",
+         "tts": "In Frankfurt steigt der DAX am Nachmittag um ein Prozent auf fünfundzwanzigtausendsiebenhundertvierzehn Punkte."},
+        {"cap": "MTU Aero Engines legt 6,5 Prozent zu, Daimler Truck 5,3 Prozent.",
+         "tts": "M T U Aero Engines legt sechs Komma fünf Prozent zu, Daimler Truck fünf Komma drei Prozent."},
+        {"cap": "Vonovia verliert 2,1 Prozent.",
+         "tts": "Vonovia verliert zwei Komma eins Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Xetra · Frankfurt", "from": 25464.88, "to": 25713.90, "dec": 1, "pct": 1.0, "abs": 249.02},
+        {"kind": "bars", "at": 1, "title": "DAX-Gewinner", "rows": [["MTU", 6.49], ["Daimler Truck", 5.31], ["Airbus", 3.34]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "down",
+      "headline": "SMI leicht im *Minus*",
+      "source": "**SIX** · Mo, 21.12., 15:41 Uhr",
+      "lines": [
+        {"cap": "Der SMI notiert dagegen 0,1 Prozent tiefer bei 14 793 Punkten.",
+         "tts": "Der SMI notiert dagegen null Komma eins Prozent tiefer, bei vierzehntausendsiebenhundertdreiundneunzig Punkten."},
+        {"cap": "Novartis weitet das Minus auf 2,1 Prozent aus, Holcim gewinnt 1,4 Prozent.",
+         "tts": "Novartis weitet das Minus auf zwei Komma eins Prozent aus, Holcim gewinnt eins Komma vier Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14810.32, "to": 14793.29, "dec": 1, "pct": -0.1, "abs": -17.03},
+        {"kind": "bars", "at": 1, "title": "SMI-Bewegungen", "rows": [["Holcim", 1.42], ["Logitech", 1.28], ["Novartis", -2.11]]}
+      ]
+    },
+    {
+      "type": "fazit", "dir": "up",
+      "headline": "Fazit: Tech treibt *New York*",
+      "source": "**Nasdaq, Reuters** · Mo, 21.12., 15:47 Uhr",
+      "lines": [
+        {"cap": "Fazit: Technologiewerte treiben New York und Frankfurt, Zürich tritt an Ort."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.0, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Mo, 15:42 Uhr"}
+      ]
+    }
+  ],
+  "title": "Alphabet treibt Wall Street, DAX plus 1 %, SMI leicht tiefer | Börse am Abend 21.12.",
+  "description": "Die Wall Street eröffnet höher, angeführt von Alphabet mit einem Plus von 4,7 Prozent. Der DAX steigt am Nachmittag um 1,0 Prozent, getragen von MTU und Daimler Truck. Der SMI notiert leicht tiefer, weil Novartis das Minus auf 2,1 Prozent ausweitet.",
+  "tags": ["Börse", "Wall Street", "Alphabet", "DAX", "SMI", "Novartis", "Weihnachtswoche"]
+}
