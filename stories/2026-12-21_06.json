@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-21",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    [
+      "Nikkei",
+      "61 236,4",
+      1.2
+    ],
+    [
+      "Kospi",
+      "5 199,3",
+      1.0
+    ],
+    [
+      "S&P 500",
+      "7 301,3",
+      1.5
+    ],
+    [
+      "Dow Jones",
+      "49 574,6",
+      1.2
+    ],
+    [
+      "DAX",
+      "25 464,9",
+      1.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9276",
+      -0.3
+    ],
+    [
+      "Brent",
+      "90,71 $",
+      0.8
+    ],
+    [
+      "Gold",
+      "3 653,82 $",
+      -0.9
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "Wall Street": "Wol Striet",
+    "Kospi": "Kospi",
+    "Elizabeth Warren": "Elisabeth Worren",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "KI": "K I",
+    "Brent": "Brent"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Tokio startet mit *Plus* in die Woche",
+      "source": "**Kabutan, AFP** · Mo, 21.12., Mittag Tokio",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Die Börse in Tokio legt zum Wochenstart 1,2 Prozent zu.",
+          "tts": "Guten Morgen. Die Börse in Tokio legt zum Wochenstart eins Komma zwei Prozent zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Nikkei 225** · Mo, Mittag"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Nikkei über *61 000* Punkten",
+      "source": "**Kabutan, AFP** · Mo, 21.12., 03:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der Nikkei steigt bis zum Mittag auf 61 236 Punkte.",
+          "tts": "Der Nikkei steigt bis zum Mittag auf einundsechzigtausendzweihundertsechsunddreissig Punkte."
+        },
+        {
+          "cap": "Auch in Seoul geht es aufwärts: Der Kospi gewinnt 1 Prozent.",
+          "tts": "Auch in Seoul geht es aufwärts: Der Kospi gewinnt ein Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nikkei 225",
+          "sub": "Tokio",
+          "from": 60482.3,
+          "to": 61236.37,
+          "dec": 1,
+          "pct": 1.2,
+          "abs": 754.07
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street gibt *Rückenwind*",
+      "source": "**NYSE, Nasdaq** · Schluss Fr, 18.12., 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Am Freitag schloss der S&P 500 1,5 Prozent höher, der Nasdaq 1,9 Prozent.",
+          "tts": "Am Freitag schloss der S&P 500 eins Komma fünf Prozent höher, der Nasdaq eins Komma neun Prozent."
+        },
+        {
+          "cap": "Die US-Futures notieren am Morgen leicht im Plus.",
+          "tts": "Die U S Futures notieren am Morgen leicht im Plus."
+        },
+        {
+          "cap": "Öl der Sorte Brent verteuert sich am Morgen um 0,8 Prozent auf 90,71 Dollar.",
+          "tts": "Öl der Sorte Brent verteuert sich am Morgen um null Komma acht Prozent auf neunzig Dollar einundsiebzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Schluss Fr, 18.12.",
+          "rows": [
+            [
+              "Nasdaq",
+              1.9
+            ],
+            [
+              "S&P 500",
+              1.5
+            ],
+            [
+              "Dow",
+              1.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "US-Senat verschärft *Chip-Exporte*",
+      "source": "**US-Senat, Fox Business** · So, 20.12.",
+      "lines": [
+        {
+          "cap": "Der US-Senat beschliesst schärfere Exportkontrollen für KI-Chips nach China.",
+          "tts": "Der U S Senat beschliesst schärfere Exportkontrollen für K I-Chips nach China."
+        },
+        {
+          "cap": "Betroffen sind auch Maschinen zur Herstellung von Halbleitern."
+        },
+        {
+          "cap": "Das Repräsentantenhaus soll am Montag abstimmen, nötig ist eine Zweidrittelmehrheit."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Ein entscheidender Schritt nach vorn.“",
+          "who": "Elizabeth Warren",
+          "role": "US-Senatorin, Demokraten"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Asien zieht *mit*",
+      "source": "**Deutsche Börse, SIX** · Handelskalender 2026",
+      "lines": [
+        {
+          "cap": "Fazit: Asien folgt der Wall Street, bis Weihnachten bleiben drei Handelstage.",
+          "tts": "Fazit: Asien folgt der Wol Striet, bis Weihnachten bleiben drei Handelstage."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3,
+          "dec": 0,
+          "unit": "Tage",
+          "sign": false,
+          "color": "ink",
+          "label": "**Xetra, SIX** · bis Mi"
+        }
+      ]
+    }
+  ],
+  "title": "Nikkei steigt 1,2 %, US-Senat verschärft Chip-Exporte | Börse am Morgen 21.12.",
+  "description": "Die Börse in Tokio startet mit einem Plus von 1,2 Prozent in die Weihnachtswoche, der Nikkei steigt über 61 000 Punkte. Rückenwind kommt von der Wall Street, die am Freitag deutlich höher schloss. In Washington stimmt das Repräsentantenhaus am Montag über schärfere Exportkontrollen für KI-Chips nach China ab.",
+  "tags": [
+    "Börse",
+    "Nikkei",
+    "Wall Street",
+    "S&P 500",
+    "Chip-Exporte",
+    "China",
+    "Weihnachtswoche"
+  ]
+}
