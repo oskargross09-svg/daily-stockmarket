@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-21",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "49 799,8", 0.5],
+    ["S&P 500", "7 349,2", 0.7],
+    ["Nasdaq", "25 017,3", 0.5],
+    ["Anthropic", "", -4.2],
+    ["EUR/CHF", "0,9267", -0.1],
+    ["USD/CHF", "0,8663", -0.3],
+    ["Gold", "3 619,92 $", -1.0],
+    ["Brent", "90,57 $", 0.6]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Wall Street": "Wol Striet",
+    "Dow Jones": "Dau Dschouns",
+    "Anthropic": "Änthropik",
+    "Capital One": "Käpitel Wann",
+    "Cars.com": "Kars punkt kom",
+    "Viking": "Waiking",
+    "AbbVie": "Äbbwie"
+  },
+  "scenes": [
+    {
+      "type": "hook", "dir": "up",
+      "headline": "Wall Street schliesst *höher*",
+      "source": "**NYSE, AP** · Schluss Mo, 21.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Die Wall Street schliesst fester, der S&P 500 steigt 0,7 Prozent.",
+         "tts": "Guten Abend. Die Wall Street schliesst fester, der S&P 500 steigt null Komma sieben Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**S&P 500** · Schluss Mo"}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "Dow Jones knapp unter *50 000*",
+      "source": "**NYSE, Nasdaq** · Schluss Mo, 21.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Der Dow Jones gewinnt 0,5 Prozent auf 49 800 Punkte.",
+         "tts": "Der Dow Jones gewinnt null Komma fünf Prozent auf neunundvierzigtausendachthundert Punkte."},
+        {"cap": "Der Nasdaq Composite legt ebenfalls 0,5 Prozent zu.",
+         "tts": "Der Nasdaq Composite legt ebenfalls null Komma fünf Prozent zu."},
+        {"cap": "Anthropic verliert am ersten Tag im Nasdaq 100 4,2 Prozent.",
+         "tts": "Anthropic verliert am ersten Tag im Nasdaq hundert vier Komma zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Dow Jones", "sub": "Dow Jones Industrial Average", "from": 49574.63, "to": 49799.83, "dec": 1, "pct": 0.5, "abs": 225.20},
+        {"kind": "bars", "at": 1, "title": "Schluss Montag", "rows": [["S&P 500", 0.66], ["Nasdaq", 0.52], ["Dow", 0.45], ["Anthropic", -4.2]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "Cars.com springt *32 %* höher",
+      "source": "**NYSE, Capital One** · Schluss Mo, 21.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Capital One will Cars.com für 17 Dollar je Aktie in bar übernehmen.",
+         "tts": "Capital One will Cars.com für siebzehn Dollar je Aktie in bar übernehmen."},
+        {"cap": "Der Kaufpreis liegt bei rund 993 Millionen Dollar, die Aktie steigt 32 Prozent.",
+         "tts": "Der Kaufpreis liegt bei rund neunhundertdreiundneunzig Millionen Dollar, die Aktie steigt zweiunddreissig Prozent."},
+        {"cap": "Viking Therapeutics fällt dagegen knapp 28 Prozent.",
+         "tts": "Viking Therapeutics fällt dagegen knapp achtundzwanzig Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 17, "dec": 0, "unit": "$", "sign": false, "color": "ink", "label": "**Capital One** · Angebot je Aktie"},
+        {"kind": "bars", "at": 1, "title": "Grösste Bewegungen", "rows": [["Cars.com", 32.0], ["AbbVie", 0.8], ["Viking", -28.0]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "down",
+      "headline": "US-Rendite wieder über *5 %*",
+      "source": "**CNBC** · Mo, 21.12., Schluss US-Anleihen",
+      "lines": [
+        {"cap": "Die Rendite zehnjähriger US-Staatsanleihen steigt auf 5,02 Prozent.",
+         "tts": "Die Rendite zehnjähriger U S Staatsanleihen steigt auf fünf Komma null zwei Prozent."},
+        {"cap": "Anleger erwarten am Mittwoch die PCE-Inflationsdaten für November.",
+         "tts": "Anleger erwarten am Mittwoch die P C E Inflationsdaten für November."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 5.02, "dec": 2, "unit": "%", "sign": false, "color": "down", "label": "**US-Rendite 10 J.** · Mo, 21.12."}
+      ]
+    },
+    {
+      "type": "fazit", "dir": "up",
+      "headline": "Fazit: Gewinne vor *Inflationsdaten*",
+      "source": "**Nasdaq** · Schluss Mo, 21.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Fazit: Die Wall Street legt zu, der Blick richtet sich nun auf die Inflation."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq Composite** · Schluss Mo"}
+      ]
+    }
+  ],
+  "title": "Wall Street fester, Cars.com plus 32 %, US-Rendite über 5 % | Börse in der Nacht 21.12.",
+  "description": "Die Wall Street schliesst am Montag höher, der S&P 500 gewinnt 0,7 Prozent. Cars.com springt nach einem Übernahmeangebot von Capital One 32 Prozent, Anthropic verliert am ersten Tag im Nasdaq 100 4,2 Prozent. Die Rendite zehnjähriger US-Staatsanleihen steigt vor den Inflationsdaten vom Mittwoch wieder über 5 Prozent.",
+  "tags": ["Börse", "Wall Street", "S&P 500", "Dow Jones", "Cars.com", "Anthropic", "Zinsen"]
+}
