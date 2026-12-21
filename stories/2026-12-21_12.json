@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    ["SMI", "14 763,2", -0.3],
+    ["DAX", "25 663,7", 0.8],
+    ["Novartis", "127,90", -1.7],
+    ["EUR/CHF", "0,9270", -0.1],
+    ["USD/CHF", "0,8679", 0.0],
+    ["Gold", "3 645,49 $", -0.3],
+    ["Brent", "89,52 $", -0.6],
+    ["Bitcoin", "45 216,61 $", -0.7]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Wall Street": "Wol Striet",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "ABB": "A B B",
+    "Logitech": "Lodschitek",
+    "Ianalumab": "Janalumab",
+    "Nestlé": "Nestle"
+  },
+  "scenes": [
+    {
+      "type": "hook", "dir": "down",
+      "headline": "Novartis bremst den *SMI*",
+      "source": "**SIX, cash.ch** · Mo, 21.12., 11:20 Uhr",
+      "lines": [
+        {"cap": "Guten Tag. Der SMI notiert am Mittag 0,3 Prozent tiefer, gebremst von Novartis.",
+         "tts": "Guten Tag. Der SMI notiert am Mittag null Komma drei Prozent tiefer, gebremst von Novartis."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.3, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**SMI** · Mo, 11:20 Uhr"}
+      ]
+    },
+    {
+      "type": "news", "dir": "down",
+      "headline": "Novartis-Studie verfehlt ihr *Ziel*",
+      "source": "**SIX, Dow Jones Newswires** · Mo, 21.12., 11:20 Uhr",
+      "lines": [
+        {"cap": "Novartis verliert 1,7 Prozent auf 127,90 Franken.",
+         "tts": "Novartis verliert eins Komma sieben Prozent, auf hundertsiebenundzwanzig Franken neunzig."},
+        {"cap": "Das Mittel Ianalumab erreicht in einer Phase-3-Studie sein Hauptziel nicht.",
+         "tts": "Das Mittel Ianalumab erreicht in einer Phase drei Studie sein Hauptziel nicht."},
+        {"cap": "Auch Nestlé gibt 0,9 Prozent nach.",
+         "tts": "Auch Nestlé gibt null Komma neun Prozent nach."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Novartis", "sub": "NOVN · SIX", "from": 130.05, "to": 127.90, "dec": 2, "pct": -1.7, "abs": -2.15, "absDec": 2, "absUnit": "Fr."},
+        {"kind": "bars", "at": 2, "title": "SMI-Verlierer", "rows": [["Novartis", -1.65], ["Nestlé", -0.88], ["Roche", -0.25]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "Kudelski steigt über *10 %*",
+      "source": "**SIX, cash.ch** · Mo, 21.12., 11:20 Uhr",
+      "lines": [
+        {"cap": "Gegen den Trend springt Kudelski um 10,3 Prozent nach oben.",
+         "tts": "Gegen den Trend springt Kudelski um zehn Komma drei Prozent nach oben."},
+        {"cap": "Bei den Blue Chips gewinnt Logitech 1,6 Prozent, ABB 1,0 Prozent.",
+         "tts": "Bei den Blue Chips gewinnt Logitech eins Komma sechs Prozent, A B B ein Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Gewinner", "rows": [["Kudelski", 10.29], ["Logitech", 1.64], ["ABB", 0.98]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "DAX legt *0,8 %* zu",
+      "source": "**Xetra, cash.ch** · Mo, 21.12., 11:20 Uhr",
+      "lines": [
+        {"cap": "In Frankfurt steigt der DAX um 0,8 Prozent auf 25 664 Punkte.",
+         "tts": "In Frankfurt steigt der DAX um null Komma acht Prozent auf fünfundzwanzigtausendsechshundertvierundsechzig Punkte."},
+        {"cap": "Die US-Futures deuten auf eine höhere Eröffnung der Wall Street um 15:30 Uhr.",
+         "tts": "Die U S Futures deuten auf eine höhere Eröffnung der Wall Street um fünfzehn Uhr dreissig."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Xetra · Frankfurt", "from": 25464.88, "to": 25663.68, "dec": 1, "pct": 0.8, "abs": 198.8}
+      ]
+    },
+    {
+      "type": "fazit", "dir": "flat",
+      "headline": "Fazit: Pharma bremst *Zürich*",
+      "source": "**SIX** · Mo, 21.12., 11:20 Uhr",
+      "lines": [
+        {"cap": "Fazit: Pharmawerte belasten Zürich, Technologiewerte stützen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -1.7, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Novartis** · Mo, 11:20 Uhr"}
+      ]
+    }
+  ],
+  "title": "Novartis-Studie bremst SMI, DAX legt 0,8 % zu | Börse am Mittag 21.12.",
+  "description": "Der SMI notiert am Mittag 0,3 Prozent tiefer, weil Novartis nach einer gescheiterten Phase-3-Studie mit Ianalumab 1,7 Prozent verliert. Kudelski, Logitech und ABB legen zu. In Frankfurt steigt der DAX um 0,8 Prozent, die US-Futures deuten auf eine höhere Eröffnung.",
+  "tags": ["Börse", "SMI", "Novartis", "DAX", "Kudelski", "Weihnachtswoche"]
+}
