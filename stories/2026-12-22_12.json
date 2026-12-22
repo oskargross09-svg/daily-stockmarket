@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-22",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "14 916,5", 0.7],
+    ["DAX", "26 028,0", 0.9],
+    ["Dow-Futures", "", 0.2],
+    ["Nasdaq-Futures", "", -1.0],
+    ["EUR/CHF", "0,9262", -0.1],
+    ["Gold", "3 596 $", -0.6],
+    ["Bitcoin", "45 050 $", 0.6]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "BKW": "B K W",
+    "Amrize": "Amreis",
+    "Elliott": "Elliot",
+    "Swiss Life": "Swiss Leif",
+    "Nasdaq": "Nasdäk",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Elliott steigt bei *Amrize* ein",
+      "source": "**SIX** · Stand Di, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Der aktivistische Investor Elliott steigt bei Amrize ein, die Aktie springt an die SMI-Spitze."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Amrize** · Di, 10:30 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Elliott sieht *Potenzial* bei Amrize",
+      "source": "**SIX, Investing.com** · Stand Di, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Elliott bezeichnet sich als einen der grössten Aktionäre des Zementherstellers."
+        },
+        {
+          "cap": "Der Hedgefonds hält die Aktie für unterbewertet und will mit der Führung das Gespräch suchen."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI-Gewinner", "rows": [["Amrize", 4.52], ["Swiss Life", 1.58], ["Nestlé", 1.38]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "BKW fällt nach *Gewinnwarnung*",
+      "source": "**SIX, AWP** · Stand Di, 09:35 Uhr",
+      "lines": [
+        {
+          "cap": "BKW senkt das Ziel für das Betriebsergebnis auf 490 bis 550 Millionen Franken.",
+          "tts": "B K W senkt das Ziel für das Betriebsergebnis auf vierhundertneunzig bis fünfhundertfünfzig Millionen Franken."
+        },
+        {
+          "cap": "Bisher waren 650 bis 750 Millionen geplant, die Aktie fällt auf ein Jahrestief.",
+          "tts": "Bisher waren sechshundertfünfzig bis siebenhundertfünfzig Millionen geplant, die Aktie fällt auf ein Jahrestief."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -8.9, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**BKW** · Di, 09:35 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI und DAX *im Plus*",
+      "source": "**SIX, Xetra, Yahoo Finance** · Stand Di, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steigt bis 11:15 Uhr 0,7 Prozent auf 14 916 Punkte.",
+          "tts": "Der SMI steigt bis elf Uhr fünfzehn null Komma sieben Prozent auf vierzehntausendneunhundertsechzehn Punkte."
+        },
+        {
+          "cap": "Der DAX notiert 0,9 Prozent höher über 26 000 Punkten.",
+          "tts": "Der DAX notiert null Komma neun Prozent höher über sechsundzwanzigtausend Punkten."
+        },
+        {
+          "cap": "Die US-Futures sind gemischt, um 16 Uhr folgt das US-Konsumentenvertrauen.",
+          "tts": "Die U S Futures sind gemischt, um sechzehn Uhr folgt das U S Konsumentenvertrauen."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 14815.49, "to": 14916.50, "dec": 1, "pct": 0.7, "abs": 101.01},
+        {"kind": "bars", "at": 1, "title": "Leitindizes", "rows": [["SMI", 0.68], ["DAX", 0.93]]},
+        {"kind": "bars", "at": 2, "title": "US-Futures", "rows": [["Dow", 0.23], ["S&P 500", -0.25], ["Nasdaq", -0.96]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: *Elliott* beflügelt Amrize",
+      "source": "**SIX** · Stand Di, 11:15 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Elliott treibt Amrize an, der SMI hält am Mittag ein solides Plus."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Di, 11:15 Uhr"}
+      ]
+    }
+  ],
+  "title": "Elliott steigt bei Amrize ein, BKW mit Gewinnwarnung | Börse am Mittag 22.12.",
+  "description": "Der aktivistische Investor Elliott steigt bei Amrize ein, die Aktie führt den SMI mit rund 4,5 Prozent an. BKW senkt das Ziel für das Betriebsergebnis deutlich, die Aktie fällt auf ein Jahrestief. Der SMI steigt bis zum Mittag 0,7 Prozent, der DAX notiert über 26 000 Punkten.",
+  "tags": ["Börse", "SMI", "DAX", "Amrize", "Elliott", "BKW", "Aktien Schweiz"]
+}
