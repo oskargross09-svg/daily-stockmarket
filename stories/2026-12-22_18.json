@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-22",
+  "edition": "18",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "14 942,6",
+      0.9
+    ],
+    [
+      "DAX",
+      "25 939,9",
+      0.6
+    ],
+    [
+      "Nasdaq",
+      "24 737,4",
+      -1.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9253",
+      -0.2
+    ],
+    [
+      "Gold",
+      "3 601 $",
+      -0.5
+    ],
+    [
+      "Brent",
+      "93,60 $",
+      3.3
+    ],
+    [
+      "Bitcoin",
+      "45 350 $",
+      0.8
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nasdaq": "Nasdäk",
+    "Nvidia": "Enn Vidia",
+    "AMD": "A M D",
+    "Infineon": "Infineon",
+    "S&P 500": "S und P fünfhundert",
+    "Dow": "Dau"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Chipgesetz drückt die *Nasdaq*",
+      "source": "**Nasdaq, Reuters** · Eröffnung Di, 15:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Das neue US-Chipgesetz belastet die Wall Street, die Nasdaq startet deutlich tiefer.",
+          "tts": "Guten Abend. Das neue U S Chipgesetz belastet die Wall Street, die Nasdaq startet deutlich tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq** · Eröffnung Di"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Chipwerte zur Eröffnung *unter Druck*",
+      "source": "**NYSE, Nasdaq, Reuters** · Eröffnung Di, 15:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der Kongress verschärft die Exportkontrollen für KI-Chips nach China.",
+          "tts": "Der Kongress verschärft die Exportkontrollen für K I Chips nach China."
+        },
+        {
+          "cap": "Chipwerte wie Nvidia und AMD geben deutlich nach."
+        },
+        {
+          "cap": "Der S&P 500 verliert zum Start 0,5 Prozent, der Dow Jones hält sich knapp unverändert.",
+          "tts": "Der S und P fünfhundert verliert zum Start null Komma fünf Prozent, der Dow Jones hält sich knapp unverändert."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 25017.28,
+          "to": 24737.41,
+          "dec": 1,
+          "pct": -1.1,
+          "abs": -279.87
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "Wall Street · Eröffnung",
+          "rows": [
+            [
+              "S&P 500",
+              -0.48
+            ],
+            [
+              "Nasdaq",
+              -1.12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Konsumlaune in den USA *sinkt*",
+      "source": "**Conference Board** · Di, 16:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Konsumlaune in den USA sinkt: Der Index fällt um 10,2 Punkte auf 92,2.",
+          "tts": "Die Konsumlaune in den U S A sinkt: Der Index fällt um zehn Komma zwei Punkte auf zweiundneunzig Komma zwei."
+        },
+        {
+          "cap": "Erwartet waren 101,5 Punkte.",
+          "tts": "Erwartet waren hunderteins Komma fünf."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 92.2,
+          "dec": 1,
+          "unit": "",
+          "sign": false,
+          "color": "down",
+          "label": "**Konsumentenvertrauen** · Dezember"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI und DAX schliessen *im Plus*",
+      "source": "**SIX, Xetra, dpa-AFX** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schliesst 0,9 Prozent höher bei 14 943 Punkten.",
+          "tts": "Der SMI schliesst null Komma neun Prozent höher bei vierzehntausendneunhundertdreiundvierzig Punkten."
+        },
+        {
+          "cap": "Der DAX steigt 0,6 Prozent auf 25 940 Punkte, zum vierten Mal in Folge.",
+          "tts": "Der DAX steigt null Komma sechs Prozent auf fünfundzwanzigtausendneunhundertvierzig Punkte, zum vierten Mal in Folge."
+        },
+        {
+          "cap": "Infineon ist mit minus 2,3 Prozent Schlusslicht im DAX.",
+          "tts": "Infineon ist mit minus zwei Komma drei Prozent Schlusslicht im DAX."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14815.49,
+          "to": 14942.61,
+          "dec": 1,
+          "pct": 0.9,
+          "abs": 127.12
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25786.97,
+          "to": 25939.93,
+          "dec": 1,
+          "pct": 0.6,
+          "abs": 152.96
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "Schluss in %",
+          "rows": [
+            [
+              "SMI",
+              0.86
+            ],
+            [
+              "DAX",
+              0.59
+            ],
+            [
+              "Infineon",
+              -2.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Europa fest, *US-Tech* schwach",
+      "source": "**SIX, Nasdaq** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Europa hält die Weihnachtsrally, an der Wall Street bremst das Chipgesetz die Techwerte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Schluss Di"
+        }
+      ]
+    }
+  ],
+  "title": "Chipgesetz drückt Nasdaq, SMI und DAX im Plus | Börse am Abend 22.12.",
+  "description": "Ein neues US-Gesetz zu Exportkontrollen für KI-Chips belastet die Wall Street: Die Nasdaq startet 1,1 Prozent tiefer, Chipwerte wie Nvidia und AMD geben nach. Das US-Konsumentenvertrauen fällt im Dezember auf 92,2 Punkte. In Europa schliessen SMI und DAX dagegen im Plus, Infineon ist Schlusslicht im DAX.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Nasdaq",
+    "Nvidia",
+    "Chipgesetz",
+    "Konsumentenvertrauen"
+  ]
+}
