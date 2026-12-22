@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-22",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow Jones",
+      "49 781,2",
+      -0.0
+    ],
+    [
+      "S&P 500",
+      "7 318,1",
+      -0.4
+    ],
+    [
+      "Nasdaq",
+      "24 746,0",
+      -1.1
+    ],
+    [
+      "Russell 2000",
+      "2 676,9",
+      -0.7
+    ],
+    [
+      "Brent",
+      "93,90 $",
+      3.6
+    ],
+    [
+      "Gold",
+      "3 596,10 $",
+      -0.6
+    ],
+    [
+      "KB Home",
+      "",
+      -4.4
+    ]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Brent": "Brent",
+    "Cadence": "Kädenss",
+    "KB Home": "Kej Bi Houm",
+    "Synopsys": "Sinopsis"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Ölpreis springt *3,6 %* höher",
+      "source": "**ICE, finanzen.ch** · Schluss Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der Ölpreis steigt kräftig: Brent schliesst 3,6 Prozent höher bei 93,90 Dollar.",
+          "tts": "Guten Abend. Der Ölpreis steigt kräftig: Brent schliesst drei Komma sechs Prozent höher bei dreiundneunzig Dollar neunzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Brent** · Schluss Di"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Spannungen am Golf treiben *Öl*",
+      "source": "**ICE, finanzen.ch** · Schluss Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Grund sind die Spannungen am Persischen Golf."
+        },
+        {
+          "cap": "An der Wall Street gewinnen Energiewerte, der Sektor steigt 1,5 Prozent.",
+          "tts": "An der Wall Street gewinnen Energiewerte, der Sektor steigt eins Komma fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Brent",
+          "sub": "Rohöl, Dollar je Fass",
+          "from": 90.61,
+          "to": 93.9,
+          "dec": 2,
+          "unit": "$",
+          "absUnit": "$",
+          "absDec": 2,
+          "pct": 3.6,
+          "abs": 3.29
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Nasdaq schliesst *1,1 %* tiefer",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Di, 22.12., 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Nasdaq schliesst 1,1 Prozent tiefer bei 24 746 Punkten.",
+          "tts": "Die Nasdaq schliesst eins Komma eins Prozent tiefer bei vierundzwanzigtausendsiebenhundertsechsundvierzig Punkten."
+        },
+        {
+          "cap": "Der S&P 500 verliert 0,4 Prozent, der Dow Jones schliesst knapp unverändert.",
+          "tts": "Der S und P fünfhundert verliert null Komma vier Prozent, der Dow Jones schliesst knapp unverändert."
+        },
+        {
+          "cap": "Nach dem Chip-Exportgesetz fällt Cadence um 13,9 Prozent.",
+          "tts": "Nach dem Chip Exportgesetz fällt Cadence um dreizehn Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 25017.28,
+          "to": 24745.98,
+          "dec": 1,
+          "pct": -1.1,
+          "abs": -271.3
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Schluss Dienstag",
+          "rows": [
+            [
+              "Dow",
+              -0.04
+            ],
+            [
+              "S&P 500",
+              -0.42
+            ],
+            [
+              "Nasdaq",
+              -1.08
+            ]
+          ]
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "Chip-Software",
+          "rows": [
+            [
+              "Synopsys",
+              -10.7
+            ],
+            [
+              "Cadence",
+              -13.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "KB Home verfehlt die *Erwartungen*",
+      "source": "**KB Home, Benzinga** · nachbörslich Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Der US-Hausbauer KB Home verdient 1,07 Dollar je Aktie, erwartet waren 1,23.",
+          "tts": "Der U S Hausbauer KB Home verdient einen Dollar sieben je Aktie, erwartet war ein Dollar dreiundzwanzig."
+        },
+        {
+          "cap": "Die Neubestellungen sinken um 24 Prozent.",
+          "tts": "Die Neubestellungen sinken um vierundzwanzig Prozent."
+        },
+        {
+          "cap": "Die Aktie fällt nachbörslich 4,4 Prozent.",
+          "tts": "Die Aktie fällt nachbörslich vier Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -24,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**KB Home** · Neubestellungen Q4"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Öl teurer, *Tech* schwächer",
+      "source": "**ICE, Nasdaq** · Schluss Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Öl verteuert sich, Techwerte geben nach, die Wall Street schliesst leicht tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq** · Schluss Di"
+        }
+      ]
+    }
+  ],
+  "title": "Ölpreis steigt 3,6 %, Nasdaq schliesst tiefer | Börse in der Nacht 22.12.",
+  "description": "Brent steigt wegen der Spannungen am Persischen Golf um 3,6 Prozent auf 93,90 Dollar. An der Wall Street schliesst die Nasdaq 1,1 Prozent tiefer, Chip-Software wie Cadence und Synopsys fällt nach dem neuen Exportgesetz deutlich. Der Hausbauer KB Home verfehlt nachbörslich die Gewinnerwartungen.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nasdaq",
+    "Ölpreis",
+    "Brent",
+    "KB Home",
+    "Dow Jones"
+  ]
+}
