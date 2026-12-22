@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-22",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "Kospi",
+      "5 197,0",
+      -1.8
+    ],
+    [
+      "Nikkei",
+      "61 489,3",
+      0.1
+    ],
+    [
+      "DAX",
+      "25 787,0",
+      1.3
+    ],
+    [
+      "SMI",
+      "14 808,8",
+      -0.0
+    ],
+    [
+      "EUR/CHF",
+      "0,9277",
+      -0.2
+    ],
+    [
+      "Gold",
+      "3 627 $",
+      0.2
+    ],
+    [
+      "Brent",
+      "90,73 $",
+      0.1
+    ],
+    [
+      "Bitcoin",
+      "45 031 $",
+      0.0
+    ]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Wall Street": "Wol Striet",
+    "Kospi": "Kospi",
+    "SK Hynix": "S K Heinix",
+    "Samsung": "Samsung",
+    "Tokyo Electron": "Tokio Elektron",
+    "Kokusai Electric": "Kokusai Elektrik",
+    "DAX": "Dax",
+    "SMI": "S M I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Chipgesetz belastet *Asien*",
+      "source": "**Börse Seoul** · Stand Di, 11:50 Uhr Ortszeit",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Ein neues US-Gesetz zu Chip-Exporten belastet Asiens Halbleiteraktien.",
+          "tts": "Guten Morgen. Ein neues U S Gesetz zu Tschip-Exporten belastet Asiens Halbleiteraktien."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -4.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SK Hynix** · Di, 11:50 Uhr Seoul"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kongress verschärft *Chip-Exporte*",
+      "source": "**US-Repräsentantenhaus, Reuters** · Mo, 21.12.",
+      "lines": [
+        {
+          "cap": "Das US-Repräsentantenhaus beschliesst mit 331 zu 0 Stimmen schärfere Exportkontrollen für Chips.",
+          "tts": "Das U S Repräsentantenhaus beschliesst mit dreihunderteinunddreissig zu null Stimmen schärfere Exportkontrollen für Tschips."
+        },
+        {
+          "cap": "Der Senat hat bereits zugestimmt, nun muss Präsident Trump unterschreiben."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 331,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Ja-Stimmen** · keine Gegenstimme"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Kospi fällt *1,8 %*",
+      "source": "**Börse Seoul, Börse Tokio** · Stand Di, Mittag Ortszeit",
+      "lines": [
+        {
+          "cap": "In Seoul verliert der Kospi bis zum Mittag 1,8 Prozent, SK Hynix fällt 4,5 Prozent.",
+          "tts": "In Seoul verliert der Kospi bis zum Mittag eins Komma acht Prozent, SK Hynix fällt vier Komma fünf Prozent."
+        },
+        {
+          "cap": "In Tokio verliert Tokyo Electron 2,3 Prozent.",
+          "tts": "In Tokio verliert Tokyo Electron zwei Komma drei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Kospi",
+          "sub": "Korea Composite Index",
+          "from": 5290.34,
+          "to": 5196.99,
+          "dec": 1,
+          "pct": -1.8,
+          "abs": -93.35
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Chipwerte Asien",
+          "rows": [
+            [
+              "SK Hynix",
+              -4.49
+            ],
+            [
+              "Samsung",
+              -2.69
+            ],
+            [
+              "Tokyo Electron",
+              -2.28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX-Futures im *Plus*",
+      "source": "**Xetra, SIX, Reuters** · Schluss Mo / Futures Di",
+      "lines": [
+        {
+          "cap": "Gestern schliesst die Wall Street fester, der S&P 500 gewinnt 0,7 Prozent.",
+          "tts": "Gestern schliesst die Wall Street fester, der S&P 500 gewinnt null Komma sieben Prozent."
+        },
+        {
+          "cap": "Der DAX steigt 1,3 Prozent, der SMI schliesst praktisch unverändert.",
+          "tts": "Der DAX steigt eins Komma drei Prozent, der SMI schliesst praktisch unverändert."
+        },
+        {
+          "cap": "Die DAX-Futures notieren heute früh 0,4 Prozent höher.",
+          "tts": "Die DAX Futures notieren heute früh null Komma vier Prozent höher."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Schluss Montag",
+          "rows": [
+            [
+              "S&P 500",
+              0.66
+            ],
+            [
+              "DAX",
+              1.26
+            ],
+            [
+              "SMI",
+              0.0
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": 0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX-Futures** · Di früh"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: *Chipgesetz* prägt den Handel",
+      "source": "**Börse Seoul, Reuters** · Stand Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Das Chipgesetz belastet Asien, für Europa deuten die Futures auf einen festeren Start.",
+          "tts": "Fazit: Das Tschipgesetz belastet Asien, für Europa deuten die Futures auf einen festeren Start."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.8,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Kospi** · Di, Mittag Seoul"
+        }
+      ]
+    }
+  ],
+  "title": "US-Chipgesetz belastet Asiens Chipwerte, Kospi minus 1,8 % | Börse am Morgen 22.12.",
+  "description": "Das US-Repräsentantenhaus verabschiedet ein Gesetz zur Exportkontrolle von Chips mit 331 zu 0 Stimmen, nun muss Präsident Trump unterschreiben. In Seoul fällt der Kospi bis zum Mittag 1,8 Prozent, SK Hynix verliert 4,5 Prozent. In Europa deuten die DAX-Futures nach dem Plus vom Montag auf einen festeren Start.",
+  "tags": [
+    "Börse",
+    "Aktien",
+    "Chips",
+    "Exportkontrolle",
+    "Kospi",
+    "DAX",
+    "SMI",
+    "SK Hynix"
+  ]
+}
