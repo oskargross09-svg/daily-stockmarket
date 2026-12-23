@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-23",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Hang Seng", "22 707", 2.1],
+    ["Nikkei", "60 240", -1.3],
+    ["Nasdaq", "24 746,0", -1.1],
+    ["S&P 500", "7 318,1", -0.4],
+    ["SMI", "14 931,5", 0.8],
+    ["DAX", "25 939,9", 0.6],
+    ["Gold", "3 607,30 $", -0.8],
+    ["Brent", "93,90 $", 3.6]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Wall Street": "Wol Striet",
+    "Dow Jones": "Dau Dschouns",
+    "Tencent": "Tenssent",
+    "Tokyo Electron": "Tokio Elektron",
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "PCE": "P C E",
+    "KI": "K I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Hang Seng steigt *2,1 %*",
+      "source": "**HKEX, The Standard** · Stand Mi, Mittag Hongkong",
+      "lines": [
+        {
+          "cap": "Guten Morgen. In Hongkong steigt der Hang Seng bis zum Mittag 2,1 Prozent.",
+          "tts": "Guten Morgen. In Hongkong steigt der Hang Seng bis zum Mittag zwei Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Hang Seng** · Mi, Mittag Hongkong"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Trump lässt *Chipgesetz* offen",
+      "source": "**Reuters** · Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Der US-Kongress will den Verkauf moderner KI-Chips nach China verbieten.",
+          "tts": "Der U S Kongress will den Verkauf moderner K I Tschips nach China verbieten."
+        },
+        {
+          "cap": "Präsident Donald Trump lässt offen, ob er das Gesetz unterschreibt."
+        },
+        {
+          "cap": "In Hongkong gewinnen Tencent 4,9 und Alibaba 3,9 Prozent.",
+          "tts": "In Hongkong gewinnen Tencent vier Komma neun und Alibaba drei Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "statement", "at": 0, "quote": "„We'll see. I'm looking at it now. I just got it.“", "who": "Donald Trump", "role": "US-Präsident"},
+        {"kind": "bars", "at": 2, "title": "Hongkong, Mittag", "rows": [["Tencent", 4.9], ["Alibaba", 3.9]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Tokio und Nasdaq im *Minus*",
+      "source": "**Börse Tokio, Nasdaq, NYSE** · Mi früh / Schluss Di",
+      "lines": [
+        {
+          "cap": "In Tokio fällt der Nikkei 1,3 Prozent, Chipwerte wie Tokyo Electron geben nach.",
+          "tts": "In Tokio fällt der Nikkei eins Komma drei Prozent, Tschipwerte wie Tokyo Electron geben nach."
+        },
+        {
+          "cap": "An der Wall Street schloss die Nasdaq gestern 1,1 Prozent tiefer, der S&P 500 verlor 0,4 Prozent.",
+          "tts": "An der Wall Street schloss die Nasdaq gestern eins Komma eins Prozent tiefer, der S&P 500 verlor null Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Asien, Mittwoch", "rows": [["Hang Seng", 2.1], ["Kospi", 0.5], ["Nikkei", -1.3]]},
+        {"kind": "bars", "at": 1, "title": "Schluss Dienstag", "rows": [["Dow", -0.04], ["S&P 500", -0.42], ["Nasdaq", -1.08]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Europa vor *Weihnachten* fester",
+      "source": "**SIX, Xetra, Reuters** · Schluss Di / Futures Mi",
+      "lines": [
+        {
+          "cap": "Gestern schloss der SMI 0,8 Prozent höher, der DAX gewann 0,6 Prozent.",
+          "tts": "Gestern schloss der SMI null Komma acht Prozent höher, der DAX gewann null Komma sechs Prozent."
+        },
+        {
+          "cap": "Die Futures auf europäische Aktien steigen heute früh 0,4 Prozent.",
+          "tts": "Die Futures auf europäische Aktien steigen heute früh null Komma vier Prozent."
+        },
+        {
+          "cap": "Um 14.30 Uhr folgen die US-Inflationsdaten PCE.",
+          "tts": "Um vierzehn Uhr dreissig folgen die U S Inflationsdaten P C E."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss Dienstag", "rows": [["SMI", 0.78], ["DAX", 0.59]]},
+        {"kind": "kennzahl", "at": 1, "value": 0.4, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Futures Europa** · Mi früh"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Hongkong zieht *an*",
+      "source": "**HKEX, Reuters** · Stand Mi, 23.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Trumps Zögern stützt Hongkong, Europa dürfte freundlich starten."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Hang Seng** · Mi, Mittag"}
+      ]
+    }
+  ],
+  "title": "Trump zögert beim Chipgesetz, Hang Seng steigt 2,1 % | Börse am Morgen 23.12.",
+  "description": "US-Präsident Trump lässt offen, ob er das Gesetz gegen KI-Chip-Exporte nach China unterschreibt. In Hongkong steigt der Hang Seng bis zum Mittag 2,1 Prozent, Tokio und die Nasdaq liegen im Minus. Europa dürfte nach Gewinnen bei SMI und DAX freundlich in den letzten Handelstag vor Weihnachten starten.",
+  "tags": ["Börse", "Hang Seng", "Nikkei", "Chipgesetz", "Trump", "SMI", "DAX", "Nasdaq"]
+}
