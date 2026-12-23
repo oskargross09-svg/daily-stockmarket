@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-23",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 097,5",
+      1.1
+    ],
+    [
+      "DAX",
+      "26 315,5",
+      1.4
+    ],
+    [
+      "Dow Jones",
+      "49 970",
+      0.4
+    ],
+    [
+      "Brent",
+      "90,55 $",
+      -3.5
+    ],
+    [
+      "Gold",
+      "3 576 $",
+      -0.7
+    ],
+    [
+      "EUR/CHF",
+      "0,9245",
+      -0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8668",
+      0.2
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nestlé": "Nestle",
+    "Klingelnberg": "Klingelnberg",
+    "Siemens Energy": "Siemens Enerdschi",
+    "PCE": "P C E",
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschons"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Weihnachtsrally hebt den *SMI*",
+      "source": "**SIX, cash.ch** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Am letzten Handelstag vor Weihnachten schliesst der SMI 1,1 Prozent höher.",
+          "tts": "Guten Abend. Am letzten Handelstag vor Weihnachten schliesst der SMI eins Komma eins Prozent höher."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Schluss Mi"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*19 von 20* SMI-Titeln steigen",
+      "source": "**SIX, Dow Jones Newswires** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schliesst bei 15 097 Punkten, 19 von 20 Titeln legen zu.",
+          "tts": "Der SMI schliesst bei fünfzehntausendsiebenundneunzig Punkten, neunzehn von zwanzig Titeln legen zu."
+        },
+        {
+          "cap": "Holcim führt mit plus 1,8 Prozent, Roche gewinnt 1,4 und Nestlé 1,1 Prozent.",
+          "tts": "Holcim führt mit plus eins Komma acht Prozent, Roche gewinnt eins Komma vier und Nestlé eins Komma eins Prozent."
+        },
+        {
+          "cap": "Klingelnberg springt nach einem Kaufangebot um 21 Prozent.",
+          "tts": "Klingelnberg springt nach einem Kaufangebot um einundzwanzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14931.54,
+          "to": 15097.45,
+          "dec": 1,
+          "pct": 1.1,
+          "abs": 165.91
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Gewinner",
+          "rows": [
+            [
+              "Holcim",
+              1.8
+            ],
+            [
+              "Roche",
+              1.4
+            ],
+            [
+              "Nestlé",
+              1.1
+            ],
+            [
+              "Novartis",
+              0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX steigt zum *fünften* Mal in Folge",
+      "source": "**Xetra, dpa-AFX, cash.ch** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX steigt 1,4 Prozent auf 26 316 Punkte, der fünfte Gewinntag in Folge.",
+          "tts": "Der DAX steigt eins Komma vier Prozent auf sechsundzwanzigtausenddreihundertsechzehn Punkte, der fünfte Gewinntag in Folge."
+        },
+        {
+          "cap": "Siemens Energy gehört mit rund 3 Prozent zu den stärksten Werten.",
+          "tts": "Siemens Energy gehört mit rund drei Prozent zu den stärksten Werten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 25939.93,
+          "to": 26315.52,
+          "dec": 1,
+          "pct": 1.4,
+          "abs": 375.59
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "US-Kerninflation steigt auf *3,4 %*",
+      "source": "**BEA, NYSE, dpa-AFX** · Mi, 15:30 Uhr",
+      "lines": [
+        {
+          "cap": "Die Kernrate der US-Inflation nach PCE steigt im November auf 3,4 Prozent.",
+          "tts": "Die Kernrate der U S Inflation nach P C E steigt im November auf drei Komma vier Prozent."
+        },
+        {
+          "cap": "Die Wall Street startet trotzdem fester, der Dow Jones gewinnt 0,4 Prozent.",
+          "tts": "Die Wall Street startet trotzdem fester, der Dow Jones gewinnt null Komma vier Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": false,
+          "color": "down",
+          "label": "**PCE-Kernrate** · November"
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wall Street · Eröffnung",
+          "rows": [
+            [
+              "Dow Jones",
+              0.4
+            ],
+            [
+              "S&P 500",
+              0.4
+            ],
+            [
+              "Nasdaq 100",
+              0.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI geht *über 15 000* in die Feiertage",
+      "source": "**SIX, Xetra** · Schluss Mi, 23.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Der SMI schliesst über 15 000, Zürich und Frankfurt pausieren über Weihnachten.",
+          "tts": "Fazit: Der SMI schliesst über fünfzehntausend, Zürich und Frankfurt pausieren über Weihnachten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Schluss Mi"
+        }
+      ]
+    }
+  ],
+  "title": "Weihnachtsrally: SMI über 15 000, DAX 5. Gewinntag | Börse am Abend 23.12.",
+  "description": "Am letzten Handelstag vor Weihnachten schliesst der SMI 1,1 Prozent höher bei 15 097 Punkten, 19 von 20 Titeln legen zu. Der DAX steigt zum fünften Mal in Folge. In den USA steigt die PCE-Kerninflation auf 3,4 Prozent, die Wall Street startet dennoch fester.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Weihnachtsrally",
+    "Holcim",
+    "Dow Jones",
+    "PCE",
+    "Inflation"
+  ]
+}
