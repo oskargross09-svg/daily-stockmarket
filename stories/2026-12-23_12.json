@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-23",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "15 035,8", 0.7],
+    ["DAX", "26 209,8", 1.0],
+    ["Brent", "91,58 $", -2.5],
+    ["Gold", "3 604,22 $", 0.1],
+    ["EUR/CHF", "0,9254", 0.0],
+    ["USD/CHF", "0,8658", 0.1]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Logitech": "Lodschitek",
+    "Amrize": "Amreis",
+    "Zurich Insurance": "Zürich Inschuurens",
+    "Freenet": "Frienet",
+    "PCE": "P C E",
+    "Brent": "Brent"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI steigt über *15 000* Punkte",
+      "source": "**SIX, cash.ch** · Stand Mi, 10:54 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Am letzten Handelstag vor Weihnachten steigt der SMI über 15 000 Punkte.",
+          "tts": "Guten Tag. Am letzten Handelstag vor Weihnachten steigt der SMI über fünfzehntausend Punkte."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Mi, 10:54 Uhr"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*Holcim* führt den SMI an",
+      "source": "**SIX, finanzen.ch, cash.ch** · Stand Mi, 10:35 Uhr",
+      "lines": [
+        {
+          "cap": "Holcim gewinnt 1,7 Prozent, Amrize 1,6 und Logitech 1,5 Prozent.",
+          "tts": "Holcim gewinnt eins Komma sieben Prozent, Amrize eins Komma sechs und Logitech eins Komma fünf Prozent."
+        },
+        {
+          "cap": "Zurich Insurance erreicht ein 25-Jahres-Hoch.",
+          "tts": "Zurich Insurance erreicht ein fünfundzwanzig Jahres Hoch."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI-Gewinner", "rows": [["Holcim", 1.70], ["Amrize", 1.59], ["Logitech", 1.54], ["UBS", 1.20]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Autowerte ziehen den *DAX*",
+      "source": "**Xetra, Dow Jones Newswires** · Stand Mi, 10:35 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX steigt 1,0 Prozent auf 26 210 Punkte, VW, Mercedes und BMW sind gefragt.",
+          "tts": "Der DAX steigt eins Komma null Prozent auf sechsundzwanzigtausendzweihundertzehn Punkte, V W, Mercedes und B M W sind gefragt."
+        },
+        {
+          "cap": "Freenet gewinnt rund 3 Prozent nach einer leicht erhöhten Jahresprognose.",
+          "tts": "Freenet gewinnt rund drei Prozent nach einer leicht erhöhten Jahresprognose."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Xetra · Frankfurt", "from": 25939.93, "to": 26209.83, "dec": 1, "pct": 1.0, "abs": 269.9}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Ölpreis *fällt* nach Trump-Aussage",
+      "source": "**Reuters, finanzen.ch** · Stand Mi, 10:35 Uhr",
+      "lines": [
+        {
+          "cap": "US-Präsident Donald Trump sagt, es gebe keinen konkreten Plan für neue Angriffe auf Iran.",
+          "tts": "U S Präsident Donald Trump sagt, es gebe keinen konkreten Plan für neue Angriffe auf Iran."
+        },
+        {
+          "cap": "Brent verbilligt sich 2,5 Prozent auf 91,58 Dollar, nach fünf Tagen mit Gewinnen.",
+          "tts": "Brent verbilligt sich zwei Komma fünf Prozent auf einundneunzig Komma fünf acht Dollar, nach fünf Tagen mit Gewinnen."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Brent", "sub": "Rohöl · je Fass", "from": 93.90, "to": 91.58, "dec": 2, "pct": -2.5, "abs": -2.32, "unit": "$", "absUnit": "$", "absDec": 2, "countLine": 1}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Blick auf die *US-Inflation*",
+      "source": "**SIX, Reuters** · Stand Mi, 23.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Der SMI hält sich über 15 000, um 14.30 Uhr folgen die US-Inflationsdaten PCE.",
+          "tts": "Fazit: Der SMI hält sich über fünfzehntausend, um vierzehn Uhr dreissig folgen die U S Inflationsdaten P C E."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Mi, Mittag"}
+      ]
+    }
+  ],
+  "title": "SMI über 15 000 Punkten, Ölpreis fällt | Börse am Mittag 23.12.",
+  "description": "Am letzten Handelstag vor Weihnachten steigt der SMI über 15 000 Punkte, angeführt von Holcim, Amrize und Logitech. Der DAX legt dank Autowerten 1 Prozent zu. Der Ölpreis fällt, nachdem US-Präsident Trump keinen konkreten Plan für neue Angriffe auf Iran nennt; am Nachmittag folgen die US-Inflationsdaten PCE.",
+  "tags": ["Börse", "SMI", "DAX", "Holcim", "Ölpreis", "Brent", "PCE", "Weihnachten"]
+}
