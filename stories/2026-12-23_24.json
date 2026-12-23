@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-23",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "50 106,5", 0.7],
+    ["S&P 500", "7 378,4", 0.8],
+    ["Nasdaq", "25 029,0", 1.1],
+    ["Nvidia", "140,81 $", 4.4],
+    ["Anthropic", "152,91 $", 10.9],
+    ["Brent", "90,65 $", -3.5],
+    ["Gold", "", 0.8],
+    ["Bitcoin", "", -2.2]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "En Vidia",
+    "Anthropic": "Änthropik",
+    "EIA": "E I A"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Dow schliesst über *50 000* Punkten",
+      "source": "**NYSE, AP** · Schluss Mi, 23.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Der Dow Jones schliesst 0,7 Prozent höher bei 50 106 Punkten.",
+         "tts": "Guten Abend. Der Dow Jones schliesst null Komma sieben Prozent höher bei fünfzigtausendeinhundertsechs Punkten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Dow Jones** · Schluss Mi"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Chipwerte erholen sich, *Nvidia* steigt",
+      "source": "**Nasdaq, NYSE, AP** · Schluss Mi, 23.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Nasdaq gewinnt 1,1 Prozent, der S&P 500 legt 0,8 Prozent zu.",
+         "tts": "Die Nasdaq gewinnt eins Komma eins Prozent, der S&P 500 legt null Komma acht Prozent zu."},
+        {"cap": "Nvidia steigt 4,4 Prozent und macht die Verluste vom Vortag wett.",
+         "tts": "Nvidia steigt vier Komma vier Prozent und macht die Verluste vom Vortag wett."},
+        {"cap": "Präsident Donald Trump zögert, das neue Chip-Exportgesetz zu unterzeichnen.",
+         "tts": "Präsident Donald Trump zögert, das neue Chip Exportgesetz zu unterzeichnen."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Nasdaq", "sub": "Nasdaq Composite", "from": 24745.98, "to": 25028.96, "dec": 1, "pct": 1.1, "abs": 282.98},
+        {"kind": "bars", "at": 1, "title": "Schluss Mittwoch", "rows": [["Dow", 0.65], ["S&P 500", 0.82], ["Nasdaq", 1.14], ["Nvidia", 4.36]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Anthropic springt *10,9 %* höher",
+      "source": "**Nasdaq, Yahoo Finance** · Schluss Mi, 23.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Anthropic-Aktie steigt 10,9 Prozent auf 152,91 Dollar.",
+         "tts": "Die Anthropic Aktie steigt zehn Komma neun Prozent auf hundertzweiundfünfzig Dollar einundneunzig."},
+        {"cap": "Sie erholt sich damit nach zwei Verlusttagen.",
+         "tts": "Sie erholt sich damit nach zwei Verlusttagen."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Anthropic", "sub": "Aktie, Dollar", "from": 137.85, "to": 152.91, "dec": 2, "unit": "$", "absUnit": "$", "absDec": 2, "pct": 10.9, "abs": 15.06}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Ölpreis fällt *3,5 %*",
+      "source": "**ICE, EIA** · Schluss Mi, 23.12.",
+      "lines": [
+        {"cap": "Brent fällt 3,5 Prozent auf 90,65 Dollar je Fass.",
+         "tts": "Brent fällt drei Komma fünf Prozent auf neunzig Dollar fünfundsechzig je Fass."},
+        {"cap": "Die US-Energiebehörde EIA meldet höhere Rohölbestände.",
+         "tts": "Die U S Energiebehörde E I A meldet höhere Rohölbestände."},
+        {"cap": "Airline-Aktien profitieren vom tieferen Ölpreis.",
+         "tts": "Airline Aktien profitieren vom tieferen Ölpreis."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Brent", "sub": "Rohöl, Dollar je Fass", "from": 93.90, "to": 90.65, "dec": 2, "unit": "$", "absUnit": "$", "absDec": 2, "pct": -3.5, "abs": -3.25}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Dow geht *über 50 000* in die Feiertage",
+      "source": "**NYSE** · Schluss Mi, 23.12.",
+      "lines": [
+        {"cap": "Fazit: Der Dow schliesst wieder über 50 000, an Heiligabend handelt die Wall Street verkürzt.",
+         "tts": "Fazit: Der Dau schliesst wieder über fünfzigtausend, an Heiligabend handelt die Wall Street verkürzt."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nasdaq** · Schluss Mi"}
+      ]
+    }
+  ],
+  "title": "Dow über 50 000, Anthropic +10,9 % | Börse in der Nacht 23.12.",
+  "description": "Der Dow Jones schliesst 0,7 Prozent höher bei 50 106 Punkten, die Nasdaq gewinnt 1,1 Prozent. Chipwerte wie Nvidia erholen sich, während Präsident Trump beim neuen Chip-Exportgesetz zögert. Anthropic steigt 10,9 Prozent, der Ölpreis fällt nach höheren US-Lagerbeständen um 3,5 Prozent.",
+  "tags": ["Börse", "Wall Street", "Dow Jones", "Nasdaq", "Nvidia", "Anthropic", "Ölpreis"]
+}
