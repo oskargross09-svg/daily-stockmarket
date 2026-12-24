@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-24",
+  "edition": "24",
+  "mood": "up",
+  "ticker": [
+    ["Dow Jones", "50 539,2", 0.9],
+    ["S&P 500", "7 430,9", 0.7],
+    ["Nasdaq", "25 187,2", 0.6],
+    ["Anthropic", "", 2.7],
+    ["Nvidia", "", 0.7],
+    ["Gold", "3 646,70 $", 0.8]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nvidia": "En Vidia",
+    "Anthropic": "Änthropik",
+    "Marvell": "Marwell",
+    "Meta": "Meta",
+    "Resources Connection": "Risorses Konnektschen"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Dow schliesst *0,9 %* höher",
+      "source": "**NYSE** · Schluss Do, 24.12., 19:00 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Der Dow Jones schliesst am Heiligabend 0,9 Prozent höher bei 50 539 Punkten.",
+         "tts": "Guten Abend. Der Dow Jones schliesst am Heiligabend null Komma neun Prozent höher bei fünfzigtausendfünfhundertneununddreissig Punkten."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.9, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Dow Jones** · Schluss Do"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Verkürzter Handel endet *im Plus*",
+      "source": "**NYSE, Nasdaq** · Schluss Do, 24.12., 19:00 Uhr",
+      "lines": [
+        {"cap": "Der S&P 500 gewinnt 0,7 Prozent auf 7 430,9 Punkte, der Nasdaq 0,6 Prozent.",
+         "tts": "Der S&P 500 gewinnt null Komma sieben Prozent auf siebentausendvierhundertdreissig Punkte, der Nasdaq null Komma sechs Prozent."},
+        {"cap": "Wegen Weihnachten schliessen die Börsen in New York schon um 19 Uhr Schweizer Zeit.",
+         "tts": "Wegen Weihnachten schliessen die Börsen in New York schon um neunzehn Uhr Schweizer Zeit."},
+        {"cap": "Das Handelsvolumen liegt deutlich unter dem Durchschnitt der letzten 20 Tage.",
+         "tts": "Das Handelsvolumen liegt deutlich unter dem Durchschnitt der letzten zwanzig Tage."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "S&P 500", "sub": "Schluss New York", "from": 7378.44, "to": 7430.92, "dec": 1, "pct": 0.7, "abs": 52.48, "countLine": 0},
+        {"kind": "bars", "at": 1, "title": "Schluss Donnerstag", "rows": [["Dow", 0.86], ["S&P 500", 0.71], ["Nasdaq", 0.63]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Meta und Alphabet *ziehen an*",
+      "source": "**Nasdaq, NYSE** · Schluss Do, 24.12., 19:00 Uhr",
+      "lines": [
+        {"cap": "Kommunikationswerte steigen 1,2 Prozent, angeführt von Meta und Alphabet.",
+         "tts": "Kommunikationswerte steigen eins Komma zwei Prozent, angeführt von Meta und Alphabet."},
+        {"cap": "Anthropic legt 2,7 Prozent zu, Nvidia 0,7 Prozent. Marvell verliert 2,4 Prozent.",
+         "tts": "Anthropic legt zwei Komma sieben Prozent zu, Nvidia null Komma sieben Prozent. Marvell verliert zwei Komma vier Prozent."},
+        {"cap": "Resources Connection springt 42 Prozent nach einem Verkauf von Firmenteilen für 74 Millionen Dollar.",
+         "tts": "Resources Connection springt zweiundvierzig Prozent nach einem Verkauf von Firmenteilen für vierundsiebzig Millionen Dollar."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Einzelwerte", "rows": [["Anthropic", 2.7], ["Nvidia", 0.7], ["Marvell", -2.4]]},
+        {"kind": "kennzahl", "at": 2, "value": 42.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Resources Connection** · Schluss Do"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Wall Street mit *Wochenplus*",
+      "source": "**NYSE** · Wochenbilanz, Schluss Do, 24.12.",
+      "lines": [
+        {"cap": "Fazit: Der Dow gewinnt in dieser Woche fast 2 Prozent, am Freitag bleiben die US-Börsen geschlossen.",
+         "tts": "Fazit: Der Dow gewinnt in dieser Woche fast zwei Prozent, am Freitag bleiben die U S Börsen geschlossen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.95, "dec": 2, "unit": "%", "sign": true, "color": "up", "label": "**Dow Jones** · Woche"}
+      ]
+    }
+  ],
+  "title": "Dow schliesst am Heiligabend 0,9 % höher | Börse in der Nacht 24.12.",
+  "description": "Die Wall Street beendet den verkürzten Handelstag an Heiligabend mit Gewinnen: Der Dow Jones steigt 0,9 Prozent auf 50 539 Punkte. Kommunikationswerte wie Meta und Alphabet führen, der Dow legt in der Woche fast 2 Prozent zu. Am Freitag bleiben die US-Börsen geschlossen.",
+  "tags": ["Börse", "Wall Street", "Dow Jones", "S&P 500", "Nasdaq", "Aktien", "Weihnachten"]
+}
