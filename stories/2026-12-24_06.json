@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["Nikkei", "60 583,7", 0.6],
+    ["Hang Seng", "22 674,9", 0.4],
+    ["S&P 500", "7 378,4", 0.8],
+    ["SMI", "15 090,8", 1.1],
+    ["DAX", "26 305,6", 1.4],
+    ["Gold", "3 628 $", 0.1],
+    ["Brent", "90,20 $", -0.5],
+    ["Bitcoin", "47 096 $", 0.4]
+  ],
+  "say": {
+    "S&P 500": "S und P fünfhundert",
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Nikkei": "Nikkei",
+    "Hang Seng": "Häng Seng",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "SIX": "Six",
+    "Xetra": "Xetra"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "*Handelsfrieden* USA–China verlängert",
+      "source": "**Saxo, ABC News** · Do, 24.12., 05:00 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Die USA und China verlängern ihren Handelsfrieden um sechs Monate.",
+         "tts": "Guten Morgen. Die U S A und China verlängern ihren Handelsfrieden um sechs Monate."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Nikkei 225** · Mittag Tokio"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Asien steigt nach der *Einigung*",
+      "source": "**Nikkei, HKEX** · Do, 24.12., 05:00 Uhr",
+      "lines": [
+        {"cap": "Die Vereinbarung gilt neu bis zum 10. Juli 2027.",
+         "tts": "Die Vereinbarung gilt neu bis zum zehnten Juli zweitausendsiebenundzwanzig."},
+        {"cap": "In Tokio steigt der Nikkei bis zum Mittag 0,6 Prozent auf 60 584 Punkte.",
+         "tts": "In Tokio steigt der Nikkei bis zum Mittag null Komma sechs Prozent auf sechzigtausendfünfhundertvierundachtzig Punkte."},
+        {"cap": "Hongkong liegt kurz vor dem verkürzten Handelsschluss 0,4 Prozent im Plus.",
+         "tts": "Hongkong liegt kurz vor dem verkürzten Handelsschluss null Komma vier Prozent im Plus."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Nikkei 225", "sub": "Tokio, Mittag", "from": 60196.63, "to": 60583.74, "dec": 1, "pct": 0.6, "abs": 387.11, "countLine": 1},
+        {"kind": "bars", "at": 2, "title": "Asien heute", "rows": [["Nikkei", 0.64], ["Kospi", 0.60], ["Hang Seng", 0.36]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Wall Street vor *verkürztem* Handel",
+      "source": "**NYSE, Nasdaq** · Schluss Mi, 23.12., 22:00 Uhr",
+      "lines": [
+        {"cap": "Die Wall Street schliesst gestern fester, der S&P 500 gewinnt 0,8 Prozent.",
+         "tts": "Die Wall Street schliesst gestern fester, der S&P 500 gewinnt null Komma acht Prozent."},
+        {"cap": "Heute endet der Handel in New York bereits um 19 Uhr Schweizer Zeit.",
+         "tts": "Heute endet der Handel in New York bereits um neunzehn Uhr Schweizer Zeit."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss Mittwoch", "rows": [["Dow", 0.65], ["S&P 500", 0.82], ["Nasdaq", 1.14]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SIX und Xetra bleiben *geschlossen*",
+      "source": "**SIX, Xetra** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Die Börsen in Zürich und Frankfurt bleiben heute und morgen geschlossen.",
+         "tts": "Die Börsen in Zürich und Frankfurt bleiben heute und morgen geschlossen."},
+        {"cap": "Der SMI geht mit 15 091 Punkten in die Pause, der DAX mit 26 306 Punkten.",
+         "tts": "Der S M I geht mit fünfzehntausendeinundneunzig Punkten in die Pause, der Dax mit sechsundzwanzigtausenddreihundertsechs Punkten."},
+        {"cap": "Der Handel startet wieder am Montag.",
+         "tts": "Der Handel startet wieder am Montag."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss Mittwoch", "rows": [["SMI", 1.07], ["DAX", 1.41]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Asien fester, Europa *pausiert*",
+      "source": "**SIX** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Fazit: Der Handelsfrieden stützt Asien, Zürich und Frankfurt pausieren bis Montag.",
+         "tts": "Fazit: Der Handelsfrieden stützt Asien, Zürich und Frankfurt pausieren bis Montag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Schluss Mi, 23.12."}
+      ]
+    }
+  ],
+  "title": "USA und China verlängern Handelsfrieden, Nikkei fester | Börse am Morgen 24.12.",
+  "description": "Die USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027. In Tokio steigt der Nikkei bis zum Mittag 0,6 Prozent, Hongkong handelt verkürzt leicht im Plus. Die Börsen in Zürich und Frankfurt bleiben über Weihnachten geschlossen, die Wall Street handelt heute nur bis 19 Uhr Schweizer Zeit.",
+  "tags": ["Börse", "Nikkei", "Hang Seng", "Handelsstreit", "USA China", "SMI", "Wall Street"]
+}
