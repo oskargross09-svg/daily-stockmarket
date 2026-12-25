@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-25",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 090,8",
+      1.1
+    ],
+    [
+      "DAX",
+      "26 305,6",
+      1.4
+    ],
+    [
+      "Dow Jones",
+      "50 539,2",
+      0.9
+    ],
+    [
+      "S&P 500",
+      "7 430,9",
+      0.7
+    ],
+    [
+      "Nasdaq",
+      "25 187,2",
+      0.6
+    ],
+    [
+      "Bitcoin",
+      "49 433 $",
+      2.4
+    ],
+    [
+      "Gold",
+      "3 636,91 $",
+      0.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9226",
+      -0.1
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "SIX": "Six",
+    "Xetra": "Xetra",
+    "Coinbase": "Koinbeis",
+    "Bitcoin": "Bitkoin",
+    "Partners Group": "Partners Gruup"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI seit Januar knapp *14 %* im Plus",
+      "source": "**AWP, cash.ch** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Vor der letzten Börsenwoche des Jahres liegt der SMI seit Jahresbeginn knapp 14 Prozent im Plus.",
+          "tts": "Guten Abend. Vor der letzten Börsenwoche des Jahres liegt der SMI seit Jahresbeginn knapp vierzehn Prozent im Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 14,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · seit Jahresbeginn, knapp"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Partners Group verliert rund *40 %*",
+      "source": "**AWP, dpa-AFX** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Schwächster SMI-Titel des Jahres bleibt Partners Group mit rund 40 Prozent Minus.",
+          "tts": "Schwächster S M I Titel des Jahres bleibt Partners Group mit rund vierzig Prozent Minus."
+        },
+        {
+          "cap": "Im DAX verliert Rheinmetall seit Jahresbeginn rund 47 Prozent.",
+          "tts": "Im Dax verliert Rheinmetall seit Jahresbeginn rund siebenundvierzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Seit Jahresbeginn",
+          "rows": [
+            [
+              "SMI",
+              14.0
+            ],
+            [
+              "Partners Group",
+              -40.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Kurze *Altjahreswoche* an der Börse",
+      "source": "**SIX, Xetra, dpa-AFX** · Handelskalender 2026",
+      "lines": [
+        {
+          "cap": "Die SIX handelt nächste Woche nur von Montag bis Mittwoch, an Silvester bleibt sie zu."
+        },
+        {
+          "cap": "Xetra in Frankfurt handelt an Silvester bis 14 Uhr.",
+          "tts": "Xetra in Frankfurt handelt an Silvester bis vierzehn Uhr."
+        },
+        {
+          "cap": "Am Mittwochabend veröffentlicht die US-Notenbank das Protokoll ihrer letzten Sitzung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 3,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**SIX** · Handelstage, 28. bis 30.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin fällt wieder unter *50 000* Dollar",
+      "source": "**Coinbase, Bitstamp** · Fr, 25.12., 15:38 Uhr",
+      "lines": [
+        {
+          "cap": "Am Vormittag steigt der Bitcoin bei Coinbase bis auf 50 681 Dollar.",
+          "tts": "Am Vormittag steigt der Bitcoin bei Coinbase bis auf fünfzigtausendsechshunderteinundachtzig Dollar."
+        },
+        {
+          "cap": "Am Nachmittag fällt er auf rund 49 430 Dollar, noch 2,4 Prozent über dem Vortag.",
+          "tts": "Am Nachmittag fällt er auf rund neunundvierzigtausendvierhundertdreissig Dollar, noch zwei Komma vier Prozent über dem Vortag."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Bitcoin",
+          "sub": "Coinbase · Tageshoch bis 15:38 Uhr",
+          "from": 50681.33,
+          "to": 49433.13,
+          "dec": 0,
+          "unit": " $",
+          "pct": -2.5,
+          "abs": -1248.2,
+          "absUnit": " $",
+          "absDec": 0,
+          "countLine": 1
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Jahresplus *zweistellig*",
+      "source": "**AWP, cash.ch** · Schluss Mi, 23.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Auch 300 Punkte Minus liessen dem SMI ein zweistelliges Jahresplus.",
+          "tts": "Fazit: Auch dreihundert Punkte Minus liessen dem S M I ein zweistelliges Jahresplus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 15272,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**SMI** · Jahreshoch 2026"
+        }
+      ]
+    }
+  ],
+  "title": "SMI vor der letzten Börsenwoche knapp 14 % im Plus | Börse am Abend 25.12.",
+  "description": "Vor der letzten Börsenwoche des Jahres liegt der SMI seit Jahresbeginn knapp 14 Prozent im Plus, Partners Group verliert rund 40 Prozent. Zürich handelt nur von Montag bis Mittwoch, am Mittwochabend folgt das Protokoll der US-Notenbank. Der Bitcoin fällt nach einem Ausflug über 50 000 Dollar wieder darunter.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Jahresbilanz",
+    "Partners Group",
+    "Bitcoin",
+    "Silvester",
+    "Fed"
+  ]
+}
