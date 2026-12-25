@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-25",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    [
+      "Brent",
+      "90,80 $",
+      0.2
+    ],
+    [
+      "WTI",
+      "80,93 $",
+      -0.4
+    ],
+    [
+      "Bitcoin",
+      "49 433 $",
+      2.4
+    ],
+    [
+      "Gold",
+      "3 636,91 $",
+      0.4
+    ],
+    [
+      "S&P 500",
+      "7 430,9",
+      0.7
+    ],
+    [
+      "SMI",
+      "15 090,8",
+      1.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9226",
+      -0.1
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "Brent": "Brent",
+    "WTI": "W T I",
+    "UKMTO": "U K M T O",
+    "IMO": "I M O",
+    "Hormus": "Hormus"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Weihnachts-Waffenruhe *endet*",
+      "source": "**AFP** · Fr, 25.12., 22:01 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Die Waffenruhe zwischen Russland und der Ukraine endet um 22 Uhr Schweizer Zeit nach 48 Stunden.",
+          "tts": "Guten Abend. Die Waffenruhe zwischen Russland und der Ukraine endet um zweiundzwanzig Uhr Schweizer Zeit nach achtundvierzig Stunden."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 48,
+          "dec": 0,
+          "unit": " h",
+          "sign": false,
+          "color": "ink",
+          "label": "**Waffenruhe** · 24. bis 25.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Russland lehnt *Verlängerung* ab",
+      "source": "**AFP, Meduza** · Fr, 25.12.",
+      "lines": [
+        {
+          "cap": "Die Ukraine und europäische Regierungen fordern eine Verlängerung, Russland lehnt ab."
+        },
+        {
+          "cap": "Grosse Angriffe bleiben aus, beide Seiten melden aber Verstösse."
+        },
+        {
+          "cap": "Zwei weitere Feuerpausen sind geplant: an Neujahr und am 6. und 7. Januar.",
+          "tts": "Zwei weitere Feuerpausen sind geplant: an Neujahr und am sechsten und siebten Januar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 2,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Feuerpausen** · geplant bis 7.1."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Angriffe auf Tanker vor *Oman*",
+      "source": "**Reuters, UKMTO, IMO** · Do, 24.12.",
+      "lines": [
+        {
+          "cap": "Vor Oman werden am Donnerstag zwei Tanker angegriffen, meldet die britische Seebehörde UKMTO."
+        },
+        {
+          "cap": "Die IMO zählt bis Heiligabend 183 Zwischenfälle mit Schiffen in der Strasse von Hormus.",
+          "tts": "Die I M O zählt bis Heiligabend hundertdreiundachtzig Zwischenfälle mit Schiffen in der Strasse von Hormus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 183,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "down",
+          "label": "**IMO** · Hormus, bis 24.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Brent seit Januar *48 %* teurer",
+      "source": "**Reuters, ICE** · Schluss Do, 24.12.",
+      "lines": [
+        {
+          "cap": "Die Ölsorte Brent schliesst am Donnerstag bei 90,80 Dollar je Fass.",
+          "tts": "Die Ölsorte Brent schliesst am Donnerstag bei neunzig Dollar achtzig je Fass."
+        },
+        {
+          "cap": "Seit Jahresbeginn steigt Brent damit 48 Prozent, das US-Öl WTI 40 Prozent.",
+          "tts": "Seit Jahresbeginn steigt Brent damit achtundvierzig Prozent, das US Öl W T I vierzig Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Ölpreis seit Jahresbeginn",
+          "rows": [
+            [
+              "Brent",
+              48.0
+            ],
+            [
+              "WTI",
+              40.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Öl bleibt über *90 Dollar*",
+      "source": "**Reuters, ICE** · Schluss Do, 24.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Trotz neuer Angriffe im Golf hält sich Brent über 90 Dollar.",
+          "tts": "Fazit: Trotz neuer Angriffe im Golf hält sich Brent über neunzig Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 90.8,
+          "dec": 2,
+          "unit": " $",
+          "sign": false,
+          "color": "ink",
+          "label": "**Brent** · Schluss Do, je Fass"
+        }
+      ]
+    }
+  ],
+  "title": "Weihnachts-Waffenruhe endet, Brent seit Januar 48 % teurer | Börse in der Nacht 25.12.",
+  "description": "Die 48-stündige Waffenruhe zwischen Russland und der Ukraine endet am Abend, Russland lehnt eine Verlängerung ab. Vor Oman werden erneut Tanker angegriffen. Brent bleibt über 90 Dollar und liegt seit Jahresbeginn 48 Prozent im Plus.",
+  "tags": [
+    "Börse",
+    "Ölpreis",
+    "Brent",
+    "Ukraine",
+    "Waffenruhe",
+    "Hormus",
+    "Geopolitik"
+  ]
+}
