@@ -1,0 +1,7 @@
+job: videos/2026-12-25_12.json
+run: 20261225T102732
+Fertig: https://youtu.be/LFMIOmpZ2es
+Status: private
+VIDEO_ID=LFMIOmpZ2es
+Veröffentlichung geplant: 2026-12-25T11:00:00Z
+rc=0
