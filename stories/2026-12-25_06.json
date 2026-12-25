@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-25",
+  "edition": "06",
+  "mood": "flat",
+  "ticker": [
+    [
+      "Bitcoin",
+      "49 120 $",
+      4.6
+    ],
+    [
+      "Nikkei",
+      "60 432,0",
+      -0.3
+    ],
+    [
+      "Shanghai",
+      "3 593,4",
+      0.3
+    ],
+    [
+      "Dow Jones",
+      "50 539,2",
+      0.9
+    ],
+    [
+      "SMI",
+      "15 090,8",
+      1.1
+    ],
+    [
+      "DAX",
+      "26 305,6",
+      1.4
+    ],
+    [
+      "Gold",
+      "3 651,50 $",
+      0.9
+    ],
+    [
+      "Brent",
+      "90,80 $",
+      0.2
+    ]
+  ],
+  "say": {
+    "Nikkei": "Nikkei",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "SIX": "Six",
+    "Xetra": "Xetra",
+    "Ether": "Ieter"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Bitcoin steigt an Weihnachten *4,6 %*",
+      "source": "**KuCoin** · Stand Fr, 25.12., 01:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Die meisten Börsen ruhen an Weihnachten, der Bitcoin steigt 4,6 Prozent.",
+          "tts": "Guten Morgen. Die meisten Börsen ruhen an Weihnachten, der Bitcoin steigt vier Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 4.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Bitcoin** · 24 Stunden"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin nähert sich *50 000* Dollar",
+      "source": "**KuCoin, Binance** · Stand Fr, 25.12., 04:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Bitcoin kostet rund 49 100 Dollar, Ether legt 2,4 Prozent zu.",
+          "tts": "Der Bitcoin kostet rund neunundvierzigtausendeinhundert Dollar, Ether legt zwei Komma vier Prozent zu."
+        },
+        {
+          "cap": "Um 9 Uhr Schweizer Zeit verfallen Bitcoin-Optionen im Wert von rund 9,6 Milliarden Dollar.",
+          "tts": "Um neun Uhr Schweizer Zeit verfallen Bitcoin-Optionen im Wert von rund neun Komma sechs Milliarden Dollar."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Krypto · 24 Stunden",
+          "rows": [
+            [
+              "Bitcoin",
+              4.57
+            ],
+            [
+              "Ether",
+              2.44
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 9.6,
+          "dec": 1,
+          "unit": "Mrd. $",
+          "label": "**Bitcoin-Optionen** · Verfall 09:00 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Tokio: Inflation steigt auf *3,1 %*",
+      "source": "**Reuters, Börse Tokio** · Fr, 25.12., 04:00 Uhr",
+      "lines": [
+        {
+          "cap": "In Tokio steigt die Kerninflation im Dezember auf 3,1 Prozent, nach 2,8 Prozent im November.",
+          "tts": "In Tokio steigt die Kerninflation im Dezember auf drei Komma eins Prozent, nach zwei Komma acht Prozent im November."
+        },
+        {
+          "cap": "Die Bank of Japan tagt wieder am 21. und 22. Januar.",
+          "tts": "Die Bank of Japan tagt wieder am einundzwanzigsten und zweiundzwanzigsten Januar."
+        },
+        {
+          "cap": "Der Nikkei gibt am Vormittag 0,3 Prozent nach, Hongkong bleibt geschlossen.",
+          "tts": "Der Nikkei gibt am Vormittag null Komma drei Prozent nach, Hongkong bleibt geschlossen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 3.1,
+          "dec": 1,
+          "unit": "%",
+          "color": "ink",
+          "label": "**Kerninflation Tokio** · Dezember"
+        },
+        {
+          "kind": "quote",
+          "at": 2,
+          "name": "Nikkei 225",
+          "sub": "Vormittag Tokio",
+          "from": 60615.39,
+          "to": 60432.0,
+          "dec": 1,
+          "pct": -0.3,
+          "abs": -183.39,
+          "countLine": 2
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SIX und Xetra *geschlossen*",
+      "source": "**SIX, Xetra** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Zürich und Frankfurt ruht der Handel bis Montag.",
+          "tts": "In Zürich und Frankfurt ruht der Handel bis Montag."
+        },
+        {
+          "cap": "Zuletzt schloss der SMI am Mittwoch 1,1 Prozent höher bei 15 090,8 Punkten, der DAX 1,4 Prozent höher.",
+          "tts": "Zuletzt schloss der SMI am Mittwoch eins Komma eins Prozent höher bei fünfzehntausendneunzig Punkten, der DAX eins Komma vier Prozent höher."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Schluss Mittwoch",
+          "rows": [
+            [
+              "SMI",
+              1.07
+            ],
+            [
+              "DAX",
+              1.41
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Ruhiger *Weihnachtshandel*",
+      "source": "**SIX, Xetra, Börse Tokio** · Stand Fr, 25.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Heute handelt fast nur Tokio. Zürich und Frankfurt öffnen am 28. Dezember wieder.",
+          "tts": "Fazit: Heute handelt fast nur Tokio. Zürich und Frankfurt öffnen am achtundzwanzigsten Dezember wieder."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.3,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nikkei 225** · Vormittag Tokio"
+        }
+      ]
+    }
+  ],
+  "title": "Bitcoin steigt an Weihnachten 4,6 %, Tokio-Inflation 3,1 % | Börse am Morgen 25.12.",
+  "description": "An Weihnachten ruhen die meisten Börsen, der Bitcoin steigt vor dem Verfall von Optionen im Wert von rund 9,6 Milliarden Dollar um 4,6 Prozent. In Tokio steigt die Kerninflation auf 3,1 Prozent, der Nikkei gibt leicht nach. SIX und Xetra öffnen am 28. Dezember wieder.",
+  "tags": [
+    "Börse",
+    "Bitcoin",
+    "Nikkei",
+    "Inflation",
+    "SMI",
+    "DAX",
+    "Weihnachten"
+  ]
+}
