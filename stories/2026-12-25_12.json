@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-25",
+  "edition": "12",
+  "mood": "politik",
+  "ticker": [
+    ["Chipindex", "", -0.9],
+    ["S&P 500", "7 430,9", 0.7],
+    ["Bitcoin", "50 300 $", 4.1],
+    ["SMI", "15 090,8", 1.1],
+    ["DAX", "26 305,6", 1.4],
+    ["Gold", "3 636,91 $", 0.4],
+    ["Brent", "90,80 $", 0.2],
+    ["EUR/CHF", "0,9226", -0.1]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "AMD": "A M D",
+    "Nvidia": "Envidia",
+    "Blackwell": "Bläckwell",
+    "Philadelphia": "Philadelfia"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Trump will *Chip-Gesetz* unterzeichnen",
+      "source": "**NBC News, ABC News** · Do, 24.12.",
+      "lines": [
+        {"cap": "Guten Tag. US-Präsident Donald Trump will das neue Chip-Exportgesetz unterzeichnen, Chipwerte geben nach."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -0.9, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Chipindex Philadelphia** · Schluss Do"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kein *Veto* gegen das Exportgesetz",
+      "source": "**NBC News, ABC News** · Do, 24.12.",
+      "lines": [
+        {"cap": "Beide Kammern des Kongresses haben das Gesetz einstimmig verabschiedet."},
+        {"cap": "Es verbietet Exportlizenzen für Nvidias Blackwell-Chips an Firmen in China."},
+        {"cap": "Trump sagt, das Gesetz könne viele Probleme verursachen, ein Veto schliesst er aus."}
+      ],
+      "objects": [
+        {"kind": "statement", "at": 0, "quote": "„I'm not going to do a veto.“", "who": "Donald Trump", "role": "US-Präsident"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Chipwerte *schwächer*, S&P 500 höher",
+      "source": "**Nasdaq, NYSE** · Schluss Do, 19:00 Uhr",
+      "lines": [
+        {"cap": "Der Chipindex der Börse Philadelphia schliesst an Heiligabend 0,9 Prozent tiefer.",
+         "tts": "Der Chipindex der Börse Philadelphia schliesst an Heiligabend null Komma neun Prozent tiefer."},
+        {"cap": "AMD verliert 1,3 Prozent, der S&P 500 gewinnt dagegen 0,7 Prozent.",
+         "tts": "A M D verliert eins Komma drei Prozent, der S und P fünfhundert gewinnt dagegen null Komma sieben Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Schluss Heiligabend", "rows": [["S&P 500", 0.71], ["Chipindex", -0.90], ["AMD", -1.34]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin steigt über *50 000* Dollar",
+      "source": "**Cryptoticker, Deribit** · Fr, 25.12., 10:55 Uhr",
+      "lines": [
+        {"cap": "Nach dem Verfall von Optionen im Wert von rund 9,6 Milliarden Dollar steigt der Bitcoin über 50 000 Dollar.",
+         "tts": "Nach dem Verfall von Optionen im Wert von rund neun Komma sechs Milliarden Dollar steigt der Bitcoin über fünfzigtausend Dollar."},
+        {"cap": "Das sind 4,1 Prozent mehr als vor einem Tag.",
+         "tts": "Das sind vier Komma eins Prozent mehr als vor einem Tag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 4.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Bitcoin** · 24 Stunden"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Zürich handelt ab *Montag*",
+      "source": "**SIX, Xetra** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Fazit: Die Chip-Politik bleibt Thema, SIX und Xetra öffnen am Montag, 28. Dezember, wieder.",
+         "tts": "Fazit: Die Chip-Politik bleibt Thema, Six und Xetra öffnen am Montag, achtundzwanzigsten Dezember, wieder."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1.1, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Schluss Mi, 23.12."}
+      ]
+    }
+  ],
+  "title": "Trump will Chip-Exportgesetz unterzeichnen, Bitcoin über 50 000 $ | Börse am Mittag 25.12.",
+  "description": "US-Präsident Donald Trump will das einstimmig verabschiedete Chip-Exportgesetz unterzeichnen und schliesst ein Veto aus. Der Chipindex der Börse Philadelphia schliesst an Heiligabend 0,9 Prozent tiefer. Der Bitcoin steigt nach dem Optionsverfall über 50 000 Dollar, SIX und Xetra öffnen am 28. Dezember wieder.",
+  "tags": ["Börse", "Chips", "Nvidia", "Exportkontrollen", "Trump", "Bitcoin", "SMI", "Weihnachten"]
+}
