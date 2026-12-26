@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["DAX", "26 305,6", 1.4],
+    ["SMI", "15 090,8", 1.1],
+    ["Dow Jones", "50 539,2", 0.9],
+    ["Bitcoin", "49 007 $", -1.4],
+    ["Gold", "3 636,91 $", 0.4],
+    ["Brent", "90,80 $", 0.2],
+    ["EUR/CHF", "0,9226", -0.1]
+  ],
+  "say": {
+    "DAX": "Dax",
+    "SMI": "S M I",
+    "Fed": "Fedd",
+    "MTU": "M T U",
+    "Xetra": "Xetra"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "DAX mit *3,3 %* Wochenplus",
+      "source": "**Xetra** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Tag. Der DAX gewinnt in der verkürzten Weihnachtswoche 3,3 Prozent.",
+         "tts": "Guten Tag. Der DAX gewinnt in der verkürzten Weihnachtswoche drei Komma drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3.3, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Woche bis Mi, 23.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "*Autowerte* führen die Gewinner an",
+      "source": "**Xetra** · Schluss Mi, 23.12., gegen Fr, 18.12.",
+      "lines": [
+        {"cap": "Der Leitindex schliesst bei 26 305,6 Punkten, nach drei Handelstagen.",
+         "tts": "Der Leitindex schliesst bei sechsundzwanzigtausenddreihundertfünf Komma sechs Punkten, nach drei Handelstagen."},
+        {"cap": "Daimler Truck steigt auf Wochensicht 9,1 Prozent, MTU 8,9 und Mercedes-Benz 7,9 Prozent.",
+         "tts": "Daimler Truck steigt auf Wochensicht neun Komma eins Prozent, M T U acht Komma neun und Mercedes-Benz sieben Komma neun Prozent."},
+        {"cap": "Daimler Truck profitiert von neuen US-Abgasregeln für schwere Lastwagen ab Januar."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "DAX", "sub": "Deutscher Aktienindex", "from": 25464.88, "to": 26305.62, "dec": 1, "pct": 3.3, "abs": 840.74},
+        {"kind": "bars", "at": 1, "title": "Wochengewinner DAX", "rows": [["Daimler Truck", 9.08], ["MTU", 8.94], ["Mercedes-Benz", 7.89]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "*50 %* Zoll auf Autos aus Kanada",
+      "source": "**CBS News, Truth Social** · Stand Sa, 26.12.",
+      "lines": [
+        {"cap": "Ab 1. Januar will US-Präsident Donald Trump Autos, Lastwagen und Stahl aus Kanada mit 50 Prozent Zoll belegen.",
+         "tts": "Ab ersten Januar will U S Präsident Donald Trump Autos, Lastwagen und Stahl aus Kanada mit fünfzig Prozent Zoll belegen."},
+        {"cap": "Eine Verordnung dazu ist laut Berichten noch nicht unterzeichnet."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 50, "dec": 0, "unit": "%", "sign": false, "color": "ink", "label": "**US-Zoll** · Autos aus Kanada ab 1.1."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin wieder *unter 50 000* Dollar",
+      "source": "**CoinCodex** · Sa, 26.12., 07:00 Uhr",
+      "lines": [
+        {"cap": "Bitcoin kostet am Samstagmorgen 49 007 Dollar, 1,4 Prozent weniger als vor einem Tag.",
+         "tts": "Bitcoin kostet am Samstagmorgen neunundvierzigtausendsieben Dollar, eins Komma vier Prozent weniger als vor einem Tag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -1.4, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Bitcoin** · 24 Stunden"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Noch *drei* Handelstage im Jahr",
+      "source": "**finanzen.ch** · Wochenvorschau 53. KW",
+      "lines": [
+        {"cap": "Fazit: Zürich und Frankfurt handeln bis Mittwoch, am Mittwochabend folgt das Protokoll der Fed.",
+         "tts": "Fazit: Zürich und Frankfurt handeln bis Mittwoch, am Mittwochabend folgt das Protokoll der Fed."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 3, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Handelstage** · bis Silvester"}
+      ]
+    }
+  ],
+  "title": "DAX mit 3,3 % Wochenplus, Kanada-Zoll ab Januar | Börse am Mittag 26.12.",
+  "description": "Der DAX gewinnt in der verkürzten Weihnachtswoche 3,3 Prozent, angeführt von Daimler Truck, MTU und Mercedes-Benz. Ab 1. Januar will die US-Regierung Autos und Stahl aus Kanada mit 50 Prozent Zoll belegen. Bitcoin fällt wieder unter 50 000 Dollar.",
+  "tags": ["Börse", "DAX", "Wochenbilanz", "Zölle", "Kanada", "Bitcoin", "Daimler Truck"]
+}
