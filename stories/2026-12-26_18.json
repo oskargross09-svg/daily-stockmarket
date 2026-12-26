@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-26",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 090,8",
+      1.1
+    ],
+    [
+      "DAX",
+      "26 305,6",
+      1.4
+    ],
+    [
+      "Dow Jones",
+      "50 539,2",
+      0.9
+    ],
+    [
+      "S&P 500",
+      "7 430,9",
+      0.7
+    ],
+    [
+      "Gold",
+      "3 636,91 $",
+      0.4
+    ],
+    [
+      "Brent",
+      "90,80 $",
+      0.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9226",
+      -0.1
+    ]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Dow Jones": "Dau Dschouns",
+    "Dow": "Dau",
+    "Klingelnberg": "Klingelnberg",
+    "Carney": "Karni"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI mit *1,9 %* Wochenplus",
+      "source": "**SIX** · Schluss Mi, 23.12., gegen Fr, 18.12.",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der SMI gewinnt in der verkürzten Weihnachtswoche 1,9 Prozent.",
+          "tts": "Guten Abend. Der SMI gewinnt in der verkürzten Weihnachtswoche eins Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Woche bis Mi, 23.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI schliesst über *15 000* Punkten",
+      "source": "**SIX, Dow Jones Newswires** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der Leitindex schliesst bei 15 090,8 Punkten, 280 Punkte über dem Vorwochenschluss.",
+          "tts": "Der Leitindex schliesst bei fünfzehntausendneunzig Komma acht Punkten, zweihundertachtzig Punkte über dem Vorwochenschluss."
+        },
+        {
+          "cap": "Damit liegt Zürich hinter Frankfurt, aber gleichauf mit New York.",
+          "tts": "Damit liegt Zürich hinter Frankfurt, aber gleichauf mit New York."
+        },
+        {
+          "cap": "Klingelnberg springt 21 Prozent, nach einem Kaufangebot zu 12,50 Franken.",
+          "tts": "Klingelnberg springt einundzwanzig Prozent, nach einem Kaufangebot zu zwölf Franken fünfzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 14810.32,
+          "to": 15090.84,
+          "dec": 1,
+          "pct": 1.9,
+          "abs": 280.52
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wochenbilanz",
+          "rows": [
+            [
+              "SMI",
+              1.89
+            ],
+            [
+              "DAX",
+              3.3
+            ],
+            [
+              "Dow",
+              1.9
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": 21,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Klingelnberg** · Schluss Mi, 23.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kanada verhandelt vor *Zollfrist*",
+      "source": "**CBC, Statistics Canada** · Stand Di, 22.12.",
+      "lines": [
+        {
+          "cap": "Ab 1. Januar droht Kanada ein US-Zoll von 50 Prozent auf Autos und Stahl.",
+          "tts": "Ab ersten Januar droht Kanada ein U S Zoll von fünfzig Prozent auf Autos und Stahl."
+        },
+        {
+          "cap": "Premierminister Mark Carney sagt, ein Abkommen sei fast erreicht.",
+          "tts": "Premierminister Mark Carney sagt, ein Abkommen sei fast erreicht."
+        },
+        {
+          "cap": "Laut Statistik hängen rund 27 000 Stellen in Kanadas Autobau an der US-Nachfrage.",
+          "tts": "Laut Statistik hängen rund siebenundzwanzigtausend Stellen in Kanadas Autobau an der U S Nachfrage."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Wir sind fast am Ziel, aber noch nicht dort.“",
+          "who": "Mark Carney",
+          "role": "Premierminister Kanada"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": 27000,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**Stellen** · Kanadas Autobau"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Ausblick: *China* vor Silvester",
+      "source": "**dpa-AFX, SIX** · Wochenvorschau 53. KW",
+      "lines": [
+        {
+          "cap": "In der Nacht auf Silvester veröffentlicht China die Einkaufsmanager-Indizes für Dezember.",
+          "tts": "In der Nacht auf Silvester veröffentlicht China die Einkaufsmanager-Indizes für Dezember."
+        },
+        {
+          "cap": "Zürich handelt nur noch bis Mittwoch, an Silvester und Neujahr bleibt die Börse zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 3,
+          "dec": 0,
+          "unit": "",
+          "sign": false,
+          "color": "ink",
+          "label": "**SIX** · Handelstage bis Neujahr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Wochenplus vor dem *Jahresende*",
+      "source": "**SIX, Xetra, NYSE** · Woche bis 23./24.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Zürich, Frankfurt und New York gehen mit Gewinnen in die letzte Woche des Jahres."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.9,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Wochenbilanz"
+        }
+      ]
+    }
+  ],
+  "title": "SMI mit 1,9 % Wochenplus, Kanada vor Zollfrist | Börse am Abend 26.12.",
+  "description": "Der SMI gewinnt in der verkürzten Weihnachtswoche 1,9 Prozent und schliesst über 15 000 Punkten, Klingelnberg springt nach einem Kaufangebot 21 Prozent. Kanada verhandelt vor der US-Zollfrist am 1. Januar. Zum Jahresende folgen Konjunkturdaten aus China.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "Wochenbilanz",
+    "Klingelnberg",
+    "Kanada",
+    "Zölle",
+    "Jahresende"
+  ]
+}
