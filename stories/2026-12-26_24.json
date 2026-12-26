@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-26",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["Bitcoin", "49 362 $", -1.0],
+    ["S&P 500", "7 430,9", 0.7],
+    ["SMI", "15 090,8", 1.1],
+    ["DAX", "26 305,6", 1.4],
+    ["Gold", "3 636,91 $", 0.4],
+    ["Brent", "90,80 $", 0.2],
+    ["EUR/CHF", "0,9226", -0.1]
+  ],
+  "say": {
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Klitschko": "Klitschko",
+    "Selenskyj": "Selenski",
+    "Imperial Brands": "Imperial Brands",
+    "Altria": "Altria"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Raketen auf Kiew nach *Waffenruhe*",
+      "source": "**AFP, AP** · Sa, 26.12., kurz nach Mitternacht",
+      "lines": [
+        {"cap": "Guten Abend. Eine Stunde nach Ende der Weihnachts-Waffenruhe greift Russland Kiew mit Raketen an.",
+         "tts": "Guten Abend. Eine Stunde nach Ende der Weihnachts-Waffenruhe greift Russland Kiew mit Raketen an."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 1, "dec": 0, "unit": " h", "sign": false, "color": "ink", "label": "**Angriff** · nach Ende der Waffenruhe"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Kiew teilweise *ohne Wasser*",
+      "source": "**AP, AFP** · Stand Sa, 26.12., 20:14 Uhr",
+      "lines": [
+        {"cap": "In Kiew stirbt ein Mensch, 13 kommen ins Spital.",
+         "tts": "In Kiew stirbt ein Mensch, dreizehn kommen ins Spital."},
+        {"cap": "Laut Bürgermeister Vitali Klitschko fällt in weiten Teilen der Stadt das Wasser aus."},
+        {"cap": "Präsident Wolodymyr Selenskyj warnt vor einem neuen Grossangriff zum Jahresende."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 13, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Kiew** · Verletzte im Spital"},
+        {"kind": "statement", "at": 2, "quote": "„Die Russen bereiten einen neuen massiven Schlag vor.“", "who": "Wolodymyr Selenskyj", "role": "Präsident der Ukraine"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Imperial Brands offen für *40 Pfund*",
+      "source": "**Reuters, LSE** · Schluss Do, 24.12.",
+      "lines": [
+        {"cap": "In London steigt Imperial Brands 4,9 Prozent auf 38,31 Pfund.",
+         "tts": "In London steigt Imperial Brands vier Komma neun Prozent auf achtunddreissig Pfund einunddreissig."},
+        {"cap": "Der Verwaltungsrat will das Angebot von Altria und Japan Tobacco zu 40 Pfund je Aktie empfehlen.",
+         "tts": "Der Verwaltungsrat will das Angebot von Altria und Japan Tobacco zu vierzig Pfund je Aktie empfehlen."},
+        {"cap": "Die Übernahme wäre 30,2 Milliarden Pfund wert, ein festes Angebot muss bis 15. Januar kommen.",
+         "tts": "Die Übernahme wäre dreissig Komma zwei Milliarden Pfund wert, ein festes Angebot muss bis fünfzehnten Januar kommen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 4.9, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Imperial Brands** · Schluss Do, 24.12."},
+        {"kind": "kennzahl", "at": 1, "value": 40, "dec": 0, "unit": " £", "sign": false, "color": "ink", "label": "**Angebot** · je Aktie in bar"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Bitcoin bleibt *unter 50 000* Dollar",
+      "source": "**CoinGecko, The Motley Fool** · Sa, 26.12., 22:17 Uhr",
+      "lines": [
+        {"cap": "Der Bitcoin kostet am Samstagabend 49 362 Dollar, 1 Prozent weniger als vor einem Tag.",
+         "tts": "Der Bitcoin kostet am Samstagabend neunundvierzigtausenddreihundertzweiundsechzig Dollar, ein Prozent weniger als vor einem Tag."},
+        {"cap": "Ether gibt 0,8 Prozent nach.",
+         "tts": "Ether gibt null Komma acht Prozent nach."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": -1.0, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Bitcoin** · 24 Stunden"},
+        {"kind": "bars", "at": 1, "title": "Krypto 24 h", "rows": [["Bitcoin", -0.99], ["Ether", -0.76]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Waffenruhe ab *Silvester*",
+      "source": "**AP** · Stand Sa, 26.12.",
+      "lines": [
+        {"cap": "Fazit: Die nächste zweitägige Waffenruhe ist ab Silvester geplant, die Börsen öffnen am Montag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2, "dec": 0, "unit": " Tage", "sign": false, "color": "ink", "label": "**Waffenruhe** · ab 31.12."}
+      ]
+    }
+  ],
+  "title": "Raketen auf Kiew nach Waffenruhe, Imperial vor Übernahme | Börse in der Nacht 26.12.",
+  "description": "Eine Stunde nach Ende der Weihnachts-Waffenruhe greift Russland Kiew an, Teile der Stadt sind ohne Wasser. Imperial Brands will ein Übernahmeangebot von Altria und Japan Tobacco zu 40 Pfund je Aktie empfehlen. Der Bitcoin bleibt am Wochenende unter 50 000 Dollar.",
+  "tags": ["Börse", "Ukraine", "Waffenruhe", "Imperial Brands", "Übernahme", "Bitcoin", "Wochenende"]
+}
