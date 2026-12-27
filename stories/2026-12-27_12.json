@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-27",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "15 090,8", 1.1],
+    ["DAX", "26 305,6", 1.4],
+    ["Dow Jones", "50 539,2", 0.9],
+    ["Bitcoin", "49 615,84 $", 0.7],
+    ["Ether", "1 590,40 $", 0.9],
+    ["Gold", "3 636,91 $", 0.4],
+    ["EUR/CHF", "0,9226", -0.1]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Fed": "Fedd",
+    "SIX": "Six",
+    "Xetra": "Xetra",
+    "Wall Street": "Woll Striet"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI mit *13,7 %* Jahresplus",
+      "source": "**SIX** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Tag. Vor den letzten drei Handelstagen des Jahres liegt der SMI 13,7 Prozent im Plus.",
+         "tts": "Guten Tag. Vor den letzten drei Handelstagen des Jahres liegt der SMI dreizehn Komma sieben Prozent im Plus."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 13.7, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · seit Jahresbeginn"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "DAX liegt *7,4 %* höher als im Januar",
+      "source": "**SIX, Xetra, dpa-AFX** · Schluss Mi, 23.12.",
+      "lines": [
+        {"cap": "Der SMI schloss am Mittwoch bei 15 090,8 Punkten.",
+         "tts": "Der SMI schloss am Mittwoch bei fünfzehntausendneunzig Komma acht Punkten."},
+        {"cap": "Der DAX kommt seit Jahresbeginn auf 7,4 Prozent.",
+         "tts": "Der DAX kommt seit Jahresbeginn auf sieben Komma vier Prozent."},
+        {"cap": "Sein Rekordhoch knapp über 27 000 Punkten erreichte er Mitte November.",
+         "tts": "Sein Rekordhoch knapp über siebenundzwanzigtausend Punkten erreichte er Mitte November."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index · Schluss Mi", "from": 14931.54, "to": 15090.84, "dec": 1, "pct": 1.07, "abs": 159.30},
+        {"kind": "bars", "at": 1, "title": "Jahresplus 2026", "rows": [["SMI", 13.7], ["DAX", 7.4]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "An *Silvester* ruht der Handel",
+      "source": "**SIX, Deutsche Börse** · Handelskalender",
+      "lines": [
+        {"cap": "Die SIX handelt von Montag bis Mittwoch, an Silvester bleibt sie geschlossen.",
+         "tts": "Die SIX handelt von Montag bis Mittwoch, an Silvester bleibt sie geschlossen."},
+        {"cap": "In Frankfurt endet der Handel am Mittwoch schon um 14 Uhr.",
+         "tts": "In Frankfurt endet der Handel am Mittwoch schon um vierzehn Uhr."},
+        {"cap": "Die Wall Street handelt an Silvester den ganzen Tag."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 1, "value": 14, "dec": 0, "unit": " Uhr", "sign": false, "color": "ink", "label": "**Xetra** · Schluss Mi, 30.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Bitcoin am Sonntag *leicht fester*",
+      "source": "**finanzen.net** · So, 27.12., 09:48 Uhr",
+      "lines": [
+        {"cap": "Bitcoin steigt am Sonntagmorgen um 0,7 Prozent auf 49 616 Dollar.",
+         "tts": "Bitcoin steigt am Sonntagmorgen um null Komma sieben Prozent auf neunundvierzigtausendsechshundertsechzehn Dollar."},
+        {"cap": "Ether legt 0,9 Prozent auf 1 590 Dollar zu.",
+         "tts": "Ether legt null Komma neun Prozent auf tausendfünfhundertneunzig Dollar zu."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "Bitcoin", "sub": "US-Dollar · So, 09:48", "from": 49256.05, "to": 49615.84, "dec": 2, "pct": 0.73, "abs": 359.79, "unit": "$", "absUnit": "$", "absDec": 2}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI *klar im Plus*",
+      "source": "**SIX, Federal Reserve** · Ausblick 53. KW",
+      "lines": [
+        {"cap": "Fazit: Der SMI steuert auf ein zweistelliges Jahresplus zu, am Mittwochabend folgt das Fed-Protokoll.",
+         "tts": "Fazit: Der SMI steuert auf ein zweistelliges Jahresplus zu, am Mittwochabend folgt das Fed-Protokoll."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 20, "dec": 0, "unit": " Uhr", "sign": false, "color": "ink", "label": "**Fed-Protokoll** · Mi, 30.12."}
+      ]
+    }
+  ],
+  "title": "SMI mit 13,7 % Jahresplus vor den letzten Handelstagen | Börse am Mittag 27.12.",
+  "description": "Vor den letzten drei Handelstagen des Jahres liegt der SMI 13,7 Prozent im Plus, der DAX 7,4 Prozent. An Silvester bleiben Zürich und Frankfurt geschlossen, am Mittwochabend veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung.",
+  "tags": ["Börse", "SMI", "DAX", "Jahresbilanz", "Bitcoin", "Silvester", "Wochenausblick", "Wochenende"]
+}
