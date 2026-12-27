@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-27",
+  "edition": "06",
+  "mood": "politik",
+  "ticker": [
+    [
+      "Nikkei",
+      "60 245,0",
+      -0.6
+    ],
+    [
+      "Dow Jones",
+      "50 539,2",
+      0.9
+    ],
+    [
+      "S&P 500",
+      "7 430,9",
+      0.7
+    ],
+    [
+      "Nasdaq",
+      "25 187,2",
+      0.6
+    ],
+    [
+      "Bitcoin",
+      "49 344 $",
+      0.8
+    ],
+    [
+      "Gold",
+      "3 636,91 $",
+      0.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9226",
+      -0.1
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "SMI": "S M I",
+    "Fed": "Fedd",
+    "Takaichi": "Takaitschi",
+    "Xetra": "Xetra",
+    "SIX": "Six"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Japan: *Rekordbudget* für 2027",
+      "source": "**Börsen-Zeitung, Anadolu** · Kabinett, Fr, 25.12.",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Japans Regierung beschliesst für 2027 ein Rekordbudget von 151,7 Billionen Yen.",
+          "tts": "Guten Morgen. Japans Regierung beschliesst für zweitausendsiebenundzwanzig ein Rekordbudget von hunderteinundfünfzig Komma sieben Billionen Yen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 151.7,
+          "dec": 1,
+          "unit": " Bio.",
+          "sign": false,
+          "color": "ink",
+          "label": "**Budget 2027** · in Yen"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Neue Schulden *unter 40* Billionen Yen",
+      "source": "**Börsen-Zeitung, Anadolu** · Stand Fr, 25.12.",
+      "lines": [
+        {
+          "cap": "Die Ausgaben steigen um fast ein Viertel."
+        },
+        {
+          "cap": "Geplant sind neue Staatsanleihen über 39,5 Billionen Yen, die Steuern sollen fast 100 Billionen bringen.",
+          "tts": "Geplant sind neue Staatsanleihen über neununddreissig Komma fünf Billionen Yen, die Steuern sollen fast hundert Billionen bringen."
+        },
+        {
+          "cap": "Premierministerin Sanae Takaichi will die Anleihen begrenzen, um das Vertrauen der Märkte zu halten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 24,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "ink",
+          "label": "**Ausgaben** · gegenüber 2026"
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 39.5,
+          "dec": 1,
+          "unit": " Bio.",
+          "sign": false,
+          "color": "ink",
+          "label": "**Neue Anleihen** · in Yen"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Tokio *schwächer* am Weihnachtstag",
+      "source": "**Nikkei, AP** · Schluss Fr, 25.12., 15:30 Uhr Tokio",
+      "lines": [
+        {
+          "cap": "Der Nikkei schliesst am Freitag 0,6 Prozent tiefer bei 60 245 Punkten.",
+          "tts": "Der Nikkei schliesst am Freitag null Komma sechs Prozent tiefer bei sechzigtausendzweihundertfünfundvierzig Punkten."
+        },
+        {
+          "cap": "Shanghai verliert 0,8 Prozent.",
+          "tts": "Schanghai verliert null Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nikkei 225",
+          "sub": "Tokio · Schluss Fr",
+          "from": 60615.39,
+          "to": 60245.04,
+          "dec": 1,
+          "pct": -0.6,
+          "abs": -370.35
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Asien · Schluss Fr",
+          "rows": [
+            [
+              "Nikkei",
+              -0.61
+            ],
+            [
+              "Shanghai",
+              -0.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Ausblick: *Fed-Protokoll* am Mittwoch",
+      "source": "**XTB, Trading Economics** · Wochenvorschau 53. KW",
+      "lines": [
+        {
+          "cap": "Am Montag öffnen die Börsen in Zürich und Frankfurt wieder."
+        },
+        {
+          "cap": "Am Mittwoch folgt das Protokoll der letzten Sitzung der US-Notenbank."
+        },
+        {
+          "cap": "Am Donnerstag folgen Chinas Einkaufsmanagerindizes."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 3,
+          "dec": 0,
+          "unit": " Tage",
+          "sign": false,
+          "color": "ink",
+          "label": "**SIX** · Handelstage übrig"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: Japan gibt *deutlich mehr* aus",
+      "source": "**News On Japan, Börsen-Zeitung** · Budget 2027",
+      "lines": [
+        {
+          "cap": "Fazit: Japan gibt deutlich mehr aus, am Montag beginnt die letzte Börsenwoche des Jahres."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 99.8,
+          "dec": 1,
+          "unit": " Bio.",
+          "sign": false,
+          "color": "ink",
+          "label": "**Steuern** · in Yen"
+        }
+      ]
+    }
+  ],
+  "title": "Japan plant Rekordbudget, Nikkei schwächer | Börse am Morgen 27.12.",
+  "description": "Japans Regierung beschliesst für 2027 ein Rekordbudget von 151,7 Billionen Yen, die Neuverschuldung soll unter 40 Billionen Yen bleiben. Der Nikkei schliesst am Weihnachtstag 0,6 Prozent tiefer. In der verkürzten Woche bis Neujahr steht am Mittwoch das Protokoll der US-Notenbank an.",
+  "tags": [
+    "Börse",
+    "Japan",
+    "Nikkei",
+    "Staatshaushalt",
+    "Fed",
+    "Wochenausblick",
+    "Wochenende"
+  ]
+}
