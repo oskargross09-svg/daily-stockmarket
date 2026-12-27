@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "edition": "24",
+  "mood": "politik",
+  "ticker": [
+    ["Dow Jones", "50 539,2", 0.9],
+    ["S&P 500", "7 430,9", 0.7],
+    ["Nasdaq", "25 187,2", 0.6],
+    ["SMI", "15 090,8", 1.1],
+    ["Bitcoin", "49 799,82 $", 1.0],
+    ["Ether", "1 588,85 $", 0.7],
+    ["Gold", "3 636,91 $", 0.4],
+    ["EUR/CHF", "0,9226", -0.1]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert",
+    "SMI": "S M I",
+    "Nvidia": "Enwidia",
+    "Blackwell": "Bläckwell",
+    "Fed": "Fäd",
+    "Wall Street": "Woll Striet",
+    "Donald Trump": "Donald Trámp",
+    "Trump": "Trámp"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "politik",
+      "headline": "Trump lässt *Chip-Gesetz* passieren",
+      "source": "**Truth Social, Reuters** · So, 27.12., 22:26 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. US-Präsident Donald Trump unterschreibt das neue Gesetz gegen Chip-Exporte nach China nicht, legt aber auch kein Veto ein.",
+         "tts": "Guten Abend. U S Präsident Donald Trump unterschreibt das neue Gesetz gegen Chip-Exporte nach China nicht, legt aber auch kein Veto ein."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 331, "dec": 0, "unit": "", "sign": false, "color": "ink", "label": "**Repräsentantenhaus** · Ja-Stimmen, keine dagegen"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Trump sieht *Agrar-Deal* gefährdet",
+      "source": "**Truth Social, Yahoo Finance** · So, 27.12.",
+      "lines": [
+        {"cap": "Damit wird das Gesetz ohne seine Unterschrift wirksam, bevor der Kongress am 3. Januar endet.",
+         "tts": "Damit wird das Gesetz ohne seine Unterschrift wirksam, bevor der Kongress am dritten Januar endet."},
+        {"cap": "Trump schreibt, geplante Agrarkäufe Chinas seien damit hinfällig."}
+      ],
+      "objects": [
+        {"kind": "statement", "at": 0, "quote": "„Es fügt unserer Beziehung zu China ernsthaften Schaden zu.“", "who": "Donald Trump", "role": "US-Präsident"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Keine *Blackwell*-Chips mehr für China",
+      "source": "**Reuters, investingLive** · So, 27.12.",
+      "lines": [
+        {"cap": "Die modernsten KI-Chips, etwa Nvidias Blackwell, dürfen nicht mehr an Firmen in China gehen.",
+         "tts": "Die modernsten K I Chips, etwa Nvidias Blackwell, dürfen nicht mehr an Firmen in China gehen."},
+        {"cap": "Chips wie der H200 bleiben erlaubt, mit 15 Tagen Vorankündigung an den Kongress.",
+         "tts": "Chips wie der H zweihundert bleiben erlaubt, mit fünfzehn Tagen Vorankündigung an den Kongress."},
+        {"cap": "Laut Reuters prüft Peking als Antwort strengere Exportlimits für Seltene Erden."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 1, "value": 15, "dec": 0, "unit": " Tage", "sign": false, "color": "ink", "label": "**Vorlauf** · Meldung an den Kongress"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "US-Rendite über *5 %* vor Fed-Protokoll",
+      "source": "**CME FedWatch, Fed** · Stand Do, 24.12.",
+      "lines": [
+        {"cap": "Die zehnjährige US-Staatsanleihe rentiert mit 5,03 Prozent.",
+         "tts": "Die zehnjährige U S Staatsanleihe rentiert mit fünf Komma null drei Prozent."},
+        {"cap": "Am Mittwoch veröffentlicht die Fed das Protokoll ihrer Dezember-Sitzung."},
+        {"cap": "Terminmärkte sehen eine Zinserhöhung im Januar zu rund 85 Prozent.",
+         "tts": "Terminmärkte sehen eine Zinserhöhung im Januar zu rund fünfundachtzig Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 5.03, "dec": 2, "unit": "%", "sign": false, "color": "down", "label": "**US-Rendite 10 J.** · Stand Do"},
+        {"kind": "kennzahl", "at": 2, "value": 85, "dec": 0, "unit": "%", "sign": false, "color": "ink", "label": "**Zinserhöhung Januar** · Wahrscheinlichkeit"}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "politik",
+      "headline": "Fazit: *Chip-Streit* zum Jahresende",
+      "source": "**NYSE** · Handelskalender",
+      "lines": [
+        {"cap": "Fazit: Die Wall Street startet mit dem Chip-Streit in die letzten vier Handelstage des Jahres.",
+         "tts": "Fazit: Die Wall Street startet mit dem Chip-Streit in die letzten vier Handelstage des Jahres."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4, "dec": 0, "unit": " Tage", "sign": false, "color": "ink", "label": "**Wall Street** · bis 31.12."}
+      ]
+    }
+  ],
+  "title": "Trump lässt Chip-Gesetz gegen China ohne Unterschrift durch | Börse in der Nacht 27.12.",
+  "description": "US-Präsident Donald Trump unterschreibt das Gesetz gegen Exporte modernster KI-Chips nach China nicht, lässt es aber in Kraft treten. Er sieht geplante Agrarkäufe Chinas gefährdet. Vor dem Fed-Protokoll am Mittwoch liegt die zehnjährige US-Rendite über 5 Prozent.",
+  "tags": ["Börse", "Wall Street", "Nvidia", "China", "Chips", "Fed", "Zinsen", "Trump"]
+}
