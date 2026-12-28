@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-28",
+  "edition": "06",
+  "mood": "down",
+  "ticker": [
+    [
+      "Hang Seng",
+      "",
+      -1.2
+    ],
+    [
+      "Nikkei",
+      "",
+      -0.2
+    ],
+    [
+      "Dow Jones",
+      "50 539,2",
+      0.9
+    ],
+    [
+      "Nasdaq",
+      "25 187,2",
+      0.6
+    ],
+    [
+      "SMI",
+      "15 090,8",
+      1.1
+    ],
+    [
+      "Brent",
+      "91,10 $",
+      0.3
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow Jones": "Dau Dschouns",
+    "Wall Street": "Woll Striet",
+    "Hang Seng": "Häng Seng",
+    "SMIC": "S M I C",
+    "SK Hynix": "S K Hainix",
+    "SMI": "S M I"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Chip-Gesetz belastet *Asiens* Börsen",
+      "source": "**HKEX, Börse Tokio** · Stand Mo, 04:30 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Das neue US-Gesetz gegen Chip-Exporte nach China belastet heute früh die Börsen in Asien.",
+          "tts": "Guten Morgen. Das neue U S Gesetz gegen Chip-Exporte nach China belastet heute früh die Börsen in Asien."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Hang Seng** · Mo, 28.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Hongkongs Tech-Werte fast *3 %* tiefer",
+      "source": "**HKEX, KRX, Börse Tokio** · Stand Mo, 04:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der Hang Seng in Hongkong verliert 1,2 Prozent, Technologiewerte fast 3 Prozent.",
+          "tts": "Der Hang Seng in Hongkong verliert eins Komma zwei Prozent, Technologiewerte fast drei Prozent."
+        },
+        {
+          "cap": "Der chinesische Chipkonzern SMIC fällt über 5 Prozent, in Seoul SK Hynix 2,2 Prozent.",
+          "tts": "Der chinesische Chipkonzern SMIC fällt über fünf Prozent, in Seoul SK Hynix zwei Komma zwei Prozent."
+        },
+        {
+          "cap": "In Tokio gibt der Nikkei 0,2 Prozent nach.",
+          "tts": "In Tokio gibt der Nikkei null Komma zwei Prozent nach."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Asien heute früh",
+          "rows": [
+            [
+              "Hang Seng",
+              -1.2
+            ],
+            [
+              "SK Hynix",
+              -2.2
+            ],
+            [
+              "Nikkei",
+              -0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Dow Jones wieder über *50 000* Punkten",
+      "source": "**NYSE, Nasdaq** · Schluss Do, 19:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones schliesst am Donnerstag 0,9 Prozent höher bei 50 539 Punkten.",
+          "tts": "Der Dow Jones schliesst am Donnerstag null Komma neun Prozent höher, bei fünfzigtausendfünfhundertneununddreissig Punkten."
+        },
+        {
+          "cap": "Die Nasdaq gewinnt 0,6 Prozent.",
+          "tts": "Die Nasdaq gewinnt null Komma sechs Prozent."
+        },
+        {
+          "cap": "Heute früh notieren die Nasdaq-Futures 0,7 Prozent tiefer.",
+          "tts": "Heute früh notieren die Nasdaq-Futures null Komma sieben Prozent tiefer."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average · Schluss Do",
+          "from": 50106.46,
+          "to": 50539.15,
+          "dec": 1,
+          "pct": 0.9,
+          "abs": 432.69
+        },
+        {
+          "kind": "kennzahl",
+          "at": 2,
+          "value": -0.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq-100-Futures** · Mo, 04:00 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI startet nach *Weihnachtspause*",
+      "source": "**SIX** · Schluss Mi, 23.12., 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "In Zürich und Frankfurt öffnen die Börsen heute wieder."
+        },
+        {
+          "cap": "Am Mittwoch schloss der SMI 1,1 Prozent höher bei 15 090,8 Punkten.",
+          "tts": "Am Mittwoch schloss der SMI eins Komma eins Prozent höher, bei fünfzehntausendneunzig Komma acht Punkten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index · Schluss Mi",
+          "from": 14931.54,
+          "to": 15090.84,
+          "dec": 1,
+          "pct": 1.1,
+          "abs": 159.3,
+          "countLine": 1
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: *Chip-Streit* zum Wochenstart",
+      "source": "**SIX** · Handelskalender",
+      "lines": [
+        {
+          "cap": "Fazit: Der Chip-Streit zwischen Washington und Peking prägt den Start in die letzte Börsenwoche des Jahres."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 3,
+          "dec": 0,
+          "unit": " Tage",
+          "sign": false,
+          "color": "ink",
+          "label": "**SIX** · bis Neujahr"
+        }
+      ]
+    }
+  ],
+  "title": "Chip-Gesetz belastet Asiens Börsen zum Wochenstart | Börse am Morgen 28.12.",
+  "description": "Das neue US-Gesetz gegen Exporte modernster KI-Chips nach China drückt die Börsen in Asien: Der Hang Seng verliert 1,2 Prozent, SMIC über 5 Prozent. Die Wall Street hatte vor Weihnachten mit dem Dow Jones über 50 000 Punkten geschlossen. SMI und DAX handeln heute erstmals seit Mittwoch.",
+  "tags": [
+    "Börse",
+    "Hang Seng",
+    "Nikkei",
+    "Dow Jones",
+    "SMI",
+    "China",
+    "Chips",
+    "Nasdaq"
+  ]
+}
