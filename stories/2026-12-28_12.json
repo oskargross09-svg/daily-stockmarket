@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-28",
+  "edition": "12",
+  "mood": "flat",
+  "ticker": [
+    [
+      "SMI",
+      "",
+      0.4
+    ],
+    [
+      "DAX",
+      "26 381,9",
+      0.3
+    ],
+    [
+      "Rieter",
+      "1,95 CHF",
+      -14.5
+    ],
+    [
+      "EUR/CHF",
+      "0,9238",
+      0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8650",
+      0.2
+    ],
+    [
+      "Gold",
+      "3 599,64 $",
+      -1.1
+    ],
+    [
+      "Brent",
+      "90,77 $",
+      0.0
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nestlé": "Nestle",
+    "Dow Jones": "Dau Dschouns",
+    "S&P 500": "S und P fünfhundert"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Rieter fällt unter *2 Franken*",
+      "source": "**SIX, AWP** · Stand Mo, 10:40 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Mittag. Die Aktie des Textilmaschinenherstellers Rieter fällt erstmals unter zwei Franken."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -14.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Rieter** · Mo, 10:40 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Rieter erwartet *280 Mio.* Franken Verlust",
+      "source": "**AWP, cash.ch** · Stand Mo, 10:40 Uhr",
+      "lines": [
+        {
+          "cap": "Rieter verliert 14,5 Prozent auf 1,95 Franken.",
+          "tts": "Rieter verliert vierzehn Komma fünf Prozent, auf eins Komma neun fünf Franken."
+        },
+        {
+          "cap": "Der Konzern rechnet für 2026 mit rund 280 Millionen Franken Verlust und startet ein Sanierungsprogramm.",
+          "tts": "Der Konzern rechnet für zweitausendsechsundzwanzig mit rund zweihundertachtzig Millionen Franken Verlust und startet ein Sanierungsprogramm."
+        },
+        {
+          "cap": "Laut Grossaktionär Peter Spuhler wird das Werk im deutschen Heinsberg geschlossen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Grösste Verlierer SPI",
+          "rows": [
+            [
+              "Rieter",
+              -14.5
+            ],
+            [
+              "Centiel",
+              -7.8
+            ]
+          ]
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": 280,
+          "dec": 0,
+          "unit": " Mio.",
+          "sign": false,
+          "color": "down",
+          "label": "**Rieter** · erwarteter Verlust 2026, CHF"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI und DAX setzen *Jahresendspurt* fort",
+      "source": "**SIX, Xetra** · Stand Mo, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert am Vormittag rund 0,4 Prozent höher, gestützt von Novartis und Nestlé.",
+          "tts": "Der SMI notiert am Vormittag rund null Komma vier Prozent höher, gestützt von Novartis und Nestlé."
+        },
+        {
+          "cap": "Der DAX gewinnt 0,3 Prozent auf 26 382 Punkte.",
+          "tts": "Der DAX gewinnt null Komma drei Prozent, auf sechsundzwanzigtausenddreihundertzweiundachtzig Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Leitindizes am Vormittag",
+          "rows": [
+            [
+              "SMI",
+              0.4
+            ],
+            [
+              "DAX",
+              0.3
+            ]
+          ]
+        },
+        {
+          "kind": "quote",
+          "at": 1,
+          "name": "DAX",
+          "sub": "Xetra · Stand Mo, 10:24 Uhr",
+          "from": 26305.62,
+          "to": 26381.88,
+          "dec": 1,
+          "pct": 0.3,
+          "abs": 76.26
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "US-Futures im Minus, *Daten* am Nachmittag",
+      "source": "**CME** · Stand Mo, 05:30 Uhr · **AWP** Terminkalender",
+      "lines": [
+        {
+          "cap": "Die US-Futures notierten am Morgen tiefer, jene auf den Nasdaq 100 um 0,7 Prozent.",
+          "tts": "Die U S Futures notierten am Morgen tiefer, jene auf den Nasdaq hundert um null Komma sieben Prozent."
+        },
+        {
+          "cap": "Um 14:30 Uhr folgen die US-Detailhandelsumsätze für November.",
+          "tts": "Um vierzehn Uhr dreissig folgen die U S Detailhandelsumsätze für November."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "US-Futures am Morgen",
+          "rows": [
+            [
+              "Dow Jones",
+              -0.2
+            ],
+            [
+              "S&P 500",
+              -0.3
+            ],
+            [
+              "Nasdaq 100",
+              -0.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: *Rieter* bricht ein, SMI fester",
+      "source": "**SIX** · Stand Mo, 10:30 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Rieter bricht ein, der Gesamtmarkt in Zürich und Frankfurt hält sich im Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Mo, 10:30 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Rieter-Aktie fällt unter 2 Franken, SMI fester | Börse am Mittag 28.12.",
+  "description": "Die Rieter-Aktie verliert 14,5 Prozent und fällt erstmals unter 2 Franken, nachdem der Konzern einen Verlust von rund 280 Millionen Franken und ein Sanierungsprogramm angekündigt hat. SMI und DAX notieren am Vormittag im Plus, die US-Futures tiefer. Am Nachmittag folgen die US-Detailhandelsumsätze.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Rieter",
+    "Aktien Schweiz",
+    "US-Futures"
+  ]
+}
