@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "edition": "18",
+  "mood": "politik",
+  "ticker": [
+    ["SMI", "15 166", 0.5],
+    ["DAX", "26 456,5", 0.6],
+    ["Nasdaq 100", "27 722", -1.0],
+    ["Rieter", "1,98 CHF", -13.2],
+    ["EUR/CHF", "0,9225", -0.5],
+    ["Gold", "3 586,82 $", -1.45],
+    ["Brent", "87,57 $", -0.8]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "SMI": "S M I",
+    "DAX": "Dax",
+    "Nvidia": "En-vidia",
+    "Rheinmetall": "Rheinmetall",
+    "Truth Social": "Truth Soschel"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI schliesst trotz *Kuba*-Angriff höher",
+      "source": "**SIX, AWP** · Schluss Mo, 17:33 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Trotz des US-Angriffs auf Kuba schliesst der SMI 0,5 Prozent höher.",
+         "tts": "Guten Abend. Trotz des U S Angriffs auf Kuba schliesst der SMI null Komma fünf Prozent höher."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 0.5, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Schluss Mo, 28.12."}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Trump meldet *Schlag* gegen Kuba",
+      "source": "**Reuters, dpa-AFX** · Truth Social, Mo",
+      "lines": [
+        {"cap": "US-Präsident Donald Trump meldet einen Angriff auf das Drohnen- und Raketenprogramm Kubas.",
+         "tts": "U S Präsident Donald Trump meldet einen Angriff auf das Drohnen- und Raketenprogramm Kubas."},
+        {"cap": "Er nennt den Schlag vollkommen erfolgreich."},
+        {"cap": "Zu Opfern und Schäden gibt es noch keine gesicherten Angaben."}
+      ],
+      "objects": [
+        {"kind": "statement", "quote": "„Unser Schlag gegen Kuba war vollkommen erfolgreich.“", "who": "Donald Trump", "role": "US-Präsident"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI bei *15 166* Punkten, DAX fester",
+      "source": "**SIX** · Schluss 17:33 Uhr · **Xetra** · Stand 17:20 Uhr",
+      "lines": [
+        {"cap": "Der SMI schliesst bei 15 166 Punkten. Rieter verliert rund 13 Prozent.",
+         "tts": "Der SMI schliesst bei fünfzehntausendeinhundertsechsundsechzig Punkten. Rieter verliert rund dreizehn Prozent."},
+        {"cap": "Der DAX liegt kurz vor Handelsschluss 0,6 Prozent im Plus, angeführt von Rheinmetall.",
+         "tts": "Der Dax liegt kurz vor Handelsschluss null Komma sechs Prozent im Plus, angeführt von Rheinmetall."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Europa", "rows": [["SMI", 0.50], ["DAX", 0.57], ["Euro Stoxx 50", 0.46]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street startet *tiefer*",
+      "source": "**Nasdaq, NYSE** · Stand Mo, 16:05 Uhr",
+      "lines": [
+        {"cap": "Die US-Börsen eröffnen im Minus, der Nasdaq 100 verliert 1 Prozent.",
+         "tts": "Die U S Börsen eröffnen im Minus, der Nasdaq hundert verliert ein Prozent."},
+        {"cap": "Belastend wirkt ein US-Gesetz, das Chinas Zugang zu KI-Chips beschränkt.",
+         "tts": "Belastend wirkt ein U S Gesetz, das Chinas Zugang zu K I Chips beschränkt."},
+        {"cap": "Nvidia fällt 2,3 Prozent, Tesla 3,2 Prozent.",
+         "tts": "Nvidia fällt zwei Komma drei Prozent, Tesla drei Komma zwei Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "Wall Street", "rows": [["Nasdaq 100", -1.0], ["S&P 500", -0.6], ["Dow", -0.3]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: Europa fest, *Wall Street* schwächer",
+      "source": "**Nasdaq** · Stand Mo, 16:05 Uhr",
+      "lines": [
+        {"cap": "Fazit: Europa steckt den Kuba-Angriff weg, die Wall Street startet schwächer in die Woche."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -1.0, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**Nasdaq 100** · Stand Mo, 16:05 Uhr"}
+      ]
+    }
+  ],
+  "title": "US-Angriff auf Kuba: SMI schliesst höher, Wall Street tiefer | Börse am Abend 28.12.",
+  "description": "US-Präsident Donald Trump meldet einen Angriff auf Kubas Drohnen- und Raketenprogramm. Der SMI schliesst dennoch 0,5 Prozent höher, der DAX liegt im Plus. An der Wall Street belastet ein US-Gesetz zu KI-Chips für China die Technologiewerte.",
+  "tags": ["Börse", "SMI", "DAX", "Wall Street", "Kuba", "Nasdaq", "Aktien"]
+}
