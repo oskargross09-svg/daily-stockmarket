@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-29",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    [
+      "S&P 500",
+      "7 393,4",
+      -0.3
+    ],
+    [
+      "Nasdaq",
+      "24 936,3",
+      -0.6
+    ],
+    [
+      "Dow",
+      "50 455,9",
+      -0.1
+    ],
+    [
+      "Gold",
+      "3 538,88 $",
+      -1.54
+    ],
+    [
+      "Brent",
+      "89,34 $",
+      -0.9
+    ],
+    [
+      "Bitcoin",
+      "47 889,63 $",
+      -1.35
+    ],
+    [
+      "USD/CHF",
+      "0,8687",
+      0.4
+    ],
+    [
+      "EUR/CHF",
+      "0,9229",
+      0.0
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Wall Street": "Woll Striet",
+    "Micron": "Maikron",
+    "Gemini": "Dschemini",
+    "Guterres": "Gutärresch"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Nasdaq schliesst *0,6 %* tiefer",
+      "source": "**Nasdaq, AP** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Nachtupdate. Chipwerte und steigende Zinsen drücken die Wall Street ins Minus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Nasdaq Composite** · Schluss Di, 29.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street schliesst *schwächer*",
+      "source": "**NYSE, Nasdaq, AP** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Nasdaq schliesst 0,6 Prozent tiefer, bei 24 936 Punkten.",
+          "tts": "Der Nasdaq schliesst null Komma sechs Prozent tiefer, bei vierundzwanzigtausendneunhundertsechsunddreissig Punkten."
+        },
+        {
+          "cap": "Der S&P 500 verliert 0,3 Prozent, der Dow schliesst kaum verändert.",
+          "tts": "Der S und P fünfhundert verliert null Komma drei Prozent, der Dow schliesst kaum verändert."
+        },
+        {
+          "cap": "Die zehnjährige US-Rendite bleibt über 5 Prozent.",
+          "tts": "Die zehnjährige U S Rendite bleibt über fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Nasdaq",
+          "sub": "Nasdaq Composite",
+          "from": 25090.63,
+          "to": 24936.33,
+          "dec": 1,
+          "pct": -0.61,
+          "abs": -154.3
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "Dow",
+              -0.05
+            ],
+            [
+              "S&P 500",
+              -0.34
+            ],
+            [
+              "Nasdaq",
+              -0.61
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Micron fällt *4,5 %*, Alphabet tiefer",
+      "source": "**Nasdaq, Stock Titan, Finwire** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Micron verliert 4,5 Prozent, Chipwerte geben breit nach.",
+          "tts": "Micron verliert vier Komma fünf Prozent, Chipwerte geben breit nach."
+        },
+        {
+          "cap": "Alphabet fällt 1,6 Prozent: Google meldet den Diebstahl von Code zweier Gemini-Modelle.",
+          "tts": "Alphabet fällt eins Komma sechs Prozent: Google meldet den Diebstahl von Code zweier Gemini-Modelle."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Tech-Titel",
+          "rows": [
+            [
+              "Alphabet",
+              -1.59
+            ],
+            [
+              "Micron",
+              -4.54
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "UNO-Sicherheitsrat berät über *Kuba*",
+      "source": "**AP, Al Jazeera** · Di, 29.12., New York",
+      "lines": [
+        {
+          "cap": "Nach dem US-Angriff auf Kuba tagt der UNO-Sicherheitsrat.",
+          "tts": "Nach dem U S Angriff auf Kuba tagt der Uno Sicherheitsrat."
+        },
+        {
+          "cap": "UNO-Generalsekretär Guterres ruft zur Zurückhaltung auf.",
+          "tts": "Uno Generalsekretär Guterres ruft zur Zurückhaltung auf."
+        },
+        {
+          "cap": "Kuba bricht die verbleibenden diplomatischen Beziehungen zu den USA ab.",
+          "tts": "Kuba bricht die verbleibenden diplomatischen Beziehungen zu den U S A ab."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "statement",
+          "at": 0,
+          "quote": "„Alle Beteiligten müssen von weiteren Militäraktionen absehen.“",
+          "who": "António Guterres",
+          "role": "UNO-Generalsekretär"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Gold *1,5 %* billiger",
+      "source": "**finanzen.ch** · Di, 20:40 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Gold verliert 1,5 Prozent auf 3 539 Dollar, der Dollar legt zum Franken zu.",
+          "tts": "Fazit: Gold verliert eins Komma fünf Prozent auf dreitausendfünfhundertneununddreissig Dollar, der Dollar legt zum Franken zu."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.5,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Gold** · Di, 20:40 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Nasdaq tiefer, Micron fällt, UNO berät über Kuba | Börse in der Nacht 29.12.",
+  "description": "Die Wall Street schliesst schwächer: Der Nasdaq verliert 0,6 Prozent, belastet von Chipwerten wie Micron und von US-Renditen über 5 Prozent. Alphabet gibt nach einem Datendiebstahl bei Google nach. Der UNO-Sicherheitsrat berät in einer Dringlichkeitssitzung über den US-Angriff auf Kuba.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Nasdaq",
+    "Micron",
+    "Alphabet",
+    "Kuba",
+    "Gold",
+    "Aktien"
+  ]
+}
