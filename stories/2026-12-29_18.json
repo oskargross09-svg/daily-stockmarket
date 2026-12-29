@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-29",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 104,9",
+      -0.4
+    ],
+    [
+      "DAX",
+      "26 463,0",
+      0.0
+    ],
+    [
+      "Dow Jones",
+      "",
+      0.1
+    ],
+    [
+      "Nasdaq",
+      "",
+      -0.1
+    ],
+    [
+      "Gold",
+      "3 602 $",
+      0.0
+    ],
+    [
+      "Brent",
+      "88,34 $",
+      0.4
+    ],
+    [
+      "Bitcoin",
+      "48 311 $",
+      0.1
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Fed": "Fäd",
+    "SMI": "S M I",
+    "UBS": "U B S",
+    "DAX": "Dax",
+    "Micron": "Maikron"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "SMI kurz vor Schluss *0,4 %* tiefer",
+      "source": "**SIX** · Stand Di, 17:25 Uhr",
+      "lines": [
+        {
+          "cap": "Abendupdate. Die Jahresendrally an der Schweizer Börse stockt."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Stand Di, 17:25 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Galderma und Roche *belasten*",
+      "source": "**SIX, AWP** · Di, 15:41 und 17:25 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert kurz vor Schluss 0,4 Prozent tiefer, bei 15 105 Punkten.",
+          "tts": "Der S M I notiert kurz vor Schluss null Komma vier Prozent tiefer, bei fünfzehntausendeinhundertfünf Punkten."
+        },
+        {
+          "cap": "Am Nachmittag verliert Galderma 1,9 Prozent, Roche 1,0 Prozent.",
+          "tts": "Am Nachmittag verliert Galderma eins Komma neun Prozent, Roche eins Komma null Prozent."
+        },
+        {
+          "cap": "Gefragt sind Partners Group und UBS.",
+          "tts": "Gefragt sind Partners Group und U B S."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15166.98,
+          "to": 15104.91,
+          "dec": 1,
+          "pct": -0.41,
+          "abs": -62.07
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel am Nachmittag",
+          "rows": [
+            [
+              "Partners Group",
+              0.74
+            ],
+            [
+              "UBS",
+              0.5
+            ],
+            [
+              "Roche",
+              -1.04
+            ],
+            [
+              "Galderma",
+              -1.92
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "DAX tritt *auf der Stelle*",
+      "source": "**Xetra, dpa-AFX** · Stand Di, 14:44 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX liegt am Nachmittag kaum verändert, bei 26 463 Punkten.",
+          "tts": "Der Dax liegt am Nachmittag kaum verändert, bei sechsundzwanzigtausendvierhundertdreiundsechzig Punkten."
+        },
+        {
+          "cap": "Rüstungswerte sind gefragt, Rheinmetall steigt 1,1 Prozent.",
+          "tts": "Rüstungswerte sind gefragt, Rheinmetall steigt eins Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 26454.58,
+          "to": 26463.0,
+          "dec": 1,
+          "pct": 0.03,
+          "abs": 8.42
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Gefragte Rüstungstitel",
+          "rows": [
+            [
+              "Renk",
+              1.3
+            ],
+            [
+              "Rheinmetall",
+              1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street startet *uneinheitlich*",
+      "source": "**NYSE, Nasdaq, AP** · Stand Di, 16:08 Uhr",
+      "lines": [
+        {
+          "cap": "In New York steigt der Dow 0,1 Prozent, S&P 500 und Nasdaq geben je 0,1 Prozent nach.",
+          "tts": "In New York steigt der Dau null Komma eins Prozent, S und P fünfhundert und Nasdäk geben je null Komma eins Prozent nach."
+        },
+        {
+          "cap": "Reisewerte leiden unter dem US-Angriff auf Kuba, Micron verliert 2,1 Prozent.",
+          "tts": "Reisewerte leiden unter dem U S Angriff auf Kuba, Maikron verliert zwei Komma eins Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Verlierer in New York",
+          "rows": [
+            [
+              "Am. Airlines",
+              -0.8
+            ],
+            [
+              "Norwegian Cruise",
+              -2.0
+            ],
+            [
+              "Micron",
+              -2.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "flat",
+      "headline": "Fazit: US-Rendite *über 5 %*",
+      "source": "**AP** · Stand Di, 16:08 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Die zehnjährige US-Rendite steigt auf 5,07 Prozent, am Mittwoch folgt das Fed-Protokoll.",
+          "tts": "Fazit: Die zehnjährige U S Rendite steigt auf fünf Komma null sieben Prozent, am Mittwoch folgt das Fäd Protokoll."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 5.07,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**US-Rendite 10 J.** · Stand Di, 16:08 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "SMI tiefer, DAX stagniert, Wall Street uneinheitlich | Börse am Abend 29.12.",
+  "description": "Die Jahresendrally stockt: Der SMI notiert kurz vor Schluss 0,4 Prozent tiefer, belastet von Galderma und Roche. Der DAX tritt auf der Stelle, Rüstungswerte sind gefragt. An der Wall Street leiden Reise- und Chipwerte, die US-Rendite steigt über 5 Prozent.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Dow Jones",
+    "Galderma",
+    "Roche",
+    "Rheinmetall",
+    "Aktien"
+  ]
+}
