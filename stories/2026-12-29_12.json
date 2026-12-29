@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-29",
+  "edition": "12",
+  "mood": "down",
+  "ticker": [
+    [
+      "SMI",
+      "15 104,0",
+      -0.4
+    ],
+    [
+      "DAX",
+      "26 475,1",
+      0.1
+    ],
+    [
+      "S&P Fut.",
+      "",
+      0.1
+    ],
+    [
+      "Gold",
+      "3 608 $",
+      0.4
+    ],
+    [
+      "Brent",
+      "88,93 $",
+      1.0
+    ],
+    [
+      "Bitcoin",
+      "48 616 $",
+      0.0
+    ],
+    [
+      "EUR/CHF",
+      "0,9224",
+      -0.06
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Fed": "Fäd",
+    "SMI": "S M I",
+    "UBS": "U B S",
+    "ABB": "A B B",
+    "Nordex": "Nordex"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "SMI am Mittag *0,4 %* tiefer",
+      "source": "**SIX** · Stand Di, 11:06 Uhr",
+      "lines": [
+        {
+          "cap": "Mittagsupdate. Der SMI gibt nach, Pharmawerte belasten."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -0.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**SMI** · Stand Di, 11:06 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Roche und Novartis *unter Druck*",
+      "source": "**SIX, AWP** · Stand Di, 11:06 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert 0,4 Prozent tiefer, bei 15 104 Punkten.",
+          "tts": "Der S M I notiert null Komma vier Prozent tiefer, bei fünfzehntausendeinhundertvier Punkten."
+        },
+        {
+          "cap": "Roche verliert 1,0 Prozent, Novartis 0,8 Prozent.",
+          "tts": "Roche verliert eins Komma null Prozent, Novartis null Komma acht Prozent."
+        },
+        {
+          "cap": "Gefragt sind UBS und ABB, mit je 0,7 Prozent Plus.",
+          "tts": "Gefragt sind U B S und A B B, mit je null Komma sieben Prozent Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15166.98,
+          "to": 15103.96,
+          "dec": 1,
+          "pct": -0.4,
+          "abs": -63.02
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel am Mittag",
+          "rows": [
+            [
+              "UBS",
+              0.71
+            ],
+            [
+              "ABB",
+              0.68
+            ],
+            [
+              "Novartis",
+              -0.78
+            ],
+            [
+              "Roche",
+              -1.04
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "DAX hält sich *knapp im Plus*",
+      "source": "**Xetra, dpa-AFX** · Stand Di, 10:40 Uhr",
+      "lines": [
+        {
+          "cap": "Der DAX liegt 0,1 Prozent höher, bei 26 475 Punkten.",
+          "tts": "Der DAX liegt null Komma eins Prozent höher, bei sechsundzwanzigtausendvierhundertfünfundsiebzig Punkten."
+        },
+        {
+          "cap": "Lufthansa verliert rund 1 Prozent, wegen Flugausfällen nach Havanna.",
+          "tts": "Lufthansa verliert rund ein Prozent, wegen Flugausfällen nach Havanna."
+        },
+        {
+          "cap": "Nordex steigt 1,4 Prozent nach zwei Aufträgen aus Spanien.",
+          "tts": "Nordex steigt eins Komma vier Prozent, nach zwei Aufträgen aus Spanien."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "DAX",
+          "sub": "Deutscher Aktienindex",
+          "from": 26454.58,
+          "to": 26475.11,
+          "dec": 1,
+          "pct": 0.1,
+          "abs": 20.53
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "DAX-Titel am Vormittag",
+          "rows": [
+            [
+              "Nordex",
+              1.4
+            ],
+            [
+              "Lufthansa",
+              -1.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "US-Futures vor *gemischtem* Start",
+      "source": "**CME** · Stand Di, 09:30 Uhr",
+      "lines": [
+        {
+          "cap": "Die Dow-Futures liegen 0,2 Prozent im Minus, die Nasdaq-Futures 0,2 Prozent im Plus.",
+          "tts": "Die Dau Futures liegen null Komma zwei Prozent im Minus, die Nasdäk Futures null Komma zwei Prozent im Plus."
+        },
+        {
+          "cap": "Belastend wirken die US-Angriffe auf Kuba und neue Grenzen für KI-Chip-Exporte.",
+          "tts": "Belastend wirken die U S Angriffe auf Kuba und neue Grenzen für K I Chip-Exporte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "US-Futures",
+          "rows": [
+            [
+              "Dow",
+              -0.15
+            ],
+            [
+              "S&P 500",
+              0.08
+            ],
+            [
+              "Nasdaq 100",
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: Tanker-Angriffe *verteuern Öl*",
+      "source": "**ICE** · Stand Di, 10:55 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Tanker-Angriffe bei Hormus verteuern Brent um 1,0 Prozent, am Mittwoch folgt das Fed-Protokoll.",
+          "tts": "Fazit: Tanker-Angriffe bei Hormus verteuern Brent um eins Komma null Prozent, am Mittwoch folgt das Fäd Protokoll."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 1.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Brent** · Stand Di, 10:55 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "SMI tiefer, Roche und Novartis belasten, Öl teurer | Börse am Mittag 29.12.",
+  "description": "Der SMI notiert am Dienstagmittag 0,4 Prozent tiefer, belastet von Roche und Novartis, während UBS und ABB zulegen. Der DAX hält sich knapp im Plus. Angriffe auf Tanker in der Strasse von Hormus verteuern das Öl, die US-Futures zeigen sich gemischt.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Roche",
+    "Novartis",
+    "UBS",
+    "Ölpreis",
+    "Aktien"
+  ]
+}
