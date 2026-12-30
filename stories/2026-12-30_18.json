@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-30",
+  "edition": "18",
+  "mood": "up",
+  "ticker": [
+    [
+      "SMI",
+      "15 105,8",
+      0.0
+    ],
+    [
+      "DAX",
+      "26 585,1",
+      0.4
+    ],
+    [
+      "Dow",
+      "50 344,3",
+      -0.2
+    ],
+    [
+      "EUR/CHF",
+      "0,9211",
+      -0.2
+    ],
+    [
+      "Gold",
+      "3 556 $",
+      0.4
+    ],
+    [
+      "Brent",
+      "87,22 $",
+      -2.4
+    ],
+    [
+      "Bitcoin",
+      "",
+      1.0
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Amrize": "Amreis",
+    "Xetra": "Xetra",
+    "Hochtief": "Hochtief"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "DAX beendet 2026 mit *8,6 %* Plus",
+      "source": "**Xetra via dpa-AFX** · Schluss Mi, 14:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Abend. Der DAX beendet das Börsenjahr 2026 mit einem Plus von 8,6 Prozent.",
+          "tts": "Guten Abend. Der DAX beendet das Börsenjahr zweitausendsechsundzwanzig mit einem Plus von acht Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 8.6,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Jahresbilanz 2026"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Achter Gewinntag in Folge für den *DAX*",
+      "source": "**Xetra via dpa-AFX** · Schluss Mi, 14:00 Uhr",
+      "lines": [
+        {
+          "cap": "Am verkürzten letzten Handelstag steigt der DAX 0,35 Prozent auf 26 585 Punkte.",
+          "tts": "Am verkürzten letzten Handelstag steigt der DAX null Komma drei fünf Prozent auf sechsundzwanzigtausendfünfhundertfünfundachtzig Punkte."
+        },
+        {
+          "cap": "Es ist das achte Plus in Folge."
+        },
+        {
+          "cap": "SAP gewinnt 1,2 Prozent, Hochtief verliert 0,9 Prozent.",
+          "tts": "SAP gewinnt eins Komma zwei Prozent, Hochtief verliert null Komma neun Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 0.35,
+          "dec": 2,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**DAX** · Schluss Mi, 26 585,06"
+        },
+        {
+          "kind": "bars",
+          "at": 2,
+          "title": "DAX-Titel",
+          "rows": [
+            [
+              "SAP",
+              1.2
+            ],
+            [
+              "Hochtief",
+              -0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "SMI kurz vor Schluss *unverändert*",
+      "source": "**SIX via cash.ch** · Mi, 17:16 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI notiert kurz vor Handelsschluss nahezu unverändert bei 15 106 Punkten.",
+          "tts": "Der S M I notiert kurz vor Handelsschluss nahezu unverändert, bei fünfzehntausendeinhundertsechs Punkten."
+        },
+        {
+          "cap": "Zurich Insurance gewinnt rund ein halbes Prozent, Amrize verliert 1,5 Prozent.",
+          "tts": "Zurich Insurance gewinnt rund ein halbes Prozent, Amrize verliert eins Komma fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15106.6,
+          "to": 15105.75,
+          "dec": 1,
+          "pct": 0.0,
+          "abs": -0.85
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "SMI-Titel",
+          "rows": [
+            [
+              "Zurich",
+              0.54
+            ],
+            [
+              "Amrize",
+              -1.46
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Wall Street ruhig, *Öl* gibt nach",
+      "source": "**NYSE via AWP, ICE** · Mi, 16:04 Uhr",
+      "lines": [
+        {
+          "cap": "An der Wall Street notiert der Dow Jones nach dem Start 0,2 Prozent tiefer.",
+          "tts": "An der Wall Street notiert der Dow Jones nach dem Start null Komma zwei Prozent tiefer."
+        },
+        {
+          "cap": "Brent verbilligt sich um 2,4 Prozent auf 87,22 Dollar.",
+          "tts": "Brent verbilligt sich um zwei Komma vier Prozent, auf siebenundachtzig Dollar zweiundzwanzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average",
+          "from": 50455.94,
+          "to": 50344.32,
+          "dec": 1,
+          "pct": -0.2,
+          "abs": -111.62
+        },
+        {
+          "kind": "kennzahl",
+          "at": 1,
+          "value": -2.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Brent** · Mi, 13:21 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: SMI mit gut *14 %* Jahresplus",
+      "source": "**AWP, dpa-AFX** · Mi, 30.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Der SMI beendet 2026 mit einem Plus von gut 14 Prozent, der DAX mit 8,6 Prozent.",
+          "tts": "Fazit: Der S M I beendet zweitausendsechsundzwanzig mit einem Plus von gut vierzehn Prozent, der DAX mit acht Komma sechs Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 14,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**SMI** · Jahresplus 2026"
+        }
+      ]
+    }
+  ],
+  "title": "DAX beendet 2026 mit 8,6 % Plus, SMI mit gut 14 % | Börse am Abend 30.12.",
+  "description": "Am letzten Börsentag 2026 schliesst der DAX zum achten Mal in Folge höher und beendet das Jahr mit 8,6 Prozent Plus, der SMI mit gut 14 Prozent. An der Wall Street ist es ruhig, der Ölpreis fällt, am Abend folgt das Protokoll der US-Notenbank.",
+  "tags": [
+    "Börse",
+    "SMI",
+    "DAX",
+    "Jahresbilanz",
+    "Dow Jones",
+    "Ölpreis",
+    "Aktien"
+  ]
+}
