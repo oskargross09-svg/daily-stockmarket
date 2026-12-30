@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-30",
+  "edition": "24",
+  "mood": "down",
+  "ticker": [
+    [
+      "Dow",
+      "49 962,5",
+      -1.0
+    ],
+    [
+      "S&P 500",
+      "7 331,4",
+      -0.8
+    ],
+    [
+      "Nasdaq",
+      "24 729,8",
+      -0.8
+    ],
+    [
+      "Gold",
+      "3 523,10 $",
+      -0.5
+    ],
+    [
+      "Brent",
+      "87,03 $",
+      -2.6
+    ],
+    [
+      "Bitcoin",
+      "48 213 $",
+      0.4
+    ],
+    [
+      "USD/CHF",
+      "0,8689",
+      0.1
+    ],
+    [
+      "EUR/CHF",
+      "0,9209",
+      -0.2
+    ]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Wall Street": "Woll Striet",
+    "Rubrik": "Rubrik",
+    "SentinelOne": "Sentinel Wan",
+    "Okta": "Okta",
+    "Gemini": "Dschemini"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Dow Jones fällt unter *50 000* Punkte",
+      "source": "**NYSE via AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Nachtupdate. Das Protokoll der US-Notenbank drückt den Dow Jones unter 50 000 Punkte.",
+          "tts": "Nachtupdate. Das Protokoll der U S Notenbank drückt den Dow Jones unter fünfzigtausend Punkte."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.0,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Dow Jones** · Schluss Mi, 30.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street schliesst *breit* im Minus",
+      "source": "**NYSE, Nasdaq via AP** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Der Dow Jones verliert 1,0 Prozent und schliesst bei 49 963 Punkten.",
+          "tts": "Der Dow Jones verliert eins Komma null Prozent, und schliesst bei neunundvierzigtausendneunhundertdreiundsechzig Punkten."
+        },
+        {
+          "cap": "S&P 500 und Nasdaq verlieren je 0,8 Prozent.",
+          "tts": "S und P fünfhundert und Nasdaq verlieren je null Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Dow Jones",
+          "sub": "Industrial Average",
+          "from": 50455.94,
+          "to": 49962.51,
+          "dec": 1,
+          "pct": -0.98,
+          "abs": -493.43
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Wall Street",
+          "rows": [
+            [
+              "S&P 500",
+              -0.84
+            ],
+            [
+              "Nasdaq",
+              -0.83
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Fed-Protokoll: weitere *Zinserhöhungen*",
+      "source": "**Federal Reserve** · Protokoll vom 8./9.12., publ. Mi",
+      "lines": [
+        {
+          "cap": "Laut Protokoll halten fast alle Fed-Mitglieder weitere Zinserhöhungen für angebracht.",
+          "tts": "Laut Protokoll halten fast alle Fed Mitglieder weitere Zinserhöhungen für angebracht."
+        },
+        {
+          "cap": "Einige sahen im Dezember Gründe für einen Schritt um 0,5 Prozentpunkte.",
+          "tts": "Einige sahen im Dezember Gründe für einen Schritt um null Komma fünf Prozentpunkte."
+        },
+        {
+          "cap": "Der Leitzins liegt bei 4,00 bis 4,25 Prozent.",
+          "tts": "Der Leitzins liegt bei vier bis vier Komma zwei fünf Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 4.25,
+          "dec": 2,
+          "unit": "%",
+          "sign": false,
+          "color": "ink",
+          "label": "**Fed-Leitzins** · Obergrenze seit 9.12."
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "Cybersecurity-Aktien *steigen* weiter",
+      "source": "**Nasdaq, NYSE** · Schluss Mi, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Cybersecurity-Aktien steigen den zweiten Tag in Folge, nach dem Code-Diebstahl bei Google.",
+          "tts": "Saiber Sekjuriti Aktien steigen den zweiten Tag in Folge, nach dem Code Diebstahl bei Google."
+        },
+        {
+          "cap": "Rubrik gewinnt 10,2 Prozent, SentinelOne 7,7 und Okta 4,8 Prozent.",
+          "tts": "Rubrik gewinnt zehn Komma zwei Prozent, SentinelOne sieben Komma sieben, und Okta vier Komma acht Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Cybersecurity",
+          "rows": [
+            [
+              "Rubrik",
+              10.2
+            ],
+            [
+              "SentinelOne",
+              7.7
+            ],
+            [
+              "Okta",
+              4.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: S&P 500 im Jahr *7,1 %* höher",
+      "source": "**AP** · Schluss Mi, 30.12.",
+      "lines": [
+        {
+          "cap": "Fazit: Vor dem letzten Handelstag liegt der S&P 500 im Jahr 2026 noch 7,1 Prozent im Plus.",
+          "tts": "Fazit: Vor dem letzten Handelstag liegt der S und P fünfhundert im Jahr zweitausendsechsundzwanzig noch sieben Komma eins Prozent im Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 7.1,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**S&P 500** · seit Jahresbeginn"
+        }
+      ]
+    }
+  ],
+  "title": "Dow fällt unter 50 000, Fed sieht weitere Zinserhöhungen | Börse in der Nacht 30.12.",
+  "description": "Die Wall Street schliesst am zweitletzten Handelstag des Jahres tiefer: Der Dow Jones fällt 1 Prozent unter 50 000 Punkte. Das Protokoll der US-Notenbank zeigt, dass fast alle Mitglieder weitere Zinserhöhungen für angebracht halten. Cybersecurity-Aktien steigen nach dem Code-Diebstahl bei Google weiter.",
+  "tags": [
+    "Börse",
+    "Wall Street",
+    "Dow Jones",
+    "Fed",
+    "Zinsen",
+    "Cybersecurity",
+    "S&P 500",
+    "Aktien"
+  ]
+}
