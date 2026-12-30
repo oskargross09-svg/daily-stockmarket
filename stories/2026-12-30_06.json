@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-30",
+  "edition": "06",
+  "mood": "flat",
+  "ticker": [
+    ["SMI", "15 106,6", -0.4],
+    ["DAX", "26 493,6", 0.15],
+    ["S&P 500", "7 393,4", -0.3],
+    ["Nasdaq", "24 936,3", -0.6],
+    ["Nikkei", "", 0.4],
+    ["Gold", "", 0.2],
+    ["Brent", "", -0.9],
+    ["Bitcoin", "", -2.2]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Wall Street": "Woll Striet",
+    "SK Hynix": "S K Hainix",
+    "Xpeng": "Ex Peng",
+    "BYD": "B Y D"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "down",
+      "headline": "Chipwerte drücken Seoul *1,7 %* tiefer",
+      "source": "**KRX, investingLive** · Mi, 04:57 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Morgen. Am letzten Handelstag des Jahres fällt der Kospi in Seoul 1,7 Prozent.",
+          "tts": "Guten Morgen. Am letzten Handelstag des Jahres fällt der Kospi in Seoul eins Komma sieben Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -1.7,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Kospi** · Mi, 04:57 Uhr"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Asien uneinheitlich, *Tokio* im Plus",
+      "source": "**investingLive, TradingKey** · Mi, 04:57 Uhr",
+      "lines": [
+        {
+          "cap": "SK Hynix verliert 3,5 Prozent, Samsung 2,8 Prozent.",
+          "tts": "S K Hainix verliert drei Komma fünf Prozent, Samsung zwei Komma acht Prozent."
+        },
+        {
+          "cap": "Der Nikkei in Tokio steigt 0,4 Prozent, der Hang Seng 0,9 Prozent.",
+          "tts": "Der Nikkei in Tokio steigt null Komma vier Prozent, der Hang Seng null Komma neun Prozent."
+        },
+        {
+          "cap": "In Hongkong stützt eine neue E-Auto-Prämie Pekings die Aktien von BYD und Xpeng.",
+          "tts": "In Hongkong stützt eine neue E Auto Prämie Pekings die Aktien von BYD und Xpeng."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Asien heute früh",
+          "rows": [["Hang Seng", 0.9], ["Nikkei", 0.4], ["Kospi", -1.7]]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Wall Street schliesst *schwächer*",
+      "source": "**NYSE, Nasdaq** · Schluss Di, 22:00 Uhr",
+      "lines": [
+        {
+          "cap": "Die Wall Street schliesst gestern Abend tiefer, der Nasdaq verliert 0,6 Prozent.",
+          "tts": "Die Wall Street schliesst gestern Abend tiefer, der Nasdaq verliert null Komma sechs Prozent."
+        },
+        {
+          "cap": "Heute um 20 Uhr veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung.",
+          "tts": "Heute um zwanzig Uhr veröffentlicht die U S Notenbank das Protokoll ihrer Dezember-Sitzung."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "Wall Street",
+          "rows": [["Dow", -0.05], ["S&P 500", -0.34], ["Nasdaq", -0.61]]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Letzter Handelstag für *SMI und DAX*",
+      "source": "**SIX, Xetra** · Schluss Di, 17:30 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI schloss gestern 0,4 Prozent tiefer bei 15 107 Punkten.",
+          "tts": "Der S M I schloss gestern null Komma vier Prozent tiefer bei fünfzehntausendeinhundertsieben Punkten."
+        },
+        {
+          "cap": "Heute ist der letzte Börsentag des Jahres, der Xetra-Handel endet schon um 14 Uhr.",
+          "tts": "Heute ist der letzte Börsentag des Jahres, der Xetra-Handel endet schon um vierzehn Uhr."
+        },
+        {
+          "cap": "Die US-Futures notieren im asiatischen Handel leicht höher.",
+          "tts": "Die U S Futures notieren im asiatischen Handel leicht höher."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "SMI",
+          "sub": "Swiss Market Index",
+          "from": 15166.98,
+          "to": 15106.6,
+          "dec": 1,
+          "pct": -0.4,
+          "abs": -60.38
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "down",
+      "headline": "Fazit: Bitcoin *2,2 %* tiefer",
+      "source": "**investingLive** · Mi, 04:57 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Asien uneinheitlich, Bitcoin verliert 2,2 Prozent.",
+          "tts": "Fazit: Asien uneinheitlich, Bitcoin verliert zwei Komma zwei Prozent."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": -2.2,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "down",
+          "label": "**Bitcoin** · Mi, 04:57 Uhr"
+        }
+      ]
+    }
+  ],
+  "title": "Kospi fällt, Tokio im Plus, letzter Börsentag für SMI und DAX | Börse am Morgen 30.12.",
+  "description": "Chipwerte drücken den Kospi in Seoul am letzten Handelstag des Jahres 1,7 Prozent tiefer, Tokio und Hongkong legen zu. Die Wall Street schloss gestern schwächer. Für SMI und DAX ist heute der letzte Börsentag 2026, der Xetra-Handel endet um 14 Uhr.",
+  "tags": ["Börse", "SMI", "DAX", "Nikkei", "Kospi", "Wall Street", "Bitcoin", "Aktien"]
+}
