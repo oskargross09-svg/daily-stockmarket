@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-30",
+  "edition": "12",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "15 142,7", 0.2],
+    ["DAX", "26 602,1", 0.4],
+    ["EUR/CHF", "0,9204", -0.2],
+    ["USD/CHF", "0,8678", 0.0],
+    ["Gold", "3 548 $", 0.1],
+    ["Brent", "", -1.7],
+    ["Bitcoin", "", 1.4]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Amrize": "Amreis",
+    "Xetra": "Xetra"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "SMI auf Kurs für *14 %* Jahresplus",
+      "source": "**AWP** · Mi, 09:30 Uhr",
+      "lines": [
+        {
+          "cap": "Am letzten Börsentag des Jahres steuert der SMI auf ein Jahresplus von gut 14 Prozent zu.",
+          "tts": "Am letzten Börsentag des Jahres steuert der S M I auf ein Jahresplus von gut vierzehn Prozent zu."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 14, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Jahresplus 2026"}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "up",
+      "headline": "SMI und DAX am Mittag *fester*",
+      "source": "**SIX, Xetra** · Mi, 11:24 Uhr",
+      "lines": [
+        {
+          "cap": "Der SMI steigt bis zum Mittag 0,2 Prozent auf 15 143 Punkte.",
+          "tts": "Der S M I steigt bis zum Mittag null Komma zwei Prozent auf fünfzehntausendeinhundertdreiundvierzig Punkte."
+        },
+        {
+          "cap": "Der DAX legt 0,4 Prozent zu, der Xetra-Handel endet heute schon um 14 Uhr.",
+          "tts": "Der DAX legt null Komma vier Prozent zu, der Xetra-Handel endet heute schon um vierzehn Uhr."
+        }
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 15106.6, "to": 15142.66, "dec": 1, "pct": 0.2, "abs": 36.06},
+        {"kind": "bars", "at": 1, "title": "Leitindizes am Mittag", "rows": [["SMI", 0.24], ["DAX", 0.41]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "*Alcon* gefragt, Amrize unter Druck",
+      "source": "**SIX via finanzen.ch, cash.ch** · Mi, 09:11 Uhr",
+      "lines": [
+        {
+          "cap": "Im SMI sind Schwergewichte wie Novartis gefragt, Alcon gehört zu den stärksten Werten.",
+          "tts": "Im S M I sind Schwergewichte wie Novartis gefragt, Alcon gehört zu den stärksten Werten."
+        },
+        {
+          "cap": "Die Aktie des Baustoffkonzerns Amrize gibt dagegen nach."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI-Titel am Morgen", "rows": [["Alcon", 0.77], ["Novartis", 0.44], ["Amrize", -0.81]]}
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Fed-Protokoll um *20 Uhr*",
+      "source": "**Seeking Alpha, cash.ch** · Mi, 10:08 Uhr",
+      "lines": [
+        {
+          "cap": "Die US-Futures notieren kaum verändert.",
+          "tts": "Die U S Futures notieren kaum verändert."
+        },
+        {
+          "cap": "Der Ölpreis der Sorte Brent sinkt 1,7 Prozent.",
+          "tts": "Der Ölpreis der Sorte Brent sinkt eins Komma sieben Prozent."
+        },
+        {
+          "cap": "Um 20 Uhr veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung.",
+          "tts": "Um zwanzig Uhr veröffentlicht die U S Notenbank das Protokoll ihrer Dezember-Sitzung."
+        }
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "US-Futures", "rows": [["Dow", -0.05], ["S&P 500", 0.01], ["Nasdaq 100", 0.16]]}
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Fazit: DAX vor *8,6 %* Jahresplus",
+      "source": "**dpa-AFX** · Mi, 09:32 Uhr",
+      "lines": [
+        {
+          "cap": "Fazit: Ruhiger Jahresausklang, der DAX steuert auf ein Plus von 8,6 Prozent für 2026 zu.",
+          "tts": "Fazit: Ruhiger Jahresausklang, der DAX steuert auf ein Plus von acht Komma sechs Prozent für zweitausendsechsundzwanzig zu."
+        }
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 8.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Jahresplus 2026"}
+      ]
+    }
+  ],
+  "title": "SMI auf Kurs für 14 % Jahresplus, DAX fester vor Xetra-Schluss | Börse am Mittag 30.12.",
+  "description": "Am letzten Börsentag 2026 steigen SMI und DAX bis zum Mittag, der SMI steuert auf ein Jahresplus von gut 14 Prozent zu. Der Xetra-Handel endet heute um 14 Uhr, am Abend folgt das Protokoll der US-Notenbank.",
+  "tags": ["Börse", "SMI", "DAX", "Jahresbilanz", "Alcon", "Fed", "Aktien"]
+}
