@@ -1,0 +1,7 @@
+job: videos/2026-12-30_06.json
+run: 20261230T042445
+Fertig: https://youtu.be/LIVxJGlV_pc
+Status: private
+VIDEO_ID=LIVxJGlV_pc
+Veröffentlichung geplant: 2026-12-30T05:00:00Z
+rc=0
