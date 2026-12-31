@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-31",
+  "edition": "12",
+  "mood": "politik",
+  "ticker": [
+    [
+      "Brent",
+      "88,83 $",
+      5.4
+    ],
+    [
+      "WTI",
+      "80,58 $",
+      5.5
+    ],
+    [
+      "Gold",
+      "3 567 $",
+      0.8
+    ],
+    [
+      "EUR/CHF",
+      "0,9215",
+      0.1
+    ],
+    [
+      "USD/CHF",
+      "0,8705",
+      0.3
+    ],
+    [
+      "EUR/USD",
+      "1,0590",
+      -0.2
+    ]
+  ],
+  "say": {
+    "Wall Street": "Woll Striet",
+    "SIX": "Six",
+    "Xetra": "Xetra",
+    "Axios": "Axios",
+    "New York Times": "Nju Jork Teims",
+    "Brent": "Brent",
+    "Nasdaq": "Nasdäk"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "dir": "up",
+      "headline": "Ölpreis springt *über 5 %*",
+      "source": "**ICE via Euronews** · Do, 10:00 Uhr",
+      "lines": [
+        {
+          "cap": "Guten Tag. Der Ölpreis der Sorte Brent steigt am Silvestermorgen um 5,4 Prozent auf 88,83 Dollar.",
+          "tts": "Guten Tag. Der Ölpreis der Sorte Brent steigt am Silvestermorgen um fünf Komma vier Prozent, auf achtundachtzig Dollar dreiundachtzig."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 5.4,
+          "dec": 1,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Brent** · 88,83 $ je Fass"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "politik",
+      "headline": "Trump erwägt neue *Angriffe* auf Iran",
+      "source": "**NYT, Axios via Al Jazeera** · Do, 31.12.",
+      "lines": [
+        {
+          "cap": "Laut New York Times und Axios erwägt US-Präsident Donald Trump neue Angriffe auf Iran.",
+          "tts": "Laut New York Times und Axios erwägt US-Präsident Donald Trump neue Angriffe auf Iran."
+        },
+        {
+          "cap": "Eine Entscheidung ist laut den Berichten noch nicht gefallen."
+        },
+        {
+          "cap": "In der Strasse von Hormus treffen laut iranischem Militär erneut Tanker auf Minen.",
+          "tts": "In der Strasse von Hormus treffen laut iranischem Militär erneut Tanker auf Minen."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "quote",
+          "at": 0,
+          "name": "Brent",
+          "sub": "Rohöl, US-Dollar je Fass",
+          "from": 84.32,
+          "to": 88.83,
+          "dec": 2,
+          "unit": "$",
+          "pct": 5.4,
+          "abs": 4.51,
+          "absUnit": "$",
+          "absDec": 2
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "down",
+      "headline": "Euro fällt unter *1,06* Dollar",
+      "source": "**AWP via cash.ch** · Do, 07:39 Uhr",
+      "lines": [
+        {
+          "cap": "Der Euro fällt auf 1,0590 Dollar, den tiefsten Stand seit 21 Monaten.",
+          "tts": "Der Euro fällt auf eins Komma null fünf neun null Dollar, den tiefsten Stand seit einundzwanzig Monaten."
+        },
+        {
+          "cap": "Der Dollar steigt wieder über 87 Rappen, der Euro kostet 0,9215 Franken.",
+          "tts": "Der Dollar steigt wieder über siebenundachtzig Rappen. Der Euro kostet null Komma neun zwei eins fünf Franken."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "at": 0,
+          "value": 1.059,
+          "dec": 4,
+          "unit": "",
+          "sign": false,
+          "color": "down",
+          "label": "**EUR/USD** · Do, 07:39 Uhr"
+        },
+        {
+          "kind": "bars",
+          "at": 1,
+          "title": "Devisen am Morgen",
+          "rows": [
+            [
+              "USD/CHF",
+              0.3
+            ],
+            [
+              "EUR/CHF",
+              0.07
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "dir": "flat",
+      "headline": "Zürich und Frankfurt *geschlossen*",
+      "source": "**wallstreet-online, IC Markets** · Termine Do, 31.12.",
+      "lines": [
+        {
+          "cap": "Die Börsen SIX und Xetra bleiben an Silvester geschlossen, London und Paris handeln verkürzt.",
+          "tts": "Die Börsen SIX und Xetra bleiben an Silvester geschlossen. London und Paris handeln verkürzt."
+        },
+        {
+          "cap": "Die Wall Street handelt heute ein letztes Mal, um 14:30 Uhr folgen die US-Arbeitslosenanträge.",
+          "tts": "Die Wall Street handelt heute ein letztes Mal. Um vierzehn Uhr dreissig folgen die U S Arbeitslosenanträge."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "bars",
+          "at": 0,
+          "title": "US-Indizes 2026 bis Mi",
+          "rows": [
+            [
+              "S&P 500",
+              7.1
+            ],
+            [
+              "Nasdaq",
+              6.4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "fazit",
+      "dir": "up",
+      "headline": "Brent mit rund *46 %* Jahresplus",
+      "source": "**ICE via Euronews** · Jahr 2026, Stand Do",
+      "lines": [
+        {
+          "cap": "Fazit: Brent-Öl steht vor dem grössten Jahresgewinn seit 2021, mit rund 46 Prozent Plus.",
+          "tts": "Fazit: Brent Öl steht vor dem grössten Jahresgewinn seit zweitausendeinundzwanzig, mit rund sechsundvierzig Prozent Plus."
+        }
+      ],
+      "objects": [
+        {
+          "kind": "kennzahl",
+          "value": 46,
+          "dec": 0,
+          "unit": "%",
+          "sign": true,
+          "color": "up",
+          "label": "**Brent** · Jahr 2026, rund"
+        }
+      ]
+    }
+  ],
+  "title": "Ölpreis springt über 5 Prozent – Trump erwägt Iran-Angriffe | Börse am Mittag 31.12.",
+  "description": "Der Ölpreis der Sorte Brent steigt am Silvestermorgen um 5,4 Prozent auf 88,83 Dollar, nachdem Berichte über mögliche neue US-Angriffe auf Iran erscheinen. Der Euro fällt unter 1,06 Dollar, die Börsen in Zürich und Frankfurt bleiben geschlossen. Die Wall Street handelt ein letztes Mal im Jahr 2026.",
+  "tags": [
+    "Börse",
+    "Ölpreis",
+    "Brent",
+    "Iran",
+    "Devisen",
+    "Franken",
+    "Wall Street",
+    "Silvester"
+  ]
+}
