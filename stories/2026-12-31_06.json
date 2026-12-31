@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-31",
+  "edition": "06",
+  "mood": "up",
+  "ticker": [
+    ["SMI", "15 105,5", -0.0],
+    ["DAX", "26 585,0", 0.4],
+    ["S&P 500", "7 331,4", -0.8],
+    ["Hang Seng", "", -0.2],
+    ["Brent", "86,80 $", 2.9],
+    ["Gold", "3 535,32 $", 0.3],
+    ["Bitcoin", "50 889 $", 4.2],
+    ["EUR/CHF", "0,9208", -0.2]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Wall Street": "Woll Striet",
+    "Givaudan": "Schiwodan",
+    "Partners Group": "Partners Gruup",
+    "SIX": "Six",
+    "DAX": "Dax",
+    "Brent": "Brent"
+  },
+  "scenes": [
+    {
+      "type": "hook", "dir": "up",
+      "headline": "SMI mit *14 %* Jahresplus",
+      "source": "**SIX via AWP** · Schluss Mi, 17:30 Uhr",
+      "lines": [
+        {"cap": "Guten Morgen. Der SMI beendet ein sehr gutes Börsenjahr mit rund 14 Prozent Plus.",
+         "tts": "Guten Morgen. Der S M I beendet ein sehr gutes Börsenjahr mit rund vierzehn Prozent Plus."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 14, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**SMI** · Jahr 2026, rund"}
+      ]
+    },
+    {
+      "type": "news", "dir": "flat",
+      "headline": "Letzter Handelstag *unverändert*",
+      "source": "**SIX via AWP** · Schluss Mi, 30.12., 17:30 Uhr",
+      "lines": [
+        {"cap": "Am letzten Handelstag schliesst der SMI praktisch unverändert bei 15 105,5 Punkten.",
+         "tts": "Am letzten Handelstag schliesst der S M I praktisch unverändert, bei fünfzehntausendeinhundertfünf Komma fünf Punkten."},
+        {"cap": "Heute und an Neujahr bleibt die Börse SIX geschlossen, der Handel startet wieder am 4. Januar.",
+         "tts": "Heute und an Neujahr bleibt die Börse SIX geschlossen. Der Handel startet wieder am vierten Januar."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "SMI", "sub": "Swiss Market Index", "from": 15106.60, "to": 15105.53, "dec": 1, "pct": -0.01, "abs": -1.07}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "*Sandoz* führt die Jahresgewinner an",
+      "source": "**SIX via AWP** · Jahr 2026, ohne Dividenden",
+      "lines": [
+        {"cap": "Im Jahr gewinnt Sandoz 44 Prozent, Givaudan 35 und Lonza 34 Prozent.",
+         "tts": "Im Jahr gewinnt Sandoz vierundvierzig Prozent, Givaudan fünfunddreissig, und Lonza vierunddreissig Prozent."},
+        {"cap": "Grösster Verlierer ist Partners Group mit minus 40 Prozent.",
+         "tts": "Grösster Verlierer ist Partners Group, mit minus vierzig Prozent."}
+      ],
+      "objects": [
+        {"kind": "bars", "at": 0, "title": "SMI-Titel 2026", "rows": [["Sandoz", 44], ["Givaudan", 35], ["Lonza", 34], ["Partners Group", -40]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "up",
+      "headline": "DAX mit *8,6 %* Jahresplus",
+      "source": "**Xetra, NYSE** · Schluss Mi, 30.12.",
+      "lines": [
+        {"cap": "Der DAX schliesst das Jahr nach acht Gewinntagen in Folge bei 26 585 Punkten.",
+         "tts": "Der DAX schliesst das Jahr nach acht Gewinntagen in Folge, bei sechsundzwanzigtausendfünfhundertfünfundachtzig Punkten."},
+        {"cap": "Das ist ein Jahresplus von 8,6 Prozent.",
+         "tts": "Das ist ein Jahresplus von acht Komma sechs Prozent."},
+        {"cap": "Die Wall Street handelt heute noch, der S&P 500 liegt im Jahr 7,1 Prozent höher.",
+         "tts": "Die Wall Street handelt heute noch. Der S und P fünfhundert liegt im Jahr sieben Komma eins Prozent höher."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 8.6, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**DAX** · Jahr 2026"},
+        {"kind": "bars", "at": 2, "title": "Jahresbilanz 2026", "rows": [["SMI", 14], ["DAX", 8.6], ["S&P 500", 7.1]]}
+      ]
+    },
+    {
+      "type": "fazit", "dir": "up",
+      "headline": "Asien ruhig, *Ölpreis* steigt",
+      "source": "**Bloomberg, TT** · Stand Do, 04:30 Uhr",
+      "lines": [
+        {"cap": "Fazit: Tokio und Seoul sind heute geschlossen, Hongkong notiert leicht tiefer und Brent-Öl steigt 2,9 Prozent.",
+         "tts": "Fazit: Tokio und Seoul sind heute geschlossen, Hongkong notiert leicht tiefer, und Brent Öl steigt um zwei Komma neun Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 2.9, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Brent** · 86,80 $ je Fass"}
+      ]
+    }
+  ],
+  "title": "SMI beendet Börsenjahr mit rund 14 Prozent Plus | Börse am Morgen 31.12.",
+  "description": "Der SMI schliesst den letzten Handelstag 2026 praktisch unverändert bei 15 105,5 Punkten und beendet das Jahr rund 14 Prozent höher; Sandoz führt die Jahresgewinner an. Der DAX legt im Jahr 8,6 Prozent zu, die Wall Street handelt heute ein letztes Mal. In Asien sind Tokio und Seoul geschlossen, der Ölpreis steigt.",
+  "tags": ["Börse", "SMI", "Jahresbilanz", "DAX", "Sandoz", "Wall Street", "Ölpreis", "Aktien"]
+}
