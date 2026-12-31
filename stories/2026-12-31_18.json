@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "edition": "18",
+  "mood": "down",
+  "ticker": [
+    ["S&P 500", "7 246,6", -1.2],
+    ["Dow", "49 431,3", -1.1],
+    ["Nasdaq", "24 382,8", -1.4],
+    ["Brent", "", 6.9],
+    ["Gold", "", 1.5],
+    ["Bitcoin", "49 842 $", 2.1],
+    ["EUR/USD", "1,0580", -0.2]
+  ],
+  "say": {
+    "Nasdaq": "Nasdäk",
+    "Dow": "Dau",
+    "Wall Street": "Woll Striet",
+    "Brent": "Brent",
+    "New York": "Nju Jork"
+  },
+  "scenes": [
+    {
+      "type": "hook", "dir": "down",
+      "headline": "Wall Street fällt am *letzten Handelstag*",
+      "source": "**Yahoo Finance** · Do, 17:32 Uhr",
+      "lines": [
+        {"cap": "Guten Abend. Zürich und Frankfurt sind an Silvester geschlossen, die Wall Street fällt am letzten Handelstag des Jahres deutlich."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": -1.2, "dec": 1, "unit": "%", "sign": true, "color": "down", "label": "**S&P 500** · Do, 17:32 Uhr"}
+      ]
+    },
+    {
+      "type": "news", "dir": "down",
+      "headline": "S&P 500 verliert *1,2 %*",
+      "source": "**Yahoo Finance, Bloomberg** · Do, 17:32 Uhr",
+      "lines": [
+        {"cap": "Der S&P 500 fällt am Mittag in New York um 1,2 Prozent auf 7 246,6 Punkte.",
+         "tts": "Der S und P fünfhundert fällt am Mittag in New York um eins Komma zwei Prozent, auf siebentausendzweihundertsechsundvierzig Punkte."},
+        {"cap": "Der Dow verliert 1,1 Prozent, der Nasdaq 1,4 Prozent.",
+         "tts": "Der Dow verliert eins Komma eins Prozent, der Nasdaq eins Komma vier Prozent."},
+        {"cap": "Zur Eröffnung lagen die Verluste noch bei rund 0,3 Prozent.",
+         "tts": "Zur Eröffnung lagen die Verluste noch bei rund null Komma drei Prozent."}
+      ],
+      "objects": [
+        {"kind": "quote", "at": 0, "name": "S&P 500", "sub": "Standard & Poor's 500", "from": 7331.44, "to": 7246.58, "dec": 1, "pct": -1.16, "abs": -84.86},
+        {"kind": "bars", "at": 1, "title": "US-Indizes, Do 17:32 Uhr", "rows": [["S&P 500", -1.16], ["Dow", -1.06], ["Nasdaq", -1.40]]}
+      ]
+    },
+    {
+      "type": "news", "dir": "politik",
+      "headline": "USA verhängen *15 %* Zoll auf Kupfer",
+      "source": "**Bloomberg via swissinfo** · Do, 31.12.",
+      "lines": [
+        {"cap": "Die USA erheben einen Zoll von 15 Prozent auf Importe von raffiniertem Kupfer.",
+         "tts": "Die USA erheben einen Zoll von fünfzehn Prozent auf Importe von raffiniertem Kupfer."},
+        {"cap": "Der Kupferpreis in New York steigt zeitweise um bis zu 18 Prozent.",
+         "tts": "Der Kupferpreis in New York steigt zeitweise um bis zu achtzehn Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 18, "dec": 0, "unit": "%", "sign": true, "color": "up", "label": "**Kupfer** · New York, zeitweise"}
+      ]
+    },
+    {
+      "type": "news", "dir": "down",
+      "headline": "Öl und *Zinsen* steigen weiter",
+      "source": "**Bloomberg via swissinfo** · Do, 16:53 Uhr",
+      "lines": [
+        {"cap": "Brent-Öl steigt um 6,9 Prozent auf rund 90 Dollar je Fass.",
+         "tts": "Brent Öl steigt um sechs Komma neun Prozent, auf rund neunzig Dollar je Fass."},
+        {"cap": "Die Rendite zehnjähriger US-Staatsanleihen klettert auf 5,18 Prozent.",
+         "tts": "Die Rendite zehnjähriger U S Staatsanleihen klettert auf fünf Komma eins acht Prozent."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "at": 0, "value": 6.9, "dec": 1, "unit": "%", "sign": true, "color": "up", "label": "**Brent** · rund 90 $ je Fass"},
+        {"kind": "kennzahl", "at": 1, "value": 5.18, "dec": 2, "unit": "%", "sign": false, "color": "ink", "label": "**US-Rendite 10 J.** · Do"}
+      ]
+    },
+    {
+      "type": "fazit", "dir": "down",
+      "headline": "Vierter *Verlusttag* in Folge",
+      "source": "**Bloomberg via swissinfo** · Do, 31.12.",
+      "lines": [
+        {"cap": "Fazit: Für die US-Börsen ist es der vierte Verlusttag in Folge, zum Jahresende drücken Öl, Zölle und Zinsen.",
+         "tts": "Fazit: Für die U S Börsen ist es der vierte Verlusttag in Folge. Zum Jahresende drücken Öl, Zölle und Zinsen."}
+      ],
+      "objects": [
+        {"kind": "kennzahl", "value": 4, "dec": 0, "unit": "", "sign": false, "color": "down", "label": "**Verlusttage** · in Folge"}
+      ]
+    }
+  ],
+  "title": "Wall Street fällt zum Jahresende – Kupferzoll und Ölpreis | Börse am Abend 31.12.",
+  "description": "Am letzten Handelstag 2026 fällt der S&P 500 bis zum Mittag in New York um 1,2 Prozent, während Zürich und Frankfurt geschlossen sind. Die USA verhängen einen Zoll von 15 Prozent auf raffiniertes Kupfer, Brent-Öl steigt auf rund 90 Dollar und die zehnjährige US-Rendite auf 5,18 Prozent.",
+  "tags": ["Börse", "Wall Street", "S&P 500", "Dow Jones", "Kupfer", "Zölle", "Ölpreis", "Silvester"]
+}
